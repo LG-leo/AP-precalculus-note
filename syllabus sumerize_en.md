@@ -27,7 +27,7 @@
 ---
 
 ## 🧩 UNIT 2: Exponential and Logarithmic Functions
-> **Exam Weighting:** $27$–$40\%$
+> **Exam Weighting:** $25$–$40\%$
 
 | # | TOPIC | Brief Description |
 |---|-------|-------------------|
@@ -99,7 +99,7 @@
 | Unit | Name | Exam Weight | # of Topics |
 |:----:|------|:-----------:|:------------:|
 | **1** | Polynomial & Rational Functions | $30$–$40\%$ | $14$ |
-| **2** | Exponential & Logarithmic Functions | $27$–$40\%$ | $15$ |
+| **2** | Exponential & Logarithmic Functions | $25$–$40\%$ | $15$ |
 | **3** | Trigonometric & Polar Functions | $30$–$35\%$ | $15$ |
 | **4** | Parameters, Vectors & Matrices | ❌ Not tested | $14$ |
 | | **Total** | | **$58$ topics** |

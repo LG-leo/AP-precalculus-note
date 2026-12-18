@@ -1,18 +1,20 @@
 # 📐 UNIT 3: Trigonometric and Polar Functions
+
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
-> **AP Exam Weighting:** $30$–$35\%$  
-> **Recommended Class Periods:** $35$–$50$  
-> **Total Topics:** $15$ (3.1 through 3.15)
+
+> **Multiple-choice weighting**　30%–35%  
+> **Suggested class periods**　35–50  
+> **Core topics**　Trigonometric and polar functions (3.1–3.15, 15 topics)
 
 ---
 
-## 🔹 3.1 — Periodic Phenomena
+## 🔹 TOPIC 3.1 — Periodic Phenomena
 
-### Core Concept
+### 3.1.1 Core Concept
 
-A **periodic function** repeats its output values over equal‑length input intervals. If there exists a smallest positive number $k$ such that for all $x$:
+A **periodic function** repeats its output values over equal-length input intervals. If there exists a smallest positive number $k$ such that for all $x$:
 
 $$
 f(x + k) = f(x)
@@ -20,12 +22,14 @@ $$
 
 then $k$ is the **minimum positive period**.
 
+<a id="fix-3-01"></a>
+
 **Key properties:**
 - All features of a periodic function (intervals of increase/decrease, concavity, rate of change) repeat exactly in each period.
 - Knowing the graph over one full period allows you to draw the entire graph via translations.
-- The period can be estimated by the horizontal distance between consecutive maxima (or consecutive minima).
+- For a sinusoidal model with one peak per cycle, consecutive peaks give the period. If a cycle contains several peaks, check that heights, troughs and direction repeat after the proposed shift. If high and low peaks alternate every 3 hours and the full pattern repeats every 6 hours, the period is 6 hours.
 
-### Example
+### 3.1.2 Example
 
 > **Example 1:** Tide data shows high tide at $t=0$ and the next high tide at $t=12$ hours. Estimate the period.
 
@@ -35,16 +39,16 @@ $$
 
 ---
 
-## 🔹 3.2 — Sine, Cosine, and Tangent
+## 🔹 TOPIC 3.2 — Sine, Cosine, and Tangent
 
-### Unit Circle Definition
+### 3.2.1 Unit Circle Definition
 
 For an angle $\theta$ in standard position:
 - **Vertex** at the origin
 - **Initial side** along the positive $x$-axis
 - **Terminal ray** is the other side
 
-> **Positive angle** = counter‑clockwise rotation; **Negative angle** = clockwise rotation.
+> **Positive angle** = counterclockwise rotation; **Negative angle** = clockwise rotation.
 
 Angles that are coterminal differ by integer multiples of $2\pi$, with $k \in \mathbb{Z}$:
 
@@ -54,7 +58,7 @@ $$
 
 **Radian measure:** angle (radians) = arc length / radius. On the unit circle (radius $=1$), radians = arc length.
 
-### Trigonometric Definitions
+### 3.2.2 Trigonometric Definitions
 
 For the intersection point $P$ on the unit circle:
 
@@ -70,7 +74,7 @@ $$
 \tan\theta = \frac{\sin\theta}{\cos\theta} = \text{slope of terminal ray (when } \cos\theta \neq 0\text{)}
 $$
 
-### Example
+### 3.2.3 Example
 
 > **Example 2:** Find $\sin\frac{\pi}{6}$, $\cos\frac{\pi}{6}$, and $\tan\frac{\pi}{6}$.
 
@@ -82,17 +86,21 @@ $$
 
 ---
 
-## 🔹 3.3 — Sine and Cosine Function Values
+## 🔹 TOPIC 3.3 — Sine and Cosine Function Values
 
-### Coordinates on a Circle
+### 3.3.1 Coordinates on a Circle
 
-Given a circle of radius $r$ and an angle $\theta$ in standard position, the intersection point $P$ of the terminal ray with the circle is:
+<a id="fix-3-02"></a>
+
+For a circle of radius $r>0$ centered at the origin, the terminal ray of the standard-position angle $\theta$ meets the circle at
 
 $$
 P = (r\cos\theta,\; r\sin\theta)
 $$
 
-### Exact Values for Special Angles
+For a circle centered at $(h,k)$, measure the angle from the positive horizontal direction at the center. The point becomes $(h+r\cos\theta,k+r\sin\theta)$.
+
+### 3.3.2 Exact Values for Special Angles
 
 Use the isosceles right triangle ($45^\circ = \frac{\pi}{4}$) and the equilateral triangle ($30^\circ = \frac{\pi}{6}$, $60^\circ = \frac{\pi}{3}$), together with quadrant signs.
 
@@ -114,33 +122,48 @@ $$
 
 ---
 
-## 🔹 3.4 — Sine and Cosine Function Graphs
+## 🔹 TOPIC 3.4 — Sine and Cosine Function Graphs
 
-### Sine function $f(\theta) = \sin\theta$
+### 3.4.1 Sine function $f(\theta) = \sin\theta$
 
 - **Domain:** $\mathbb{R}$ (all real numbers)
 - **Range:** $[-1, 1]$
 - Gives the $y$-coordinate (vertical displacement) of point $P$ on the unit circle
 - As $\theta$ increases, $\sin\theta$ oscillates between $-1$ and $1$
 
-### Cosine function $g(\theta) = \cos\theta$
+### 3.4.2 Cosine function $g(\theta) = \cos\theta$
 
 - **Domain:** $\mathbb{R}$ (all real numbers)
 - **Range:** $[-1, 1]$
 - Gives the $x$-coordinate (horizontal displacement) of point $P$ on the unit circle
 - As $\theta$ increases, $\cos\theta$ oscillates between $-1$ and $1$
 
-### Graph Symmetry
+### 3.4.3 Graph Symmetry
 
 - $y = \sin\theta$: **odd function**, symmetric about the origin ($\sin(-\theta) = -\sin\theta$)
 - $y = \cos\theta$: **even function**, symmetric about the $y$-axis ($\cos(-\theta) = \cos\theta$)
 - Both have period $2\pi$
 
+<a id="fix-3-03"></a>
+
+### 3.4.4 Build the curves from the unit circle
+
+Move counterclockwise around the unit circle. Record $P=(x,y)$ at each quarter turn. On a new graph put angle $\theta$ on the horizontal axis. Plot the vertical coordinate for sine and the horizontal coordinate for cosine.
+
+| $\theta$ | 0 | $\pi/2$ | $\pi$ | $3\pi/2$ | $2\pi$ |
+|---|---:|---:|---:|---:|---:|
+| $y=\sin\theta$ | 0 | 1 | 0 | −1 | 0 |
+| $x=\cos\theta$ | 1 | 0 | −1 | 0 | 1 |
+
+![Unit circle with the matching sine curve in solid blue and cosine curve dashed](figures/unit-circle.svg)
+
+Connect the five points smoothly for each curve and repeat by translating $2\pi$. At $\theta=\pi/2$, sine reaches its maximum and cosine crosses zero downward.
+
 ---
 
-## 🔹 3.5 — Sinusoidal Functions
+## 🔹 TOPIC 3.5 — Sinusoidal Functions
 
-### Definition
+### 3.5.1 Definition
 
 A **sinusoidal function** is any function obtained by applying additive and multiplicative transformations to $f(\theta) = \sin\theta$. Both sine and cosine are sinusoidal, and they can be converted via a phase shift:
 
@@ -148,7 +171,7 @@ $$
 \cos\theta = \sin\left(\theta + \frac{\pi}{2}\right)
 $$
 
-### Key Features
+### 3.5.2 Key Features
 
 **Period** and **frequency** are reciprocals:
 
@@ -178,9 +201,9 @@ For $y = \sin\theta$ and $y = \cos\theta$, midline is $y = 0$.
 
 ---
 
-## 🔹 3.6 — Sinusoidal Function Transformations
+## 🔹 TOPIC 3.6 — Sinusoidal Function Transformations
 
-### General Form (Standard Notation)
+### 3.6.1 General Form (Standard Notation)
 
 The most common standard form is:
 
@@ -194,24 +217,26 @@ $$
 
 where $a, b, c, d$ are real numbers, $a \neq 0$, $b \neq 0$.
 
-### Role of Each Parameter
+### 3.6.2 Role of Each Parameter
+
+<a id="fix-3-04"></a>
 
 | Parameter | Transformation | Effect |
 |:---------:|:--------------|:-------|
-| $a$ | Vertical stretch/compression | **Amplitude** $= |a|$; if $a < 0$, reflect over $x$-axis |
-| $b$ | Horizontal stretch/compression | **Period** $= \dfrac{2\pi}{|b|}$ |
+| $a$ | Vertical scaling | Amplitude $\lvert a\rvert$. For $a<0$, reflect across the horizontal axis before the vertical shift. |
+| $b$ | Horizontal scaling | Period $\dfrac{2\pi}{\lvert b\rvert}$ |
 | $c$ | Horizontal shift | **Phase shift** $= \dfrac{c}{b}$ (right if $\dfrac{c}{b} > 0$) |
 | $d$ | Vertical shift | **Midline** $y = d$ |
 
-### Complete Formula Summary
+### 3.6.3 Complete Formula Summary
 
 $$
 \text{Amplitude} = |a|,\quad \text{Period} = \frac{2\pi}{|b|},\quad \text{Phase shift} = \frac{c}{b},\quad \text{Midline: } y = d
 $$
 
-> **Note:** If you encounter the form $f(\theta) = a\sin\bigl(b(\theta + c)\bigr) + d$, then the phase shift is $-c$. This document uses $f(\theta) = a\sin(b\theta - c) + d$, which makes the phase shift directly $c/b$.
+> **Note:** If you encounter the form $f(\theta) = a\sin\bigl(b(\theta + c)\bigr) + d$, then the phase shift is $-c$ (so when $c>0$ the graph shifts left by $c$ units). This document uses $f(\theta) = a\sin(b\theta - c) + d$, which makes the phase shift directly $c/b$ and is easier to interpret.
 
-### Example
+### 3.6.4 Example
 
 > **Example 4:** Find the amplitude, period, phase shift, and midline of $f(x) = 3\sin(2x - \pi) + 1$.
 
@@ -225,9 +250,9 @@ $$
 
 ---
 
-## 🔹 3.7 — Sinusoidal Function Context and Data Modeling
+## 🔹 TOPIC 3.7 — Sinusoidal Function Context and Data Modeling
 
-### Modeling Steps
+### 3.7.1 Modeling Steps
 
 1. **Determine the period:** horizontal distance between consecutive maxima (or minima)
 2. **Compute amplitude and vertical shift:**
@@ -237,26 +262,43 @@ $$
    $$
 
 3. **Find the phase shift:** compare actual data points to a standard sine/cosine curve
-4. **Use technology:** sinusoidal regression on a calculator
-5. **Predict:** interpolate and extrapolate only within the context‑appropriate domain
+4. **Choose a method.** Use sinusoidal regression when calculators are permitted. On FRQ 3, work without a calculator and determine the parameters from the context and graph.
+5. **Predict:** interpolate and extrapolate only within the context-appropriate domain
 
-> **Example 5:** The highest temperature in a year is $30^\circ\text{C}$ (July), the lowest is $10^\circ\text{C}$ (January), period 12 months. Build a sinusoidal model.
+<a id="fix-3-05"></a>
+
+### 3.7.2 No-calculator practice with an unscaled graph
+
+> **Example 5.** The temperature has a 12-month cycle. It reaches a minimum of 10°C in January and a maximum of 30°C in July. Let $t=0$ in January. Find the coordinates of F, G, J, K and P. Model the temperature as $T(t)=a\sin(b(t+c))+d$ and describe the change from F to G.
+
+![Five quarter-cycle points, the temperature midline, and the highlighted interval from F to G](figures/temperature.svg)
+
+**Find the five points.** F is the January minimum. Adjacent marks are a quarter period apart, or $12/4=3$ months. The midline is $(30+10)/2=20$ and the amplitude is $(30-10)/2=10$. G and K lie on the midline. J is the maximum.
+
+| Point | F | G | J | K | P |
+|---|---:|---:|---:|---:|---:|
+| $t$ (months) | 0 | 3 | 6 | 9 | 12 |
+| $T(t)$ (°C) | 10 | 20 | 30 | 20 | 10 |
+
+**Use the required sine form.** The period gives $b=2\pi/12=\pi/6$. G is the rising midline crossing, so set the sine argument to 0 there.
 
 $$
-\text{Amplitude} = \frac{30-10}{2} = 10,\quad \text{Midline} = \frac{30+10}{2} = 20,\quad b = \frac{2\pi}{12} = \frac{\pi}{6}
+T(t)=10\sin\left(\frac{\pi}{6}(t-3)\right)+20.
 $$
 
-Assume July corresponds to $t=6$ (starting from January). Use a cosine model:
+In the form $a\sin(b(t+c))+d$, the parameters are $(a,b,c,d)=(10,\pi/6,-3,20)$. The function starts at 10 and then rises.
 
-$$
-T(t) = 10\cos\left(\frac{\pi}{6}(t - 6)\right) + 20
-$$
+The July maximum gives the equivalent form $T(t)=10\cos(\pi(t-6)/6)+20$.
+
+<a id="fix-3-06"></a>
+
+**Make four separate judgments.** Between F and G, $0<t<3$, the temperature is positive and increasing. The graph is concave up and the rate of change increases. A temperature below the midline of 20°C can still be positive. Compare [2025 Q3](https://apcentral.collegeboard.org/media/pdf/ap25-frq-precalculus.pdf), where the displacement is negative and decreasing while its rate of change increases.
 
 ---
 
-## 🔹 3.8 — The Tangent Function
+## 🔹 TOPIC 3.8 — The Tangent Function
 
-### Definition
+### 3.8.1 Definition
 
 $\tan\theta$ represents the slope of the terminal ray:
 
@@ -264,41 +306,45 @@ $$
 \tan\theta = \frac{\sin\theta}{\cos\theta},\quad \cos\theta \neq 0
 $$
 
-### Key Features
+### 3.8.2 Key Features
 
-- **Period:** $\pi$ (slope repeats every half‑circle)
+- **Period:** $\pi$ (slope repeats every half-circle)
 - **Vertical asymptotes:** where $\cos\theta = 0$, i.e., $\theta = \frac{\pi}{2} + k\pi,\; k\in\mathbb{Z}$
 - Between consecutive asymptotes: $\tan$ increases from $-\infty$ to $+\infty$, the graph changes from concave down to concave up
 - **Domain:** $\theta \neq \frac{\pi}{2} + k\pi,\; k\in\mathbb{Z}$
 
-### Transformed Form
+### 3.8.3 Transformed Form
 
 $$
 f(\theta) = a\tan(b\theta - c) + d
 $$
 
-- Vertical stretch factor $|a|$; if $a < 0$, reflect over $x$-axis, and the function **decreases** on each period
+<a id="fix-3-07"></a>
+
+- Assume $ab\ne0$. The vertical scale factor is $\lvert a\rvert$, and $a<0$ reflects the graph across the horizontal axis. If $b<0$, the argument decreases as the input increases. Including the outer multiplier $a$, each continuous branch increases when $ab>0$ and decreases when $ab<0$.
 - **Period** $= \dfrac{\pi}{|b|}$
 - **Phase shift** $= \dfrac{c}{b}$
 - Vertical shift $d$ (the inflection line becomes $y = d$)
 
+**Check.** $-\tan(-\theta)=\tan\theta$. The two reflections cancel, so each continuous branch increases. Solve $b\theta-c=\pi/2+k\pi$ for the asymptotes separating the branches.
+
 ---
 
-## 🔹 3.9 — Inverse Trigonometric Functions
+## 🔹 TOPIC 3.9 — Inverse Trigonometric Functions
 
-### Definition
+### 3.9.1 Definition
 
 Inverse trigonometric functions swap the input and output of the corresponding trig functions:
 - **Input:** a number (from the range of the original trig function)
 - **Output:** an angle
 
-### Common Notation
+### 3.9.2 Common Notation
 
 $$
 \arcsin x = \sin^{-1} x,\quad \arccos x = \cos^{-1} x,\quad \arctan x = \tan^{-1} x
 $$
 
-### Domain Restrictions (to make them invertible)
+### 3.9.3 Domain Restrictions (to make them invertible)
 
 | Function | Domain (input) | Range (output) |
 |:--------:|:--------------:|:---------------:|
@@ -308,7 +354,7 @@ $$
 
 > **Note:** $\arctan x$ has **horizontal asymptotes** $y = \dfrac{\pi}{2}$ and $y = -\dfrac{\pi}{2}$: as $x \to +\infty$, $\arctan x \to \dfrac{\pi}{2}$; as $x \to -\infty$, $\arctan x \to -\dfrac{\pi}{2}$.
 
-### Example
+### 3.9.4 Example
 
 > **Example 6:** Find $\sin^{-1}\left(\frac{1}{2}\right)$.
 
@@ -318,11 +364,23 @@ $$
 \sin^{-1}\left(\frac{1}{2}\right) = \frac{\pi}{6}
 $$
 
+<a id="fix-3-08"></a>
+
+### 3.9.5 Graph the inverse sine
+
+1. Keep the portion of the sine graph with inputs in $[-\pi/2,\pi/2]$. It increases strictly, so each output has a unique input.
+2. Swap the coordinates of $(0,0)$, $(\pi/6,1/2)$ and $(\pi/2,1)$ to obtain $(0,0)$, $(1/2,\pi/6)$ and $(1,\pi/2)$.
+3. Reflect the entire restricted curve across $y=x$ to obtain $y=\arcsin x$.
+
+![Restricted sine and its reflection in y=x with a pair of reversed coordinates](figures/inverse-sine.svg)
+
+Although $\sin(5\pi/6)=1/2$, $\arcsin(\sin(5\pi/6))=\pi/6$. Only $\pi/6$ lies in the principal range of inverse sine.
+
 ---
 
-## 🔹 3.10 — Trigonometric Equations and Inequalities
+## 🔹 TOPIC 3.10 — Trigonometric Equations and Inequalities
 
-### Solving Trigonometric Equations
+### 3.10.1 Solving Trigonometric Equations
 
 1. Use inverse trig functions to find a **principal solution**
 2. Because trig functions are **periodic**, there are usually infinitely many solutions
@@ -345,7 +403,17 @@ $$
 \theta = \frac{2\pi}{3},\; \frac{4\pi}{3}
 $$
 
-### Solving Trigonometric Inequalities
+<a id="fix-3-09"></a>
+
+### 3.10.2 Find every solution for a multiple angle
+
+In [2026 Q4C](https://apcentral.collegeboard.org/media/pdf/ap26-frq-precalculus.pdf), solve $\tan^2(3x)=1$ on $0\le x\le\pi/2$.
+
+1. Set $u=3x$. Scale the interval to $0\le u\le3\pi/2$.
+2. Solve $\tan u=\pm1$. The angles are $\pi/4,3\pi/4,5\pi/4$. Tangent is undefined at $\pi/2$ and $3\pi/2$.
+3. Divide all three by 3 to obtain $x=\pi/12,\pi/4,5\pi/12$. Each yields 1 after squaring. The left endpoint gives zero and the right endpoint is undefined.
+
+### 3.10.3 Solving Trigonometric Inequalities
 
 Use the **unit circle** or **function graphs**.
 
@@ -363,16 +431,20 @@ Use the **unit circle** or **function graphs**.
 2. $\cos\theta \le -\frac{1}{2}$ means $x$-coordinate $\le -\frac{1}{2}$.
 3. Solution on $[0, 2\pi)$: $\left[\frac{2\pi}{3},\; \frac{4\pi}{3}\right]$.
 
-### Important Principles
+### 3.10.4 Important Principles
 
 - For inequalities, first find the solution set on one fundamental period (e.g., $[0, 2\pi)$ or $[0, \pi)$ for tangent), then extend using periodicity.
 - For $\tan$ inequalities, work on $(-\pi/2, \pi/2)$ and then add $k\pi$.
 
+<a id="fix-3-10"></a>
+
+**An interval containing an asymptote.** Solve $\tan x>1$ on $[0,\pi)$. The first branch increases past 1 at $\pi/4$. On the second branch tangent is negative. The answer is $(\pi/4,\pi/2)$. The strict inequality excludes the left endpoint, and the function is undefined at the right endpoint.
+
 ---
 
-## 🔹 3.11 — The Secant, Cosecant, and Cotangent Functions
+## 🔹 TOPIC 3.11 — The Secant, Cosecant, and Cotangent Functions
 
-### Definitions
+### 3.11.1 Definitions
 
 **Secant:**
 
@@ -388,11 +460,15 @@ $$
 
 **Cotangent:**
 
+<a id="fix-3-11"></a>
+
 $$
-\cot\theta = \frac{1}{\tan\theta} = \frac{\cos\theta}{\sin\theta},\quad \sin\theta \neq 0
+\cot\theta=\frac{\cos\theta}{\sin\theta},\qquad \sin\theta\ne0.
 $$
 
-### Key Features
+The alternative $1/\tan\theta$ also requires $\cos\theta\ne0$. For example, $\cot(\pi/2)=0$ even though $\tan(\pi/2)$ is undefined.
+
+### 3.11.2 Key Features
 
 | Function | Domain restrictions | Vertical asymptotes | Range | Period |
 |:--------:|:-------------------:|:-------------------:|:-----:|:------:|
@@ -400,13 +476,13 @@ $$
 | $\csc\theta$ | $\sin\theta \neq 0$ | $\theta = k\pi$ | $(-\infty, -1] \cup [1, \infty)$ | $2\pi$ |
 | $\cot\theta$ | $\sin\theta \neq 0$ | $\theta = k\pi$ | $\mathbb{R}$ (decreasing between asymptotes) | $\pi$ |
 
-> **Note:** $\sec\theta$ and $\csc\theta$ never take values in $(-1, 1)$; their graphs are U‑shaped curves obtained by taking reciprocals of the cosine and sine graphs.
+> **Note:** $\sec\theta$ and $\csc\theta$ never take values in $(-1, 1)$; their graphs are U-shaped curves obtained by taking reciprocals of the cosine and sine graphs.
 
 ---
 
-## 🔹 3.12 — Equivalent Representations of Trigonometric Functions
+## 🔹 TOPIC 3.12 — Equivalent Representations of Trigonometric Functions
 
-### Pythagorean Identities
+### 3.12.1 Pythagorean Identities
 
 From the unit circle (Pythagorean theorem):
 
@@ -424,7 +500,7 @@ $$
 \cot^2\theta + 1 = \csc^2\theta \quad\Longrightarrow\quad \cot^2\theta = \csc^2\theta - 1
 $$
 
-### Sum Identities
+### 3.12.2 Sum Identities
 
 **Sine sum:**
 
@@ -438,7 +514,7 @@ $$
 \cos(\alpha + \beta) = \cos\alpha\cos\beta - \sin\alpha\sin\beta
 $$
 
-### Difference Identities
+### 3.12.3 Difference Identities
 
 $$
 \sin(\alpha - \beta) = \sin\alpha\cos\beta - \cos\alpha\sin\beta
@@ -448,7 +524,7 @@ $$
 \cos(\alpha - \beta) = \cos\alpha\cos\beta + \sin\alpha\sin\beta
 $$
 
-### Double‑Angle Identities
+### 3.12.4 Double-Angle Identities
 
 Set $\alpha = \beta = \theta$:
 
@@ -460,7 +536,7 @@ $$
 \cos(2\theta) = \cos^2\theta - \sin^2\theta = 1 - 2\sin^2\theta = 2\cos^2\theta - 1
 $$
 
-### Example
+### 3.12.5 Example
 
 > **Example 8:** Use a sum identity to find $\sin\frac{7\pi}{12}$.
 
@@ -476,19 +552,32 @@ $$
 = \frac{\sqrt{3}}{2} \cdot \frac{\sqrt{2}}{2} + \frac{1}{2} \cdot \frac{\sqrt{2}}{2} = \frac{\sqrt{6} + \sqrt{2}}{4}
 $$
 
+<a id="fix-3-12"></a>
+
+### 3.12.6 Solve an equation using an identity
+
+Solve $\sin(2x)=\sin x$ on $[0,2\pi)$. Apply the double-angle identity and collect terms.
+
+$$
+2\sin x\cos x-\sin x=\sin x(2\cos x-1)=0.
+$$
+
+The first factor gives $0,\pi$. The second gives $\pi/3,5\pi/3$. Together the solutions are $0,\pi/3,\pi,5\pi/3$. Dividing by $\sin x$ at the start loses the solutions $0$ and $\pi$. The given interval excludes $2\pi$.
+
 ---
 
-## 🔹 3.13 — Trigonometry and Polar Coordinates
+## 🔹 TOPIC 3.13 — Trigonometry and Polar Coordinates
 
-### Polar Coordinate System
+### 3.13.1 Polar Coordinate System
 
-A point is represented by an ordered pair $(r, \theta)$:
-- $r$ = distance from the origin (radius, usually $r \ge 0$)
-- $\theta$ = angle from the positive $x$-axis to the ray through the point
+<a id="fix-3-13"></a>
 
-The same point can have multiple polar representations (e.g., $(r, \theta)$ and $(-r, \theta + \pi)$).
+A polar point is written $(r,\theta)$. The angle determines a terminal ray. The **signed radial displacement** is $r$, and the distance from the origin is $\lvert r\rvert$.
 
-### Conversion Between Polar and Rectangular Coordinates
+- For $r>0$ move along the ray. For $r<0$ move $\lvert r\rvert$ units along the opposite ray. For $r=0$ the point is the origin.
+- $(r,\theta)$ and $(-r,\theta+\pi)$ represent the same point. For example, polar $(-2,0)$ and $(2,\pi)$ both give rectangular $(-2,0)$. Adding any integer multiple of $2\pi$ to the angle also preserves the point.
+
+### 3.13.2 Conversion Between Polar and Rectangular Coordinates
 
 **Polar → Rectangular:**
 
@@ -499,7 +588,9 @@ y = r\sin\theta
 \end{cases}
 $$
 
-**Rectangular → Polar:**
+<a id="fix-3-14"></a>
+
+**Rectangular to polar.** Choose a nonnegative radius. At the origin use $r=0$ with any angle. Away from the origin the following gives one representation.
 
 $$
 \begin{cases}
@@ -514,17 +605,17 @@ r = \sqrt{x^2 + y^2} \\[6pt]
 \end{cases}
 $$
 
-> The piecewise definition for $\theta$ is equivalent to the $\operatorname{atan2}(y, x)$ function.
+> Away from the origin, this choice of angle and $\operatorname{atan2}(y,x)$ can differ by an integer multiple of $2\pi$. For $(-1,-1)$, both $5\pi/4$ and $-3\pi/4$ work.
 
-### Complex Numbers in Polar Form
+### 3.13.3 Complex Numbers in Polar Form
 
-A complex number $a + bi$ in polar form (modulus‑argument form):
+A nonzero complex number $a+bi$ has the following polar form. Zero has modulus zero and no distinguished argument.
 
 $$
 a + bi = r(\cos\theta + i\sin\theta),\quad \text{where } r = \sqrt{a^2 + b^2},\; \theta = \operatorname{atan2}(b, a)
 $$
 
-### Example
+### 3.13.4 Example
 
 > **Example 9:** Convert $(x, y) = (1, \sqrt{3})$ to polar coordinates.
 
@@ -540,35 +631,55 @@ Polar coordinates: $\left(2,\; \dfrac{\pi}{3}\right)$.
 
 ---
 
-## 🔹 3.14 — Polar Function Graphs
+## 🔹 TOPIC 3.14 — Polar Function Graphs
 
-### Polar Function $r = f(\theta)$
+### 3.14.1 Polar Function $r = f(\theta)$
 
-A polar function maps an input angle $\theta$ to an output radius $r$.
+For the function $r=f(\theta)$, the input-output pair is $(\theta,r)$. The output is a signed radius. When plotting the point in the plane, use the polar coordinate order $(r,\theta)$.
 
-- **Input:** angle $\theta$
-- **Output:** radius $r$
+### 3.14.2 Graph Features
 
-### Graph Features
+<a id="fix-3-16"></a>
 
-- Changing the input rotates the ray from the positive $x$-axis.
-- Changing the output changes the distance from the origin.
-- Restricting the domain of $\theta$ yields only part of the curve.
+- Changing $\theta$ rotates the terminal ray. If the output changes from $-2$ to 2, the signed radius increases by 4, while the net change in distance is zero.
+- Restricting the angle interval can select part of a curve or reduce retracing. For $r=1$, changing $[0,4\pi]$ to $[0,2\pi]$ still gives the whole circle.
 
-### Common Polar Curves
+### 3.14.3 Common Polar Curves
 
 | Type | Example form | Graph description |
 |:----:|:-------------|:------------------|
-| **Circle** | $r = a$ | Circle of radius $|a|$ centered at the origin |
-| **Rose** | $r = a\sin(n\theta)$ or $r = a\cos(n\theta)$ | $n$ petals if $n$ is odd, $2n$ petals if $n$ is even |
-| **Cardioid** | $r = a(1 \pm \sin\theta)$ or $r = a(1 \pm \cos\theta)$ | Heart‑shaped |
-| **Line** | $\theta = \alpha$ | Ray from the origin at angle $\alpha$ |
+| **Circle** | $r=a$ with $a\ne0$ | Center at the origin, radius $\lvert a\rvert$ |
+| **Cardioid** | $r=a(1\pm\sin\theta)$ or $r=a(1\pm\cos\theta)$ with $a\ne0$ | Look for the cusp where the radius vanishes |
+
+<a id="fix-3-17"></a>
+
+**Optional extension.** For a rose $r=a\sin(n\theta)$ or $a\cos(n\theta)$ with $a\ne0$ and positive integer $n$, odd $n$ gives $n$ petals and even $n$ gives $2n$. Start a sketch by locating zeros and checking the sign and size of the radius.
+
+<a id="fix-3-18"></a>
+
+**A fixed-angle relation.** The equation $\theta=\alpha$ assigns many radii to one angle, so it cannot be a single-valued function $r=f(\theta)$. All real $r$ trace a line through the origin. Restricting $r\ge0$ gives a ray.
+
+<a id="fix-3-15"></a>
+
+### 3.14.4 Trace a specified arc
+
+Let $r=2\cos\theta$ with $0\le\theta\le\pi/2$.
+
+| $\theta$ | $r$ | Rectangular $(x,y)$ |
+|---|---:|---|
+| 0 | 2 | $(2,0)$ |
+| $\pi/4$ | $\sqrt2$ | $(1,1)$ |
+| $\pi/2$ | 0 | $(0,0)$ |
+
+From $r^2=2r\cos\theta$ we get $(x-1)^2+y^2=1$. Since $x=1+\cos(2\theta),y=\sin(2\theta)$, the angle $2\theta$ runs from 0 to $\pi$. Trace the upper semicircle from right to left.
+
+![The solid upper semicircle is traced in the given interval. The dashed lower semicircle is excluded.](figures/polar-arc.svg)
 
 ---
 
-## 🔹 3.15 — Rates of Change in Polar Functions
+## 🔹 TOPIC 3.15 — Rates of Change in Polar Functions
 
-### Analyzing Distance from the Origin
+### 3.15.1 Analyzing Radius Change and Distance from the Origin
 
 For $r = f(\theta)$:
 
@@ -579,9 +690,11 @@ For $r = f(\theta)$:
 | $> 0$ | Decreasing | **Decreasing** |
 | $< 0$ | Increasing | **Decreasing** |
 
-If $f$ changes from increasing to decreasing (or vice versa) on an interval, there is an **extremum** (closest or farthest point from the origin).
+<a id="fix-3-19"></a>
 
-### Average Rate of Change
+A change in direction of $r$ locates a local extremum of the signed radius. To find the closest and farthest points, compare $\lvert r\rvert$ and include zeros and any endpoints in the domain. For $r=\theta$ on $[-1,1]$, the radius increases throughout, but $\lvert\theta\rvert$ decreases and then increases. The point is closest to the origin at $\theta=0$.
+
+### 3.15.2 Average Rate of Change
 
 The **average rate of change** of $r$ with respect to $\theta$ on $[\theta_1, \theta_2]$ is:
 
@@ -589,10 +702,10 @@ $$
 \frac{\Delta r}{\Delta \theta} = \frac{f(\theta_2) - f(\theta_1)}{\theta_2 - \theta_1}
 $$
 
-- **Geometric meaning:** The average amount $r$ changes per radian increase in $\theta$ (units: radius per radian)
+- This measures average change in signed radius per radian. For distance, use $\Delta\lvert r\rvert/\Delta\theta$.
 - Can be used to estimate values of $r$ within the interval.
 
-### Example
+### 3.15.3 Example
 
 > **Example 10:** For the polar function $r = 2 + 3\sin\theta$, find the average rate of change of $r$ as $\theta$ goes from $0$ to $\dfrac{\pi}{2}$.
 
@@ -604,11 +717,21 @@ $$
 \text{Average rate of change} = \frac{5 - 2}{\frac{\pi}{2} - 0} = \frac{3}{\frac{\pi}{2}} = \frac{6}{\pi} \approx 1.91
 $$
 
-This means that over this interval, for each additional radian, the radius increases by about $1.91$ units on average.
+Over this interval, the signed radius increases by about $1.91$ units per radian on average.
+
+<a id="fix-3-20"></a>
+
+**Estimate using the average rate.** Starting at $\theta=0$, use the secant line to estimate the radius at $\theta=\pi/4$.
+
+$$
+\widehat r=2+\frac6\pi\cdot\frac\pi4=3.5.
+$$
+
+The actual value is $r=2+3\sqrt2/2\approx4.121$. The graph of $r$ against $\theta$ is concave down over this interval, so the secant estimate is low.
 
 ---
 
-## 📋 Unit 3 Core Formula Quick Reference
+## 📊 Unit 3 Quick Reference
 
 ### Basic Definitions
 
@@ -648,7 +771,7 @@ $$
 \sin^2\theta + \cos^2\theta = 1,\quad \tan^2\theta + 1 = \sec^2\theta,\quad \cot^2\theta + 1 = \csc^2\theta
 $$
 
-### Sum / Difference / Double‑Angle Identities
+### Sum / Difference / Double-Angle Identities
 
 $$
 \sin(\alpha \pm \beta) = \sin\alpha\cos\beta \pm \cos\alpha\sin\beta
@@ -662,7 +785,9 @@ $$
 \sin(2\theta) = 2\sin\theta\cos\theta,\quad \cos(2\theta) = \cos^2\theta - \sin^2\theta
 $$
 
-### Polar ↔ Rectangular Conversion
+### Polar and rectangular coordinates
+
+The inverse formula on the right chooses a nonnegative radius away from the origin. At the origin use $r=0$ and any angle.
 
 $$
 \begin{cases}
@@ -684,4 +809,8 @@ $$
 
 ---
 
-> **Summary:** Unit 3 starts with **periodic phenomena**, introduces trigonometric functions via the **unit circle**, explores **sinusoidal function transformations and modeling**, then extends to **tangent**, **reciprocal functions**, **trigonometric identities**, **inverse functions**, and **trigonometric equations & inequalities**. Finally, it moves into the **polar coordinate system**, bridging rectangular and polar representations. Mastering this unit covers approximately $30$–$35\%$ of the AP Precalculus exam. 🎯
+<a id="fix-3-21"></a>
+
+> **Exam scope.** Unit 3 accounts for 30%–35% of the multiple-choice section. Free-response Q3 covers periodic modeling, and Q4 can combine symbolic work from Units 2 and 3. Both are completed without a calculator.
+
+> **Summary.** Unit 3 starts with **periodic phenomena**, introduces trigonometric functions through the **unit circle**, develops **sinusoidal transformations and modeling**, and then extends to **tangent**, **reciprocal trigonometric functions**, **trigonometric identities**, **inverse trigonometric functions**, and **trigonometric equations and inequalities**. It closes with the **polar coordinate system**.

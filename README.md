@@ -8,11 +8,13 @@
   <p>📌 作品链接：<a href="https://github.com/LG-leo/AP-precalculus-note">/LG-leo/AP-precalculus-note</a><br>
   👤 创作者主页：<a href="https://github.com/LG-leo">https://github.com/LG-leo</a><br>
   📅 创作年份：2026</p>
-  <p><small>详细信息请阅读 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">许可证全文</a> 或查看仓库中的 <code>LICENSE</code> 文件。</small></p>
+  <p><small>详细信息请阅读 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">许可证全文</a> 或查看仓库中的 <code>license.md</code> 文件。</small></p>
 </div>
 
 - 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
 - This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
+- 2026-12 修订版：八份讲义已按 85 项审校逐条修订，逐项对照与说明见 [REVISION_NOTES.md](REVISION_NOTES.md)。
+- 2026-12 revision: all eight notes were revised against an 85-item audit; see [REVISION_NOTES.md](REVISION_NOTES.md) for the item-by-item log.
   
 AP Precalculus notes: functions, trig, complex numbers, vectors. Concise unit summaries &amp; examples sharpen math reasoning for AP success.
