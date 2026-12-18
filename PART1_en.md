@@ -849,7 +849,7 @@ A completed model can be used to:
 | Concept | Formula |
 |:----:|:----:|
 | **Average rate of change** | $\displaystyle \frac{f(b) - f(a)}{b - a}$ |
-| **Standard form of a polynomial** | $\displaystyle p(x) = a_n x^n + a_{n-1} x^{n-1} + \cdots + a_0$ |
+| **Standard form of a polynomial** | $\displaystyle p(x) = \sum_{k=0}^{n} a_k x^k,\quad a_k\in\mathbb{R},\ a_n\ne 0$ |
 | **Factor theorem** | $p(a) = 0 \iff (x-a) \text{ is a factor}$ |
 | **Complex conjugate theorem** | For a polynomial with real coefficients, if $a+bi$ is a nonreal zero, then $a-bi$ is also a zero |
 | **Even function** | $f(-x) = f(x)$ |

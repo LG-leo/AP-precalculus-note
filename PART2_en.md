@@ -813,6 +813,16 @@ $$
 
 Check: $\log_2(7 + 1) = \log_2 8 = 3$ ✓
 
+**Example 4 (substitution, discard extraneous root):** Solve $e^{2x} - e^x - 12 = 0$
+
+Let $u = e^x > 0$; the equation becomes
+
+$$
+u^2 - u - 12 = (u-4)(u+3) = 0 \implies u = 4 \quad \text{or} \quad u = -3
+$$
+
+Since $u = e^x > 0$, discard $u = -3$; then $e^x = 4$, so the only real solution is $x = \ln 4$. Check: $e^{2\ln 4} - e^{\ln 4} - 12 = 16 - 4 - 12 = 0$ ✓. After substituting, check each root against the new variable's range rather than accepting both.
+
 ---
 
 ### 2.13.4 📐 Solving Inequalities

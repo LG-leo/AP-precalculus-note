@@ -851,7 +851,7 @@ $t=1$ 只归首段。第二段减去已付费的第一小时，故 $C(1.5)=6$。
 | 概念 | 公式 |
 |:----:|:----:|
 | **平均变化率** | $\displaystyle \frac{f(b) - f(a)}{b - a}$ |
-| **多项式标准形式** | $\displaystyle p(x) = a_n x^n + a_{n-1} x^{n-1} + \cdots + a_0$ |
+| **多项式标准形式** | $\displaystyle p(x) = \sum_{k=0}^{n} a_k x^k,\quad a_k\in\mathbb{R},\ a_n\ne 0$ |
 | **因式定理** | $p(a) = 0 \iff (x-a) \text{ is a factor}$ |
 | **复数共轭定理** | 对实系数多项式，若 $a+bi$ 是非实零点，$a-bi$ 也是零点 |
 | **偶函数** | $f(-x) = f(x)$ |
