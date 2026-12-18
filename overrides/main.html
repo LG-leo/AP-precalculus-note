@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {{ super() }}
+  <meta name="keywords" content="AP Precalculus, AP Precalculus notes, AP Precalculus 笔记, AP 预备微积分, precalculus notes, unit 1 polynomial functions, unit 2 exponential logarithmic, unit 3 trigonometric polar, unit 4 parametric vectors matrices, free AP notes, College Board AP Precalculus">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{% if page and page.title and not page.is_homepage %}{{ page.title }} · {{ config.site_name }}{% else %}{{ config.site_name }}{% endif %}">
+  <meta property="og:description" content="{% if page and page.meta and page.meta.description %}{{ page.meta.description }}{% else %}{{ config.site_description }}{% endif %}">
+  <meta property="og:url" content="{{ page.canonical_url | default(config.site_url, true) }}">
+  <meta name="twitter:card" content="summary">
+  {% if page and page.is_homepage %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LearningResource",
+    "name": "AP Precalculus Notes",
+    "alternateName": ["AP Precalculus Notes", "AP Precalculus 笔记", "AP 预备微积分笔记"],
+    "description": "Free, open-source AP Precalculus notes with full derivations, worked examples and common pitfalls across Units 1–4, in Chinese and English.",
+    "url": "https://lg-leo.github.io/AP-precalculus-note/",
+    "inLanguage": ["zh-CN", "en"],
+    "learningResourceType": "Notes",
+    "educationalLevel": "AP (Advanced Placement)",
+    "educationalUse": "self-study",
+    "isAccessibleForFree": true,
+    "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "author": {
+      "@type": "Person",
+      "name": "Leo Yang",
+      "alternateName": "LG-leo",
+      "url": "https://github.com/LG-leo"
+    },
+    "about": {
+      "@type": "Course",
+      "name": "AP Precalculus",
+      "provider": {
+        "@type": "Organization",
+        "name": "College Board",
+        "url": "https://apcentral.collegeboard.org/courses/ap-precalculus"
+      }
+    }
+  }
+  </script>
+  {% endif %}
+{% endblock %}

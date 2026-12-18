@@ -1,5 +1,10 @@
 # AP-precalculus-note
 
+> 🌐 **在线阅读（公式由 MathJax 渲染）：** https://lg-leo.github.io/AP-precalculus-note/
+>
+> 如果 GitHub 的 Markdown 预览显示原始 `$...$` 源码，请使用上面的网站——
+> Unit 1–4 的中英文讲义都有完整的 HTML 页面，并支持全站搜索与深色模式。
+
 <!-- 许可证信息卡片 – 适用于 GitHub README.md -->
 <div style="border:1px solid #ddd; border-radius:8px; padding:16px; background:#f9f9f9; max-width:500px; font-family:sans-serif;">
   <p><strong>📄 许可证</strong>  <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license"><img src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" alt="Creative Commons License" style="border-width:0; vertical-align:middle;"></a></p>

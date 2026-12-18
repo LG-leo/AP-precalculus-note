@@ -1,0 +1,4 @@
+# --- 文档站构建（CI 用：.github/workflows/render-math.yml）---
+mkdocs>=1.6,<2
+mkdocs-material>=9.6,<10
+pymdown-extensions>=10.7

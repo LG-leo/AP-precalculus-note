@@ -1,0 +1,93 @@
+site_name: AP Precalculus Notes
+site_url: https://lg-leo.github.io/AP-precalculus-note/
+site_description: >-
+  Free, open-source AP Precalculus notes: full derivations, worked examples and
+  common pitfalls across Units 1–4, in Chinese and English.
+site_author: Leo Yang (LG-leo)
+repo_url: https://github.com/LG-leo/AP-precalculus-note
+repo_name: LG-leo/AP-precalculus-note
+edit_uri: ""
+copyright: © 2026 Leo Yang · Licensed under CC BY-NC-SA 4.0
+use_directory_urls: true
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: zh
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+
+nav:
+  - 首页 / Home: index.md
+  - 中文笔记 (Chinese):
+      - "第 1 单元：多项式与有理函数": cn/unit01.md
+      - "第 2 单元：指数与对数函数": cn/unit02.md
+      - "第 3 单元：三角函数与极坐标": cn/unit03.md
+      - "第 4 单元：参数、向量与矩阵（校选）": cn/unit04.md
+  - English Notes:
+      - "Unit 1: Polynomial and Rational Functions": en/unit01.md
+      - "Unit 2: Exponential and Logarithmic Functions": en/unit02.md
+      - "Unit 3: Trigonometric and Polar Functions": en/unit03.md
+      - "Unit 4: Functions Involving Parameters, Vectors, and Matrices": en/unit04.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - tables
+  - md_in_html
+  - footnotes
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.caret
+  - pymdownx.tilde
+  - pymdownx.smartsymbols
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_javascript:
+  - javascripts/config.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+hooks:
+  - hooks/hreflang.py
+
+plugins:
+  - search:
+      lang:
+        - en
+        - zh
