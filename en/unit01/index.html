@@ -1,0 +1,4077 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A function is a mathematical relation that maps a set of input values to a set of output values such that each input value maps to exactly one output value.">
+      
+      
+        <meta name="author" content="Leo Yang (LG-leo)">
+      
+      
+        <link rel="canonical" href="https://lg-leo.github.io/AP-precalculus-note/en/unit01/">
+      
+      
+        <link rel="prev" href="../../cn/unit04/">
+      
+      
+        <link rel="next" href="../unit02/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Unit 1: Polynomial and Rational Functions - AP Precalculus Notes</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+  <meta name="keywords" content="AP Precalculus, AP Precalculus notes, AP Precalculus 笔记, AP 预备微积分, precalculus notes, unit 1 polynomial functions, unit 2 exponential logarithmic, unit 3 trigonometric polar, unit 4 parametric vectors matrices, free AP notes, College Board AP Precalculus">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AP Precalculus Notes">
+  <meta property="og:title" content="Unit 1: Polynomial and Rational Functions · AP Precalculus Notes">
+  <meta property="og:description" content="A function is a mathematical relation that maps a set of input values to a set of output values such that each input value maps to exactly one output value.">
+  <meta property="og:url" content="https://lg-leo.github.io/AP-precalculus-note/en/unit01/">
+  <meta name="twitter:card" content="summary">
+  
+
+  <link rel="alternate" hreflang="zh-Hans" href="https://lg-leo.github.io/AP-precalculus-note/cn/unit01/">
+<link rel="alternate" hreflang="en" href="https://lg-leo.github.io/AP-precalculus-note/en/unit01/">
+<link rel="alternate" hreflang="x-default" href="https://lg-leo.github.io/AP-precalculus-note/en/unit01/">
+</head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#unit-1-polynomial-and-rational-functions" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="AP Precalculus Notes" class="md-header__button md-logo" aria-label="AP Precalculus Notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AP Precalculus Notes
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Unit 1: Polynomial and Rational Functions
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/LG-leo/AP-precalculus-note" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    LG-leo/AP-precalculus-note
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页 / Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../cn/unit01/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  中文笔记 (Chinese)
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="./" class="md-tabs__link">
+          
+  
+  
+    
+  
+  English Notes
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="AP Precalculus Notes" class="md-nav__button md-logo" aria-label="AP Precalculus Notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    AP Precalculus Notes
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/LG-leo/AP-precalculus-note" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    LG-leo/AP-precalculus-note
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页 / Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    中文笔记 (Chinese)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    中文笔记 (Chinese)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cn/unit01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 1 单元：多项式与有理函数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cn/unit02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 2 单元：指数与对数函数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cn/unit03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 3 单元：三角函数与极坐标
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cn/unit04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 4 单元：参数、向量与矩阵（校选）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    English Notes
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    English Notes
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 1: Polynomial and Rational Functions
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 1: Polynomial and Rational Functions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#topic-11-change-in-tandem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.1 — Change in Tandem
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.1 — Change in Tandem">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#111-what-is-a-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.1 What Is a Function?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#112-covariation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.2 Covariation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#113-increasing-and-decreasing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.3 Increasing and Decreasing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#114-features-of-a-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.4 Features of a Graph
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#115-examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.5 Examples
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#116-sketching-a-graph-from-a-description" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.6 Sketching a Graph from a Description
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-12-rates-of-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.2 — Rates of Change
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.2 — Rates of Change">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#121-average-rate-of-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2.1 Average Rate of Change
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#122-rate-of-change-at-a-point" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2.2 Rate of Change at a Point
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#123-what-the-sign-of-a-rate-of-change-means" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2.3 What the Sign of a Rate of Change Means
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#124-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2.4 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-13-rates-of-change-in-linear-and-quadratic-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.3 — Rates of Change in Linear and Quadratic Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.3 — Rates of Change in Linear and Quadratic Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#131-rates-of-change-of-linear-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.1 Rates of Change of Linear Functions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#132-rates-of-change-of-quadratic-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.2 Rates of Change of Quadratic Functions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#133-secant-lines-and-concavity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.3 Secant Lines and Concavity
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#134-difference-patterns-of-linear-and-quadratic-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.4 Difference Patterns of Linear and Quadratic Functions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#135-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.5 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-14-polynomial-functions-and-rates-of-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.4 — Polynomial Functions and Rates of Change
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.4 — Polynomial Functions and Rates of Change">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#141-definition-of-a-polynomial" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.1 Definition of a Polynomial
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#142-local-and-global-extrema" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.2 Local and Global Extrema
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#143-zeros-and-extrema" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.3 Zeros and Extrema
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#144-extrema-of-polynomials-of-even-degree" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.4 Extrema of Polynomials of Even Degree
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#145-points-of-inflection" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.5 Points of Inflection
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#146-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.6 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-15-polynomial-functions-and-complex-zeros" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.5 — Polynomial Functions and Complex Zeros
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.5 — Polynomial Functions and Complex Zeros">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#151-zeros-and-factors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.1 Zeros and Factors
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#152-multiplicity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.2 Multiplicity
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#153-real-zeros-and-x-intercepts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.3 Real Zeros and \(x\)-Intercepts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#154-complex-conjugate-zeros-theorem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.4 Complex Conjugate Zeros Theorem
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#155-graphs-of-zeros-of-even-multiplicity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.5 Graphs of Zeros of Even Multiplicity
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#156-finding-the-degree-by-successive-differences" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.6 Finding the Degree by Successive Differences
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#157-even-and-odd-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.7 Even and Odd Functions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#158-examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.8 Examples
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-16-polynomial-functions-and-end-behavior" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.6 — Polynomial Functions and End Behavior
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.6 — Polynomial Functions and End Behavior">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#161-limit-language-for-end-behavior" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.6.1 Limit Language for End Behavior
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#162-what-determines-end-behavior" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.6.2 What Determines End Behavior
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#163-end-behavior-at-a-glance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.6.3 End Behavior at a Glance
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#164-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.6.4 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-17-rational-functions-and-end-behavior" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.7 — Rational Functions and End Behavior
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.7 — Rational Functions and End Behavior">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#171-definition-of-a-rational-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.7.1 Definition of a Rational Function
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#172-end-behavior-comparing-numerator-and-denominator-degrees" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.7.2 End Behavior: Comparing Numerator and Denominator Degrees
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#173-definition-of-a-horizontal-asymptote" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.7.3 Definition of a Horizontal Asymptote
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#174-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.7.4 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-18-rational-functions-and-zeros" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.8 — Rational Functions and Zeros
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.8 — Rational Functions and Zeros">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#181-zeros-of-a-rational-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.8.1 Zeros of a Rational Function
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#182-zeros-and-inequalities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.8.2 Zeros and Inequalities
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#183-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.8.3 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-19-rational-functions-and-vertical-asymptotes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.9 — Rational Functions and Vertical Asymptotes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.9 — Rational Functions and Vertical Asymptotes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#191-identifying-vertical-asymptotes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.9.1 Identifying Vertical Asymptotes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#192-limit-behavior-near-a-vertical-asymptote" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.9.2 Limit Behavior Near a Vertical Asymptote
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#193-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.9.3 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-110-rational-functions-and-holes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.10 — Rational Functions and Holes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.10 — Rational Functions and Holes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1101-identifying-holes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.10.1 Identifying Holes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1102-coordinates-of-a-hole" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.10.2 Coordinates of a Hole
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1103-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.10.3 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-111-equivalent-representations-of-polynomial-and-rational-expressions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.11 — Equivalent Representations of Polynomial and Rational Expressions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.11 — Equivalent Representations of Polynomial and Rational Expressions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1111-uses-of-different-forms" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.11.1 Uses of Different Forms
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1112-polynomial-long-division" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.11.2 Polynomial Long Division
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1113-binomial-theorem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.11.3 Binomial Theorem
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1114-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.11.4 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-112-transformations-of-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.12 — Transformations of Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.12 — Transformations of Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1121-additive-transformations-translations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.12.1 Additive Transformations — Translations
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1122-multiplicative-transformations-dilations-and-reflections" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.12.2 Multiplicative Transformations — Dilations and Reflections
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1123-combined-transformations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.12.3 Combined Transformations
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1124-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.12.4 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-113-function-model-selection-and-assumption-articulation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.13 — Function Model Selection and Assumption Articulation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.13 — Function Model Selection and Assumption Articulation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1131-choosing-among-function-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.13.1 Choosing Among Function Types
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1132-assumptions-and-limitations-of-a-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.13.2 Assumptions and Limitations of a Model
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1133-determining-the-degree-of-a-polynomial-from-the-number-of-points" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.13.3 Determining the Degree of a Polynomial from the Number of Points
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1134-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.13.4 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-114-function-model-construction-and-application" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.14 — Function Model Construction and Application
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.14 — Function Model Construction and Application">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1141-methods-for-constructing-a-function-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.14.1 Methods for Constructing a Function Model
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1142-rational-function-models" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.14.2 Rational Function Models
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1143-piecewise-function-models" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.14.3 Piecewise Function Models
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1144-using-a-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.14.4 Using a Model
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1145-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.14.5 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unit-1-quick-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📊 Unit 1 Quick Reference
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unit-1-common-mistakes-self-study-pitfalls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ⚠️ Unit 1 Common Mistakes (Self-Study Pitfalls)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="⚠️ Unit 1 Common Mistakes (Self-Study Pitfalls)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pitfall-1-confusing-holes-with-vertical-asymptotes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚫 Pitfall 1: Confusing Holes with Vertical Asymptotes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pitfall-2-mixing-up-end-behavior-of-polynomials-vs-rational-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚫 Pitfall 2: Mixing Up End Behavior of Polynomials vs Rational Functions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pitfall-3-incorrectly-identifying-even-odd-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚫 Pitfall 3: Incorrectly Identifying Even / Odd Functions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ultimate-one-line-summary-of-the-three-pitfalls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📝 Ultimate One-Line Summary of the Three Pitfalls
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unit02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 2: Exponential and Logarithmic Functions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unit03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 3: Trigonometric and Polar Functions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unit04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 4: Functions Involving Parameters, Vectors, and Matrices
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#topic-11-change-in-tandem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.1 — Change in Tandem
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.1 — Change in Tandem">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#111-what-is-a-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.1 What Is a Function?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#112-covariation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.2 Covariation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#113-increasing-and-decreasing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.3 Increasing and Decreasing
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#114-features-of-a-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.4 Features of a Graph
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#115-examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.5 Examples
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#116-sketching-a-graph-from-a-description" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.6 Sketching a Graph from a Description
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-12-rates-of-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.2 — Rates of Change
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.2 — Rates of Change">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#121-average-rate-of-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2.1 Average Rate of Change
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#122-rate-of-change-at-a-point" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2.2 Rate of Change at a Point
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#123-what-the-sign-of-a-rate-of-change-means" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2.3 What the Sign of a Rate of Change Means
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#124-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2.4 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-13-rates-of-change-in-linear-and-quadratic-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.3 — Rates of Change in Linear and Quadratic Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.3 — Rates of Change in Linear and Quadratic Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#131-rates-of-change-of-linear-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.1 Rates of Change of Linear Functions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#132-rates-of-change-of-quadratic-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.2 Rates of Change of Quadratic Functions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#133-secant-lines-and-concavity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.3 Secant Lines and Concavity
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#134-difference-patterns-of-linear-and-quadratic-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.4 Difference Patterns of Linear and Quadratic Functions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#135-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3.5 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-14-polynomial-functions-and-rates-of-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.4 — Polynomial Functions and Rates of Change
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.4 — Polynomial Functions and Rates of Change">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#141-definition-of-a-polynomial" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.1 Definition of a Polynomial
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#142-local-and-global-extrema" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.2 Local and Global Extrema
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#143-zeros-and-extrema" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.3 Zeros and Extrema
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#144-extrema-of-polynomials-of-even-degree" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.4 Extrema of Polynomials of Even Degree
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#145-points-of-inflection" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.5 Points of Inflection
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#146-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4.6 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-15-polynomial-functions-and-complex-zeros" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.5 — Polynomial Functions and Complex Zeros
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.5 — Polynomial Functions and Complex Zeros">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#151-zeros-and-factors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.1 Zeros and Factors
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#152-multiplicity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.2 Multiplicity
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#153-real-zeros-and-x-intercepts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.3 Real Zeros and \(x\)-Intercepts
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#154-complex-conjugate-zeros-theorem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.4 Complex Conjugate Zeros Theorem
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#155-graphs-of-zeros-of-even-multiplicity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.5 Graphs of Zeros of Even Multiplicity
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#156-finding-the-degree-by-successive-differences" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.6 Finding the Degree by Successive Differences
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#157-even-and-odd-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.7 Even and Odd Functions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#158-examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5.8 Examples
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-16-polynomial-functions-and-end-behavior" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.6 — Polynomial Functions and End Behavior
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.6 — Polynomial Functions and End Behavior">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#161-limit-language-for-end-behavior" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.6.1 Limit Language for End Behavior
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#162-what-determines-end-behavior" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.6.2 What Determines End Behavior
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#163-end-behavior-at-a-glance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.6.3 End Behavior at a Glance
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#164-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.6.4 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-17-rational-functions-and-end-behavior" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.7 — Rational Functions and End Behavior
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.7 — Rational Functions and End Behavior">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#171-definition-of-a-rational-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.7.1 Definition of a Rational Function
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#172-end-behavior-comparing-numerator-and-denominator-degrees" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.7.2 End Behavior: Comparing Numerator and Denominator Degrees
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#173-definition-of-a-horizontal-asymptote" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.7.3 Definition of a Horizontal Asymptote
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#174-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.7.4 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-18-rational-functions-and-zeros" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.8 — Rational Functions and Zeros
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.8 — Rational Functions and Zeros">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#181-zeros-of-a-rational-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.8.1 Zeros of a Rational Function
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#182-zeros-and-inequalities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.8.2 Zeros and Inequalities
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#183-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.8.3 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-19-rational-functions-and-vertical-asymptotes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.9 — Rational Functions and Vertical Asymptotes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.9 — Rational Functions and Vertical Asymptotes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#191-identifying-vertical-asymptotes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.9.1 Identifying Vertical Asymptotes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#192-limit-behavior-near-a-vertical-asymptote" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.9.2 Limit Behavior Near a Vertical Asymptote
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#193-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.9.3 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-110-rational-functions-and-holes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.10 — Rational Functions and Holes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.10 — Rational Functions and Holes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1101-identifying-holes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.10.1 Identifying Holes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1102-coordinates-of-a-hole" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.10.2 Coordinates of a Hole
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1103-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.10.3 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-111-equivalent-representations-of-polynomial-and-rational-expressions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.11 — Equivalent Representations of Polynomial and Rational Expressions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.11 — Equivalent Representations of Polynomial and Rational Expressions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1111-uses-of-different-forms" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.11.1 Uses of Different Forms
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1112-polynomial-long-division" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.11.2 Polynomial Long Division
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1113-binomial-theorem" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.11.3 Binomial Theorem
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1114-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.11.4 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-112-transformations-of-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.12 — Transformations of Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.12 — Transformations of Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1121-additive-transformations-translations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.12.1 Additive Transformations — Translations
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1122-multiplicative-transformations-dilations-and-reflections" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.12.2 Multiplicative Transformations — Dilations and Reflections
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1123-combined-transformations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.12.3 Combined Transformations
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1124-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.12.4 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-113-function-model-selection-and-assumption-articulation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.13 — Function Model Selection and Assumption Articulation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.13 — Function Model Selection and Assumption Articulation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1131-choosing-among-function-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.13.1 Choosing Among Function Types
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1132-assumptions-and-limitations-of-a-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.13.2 Assumptions and Limitations of a Model
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1133-determining-the-degree-of-a-polynomial-from-the-number-of-points" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.13.3 Determining the Degree of a Polynomial from the Number of Points
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1134-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.13.4 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-114-function-model-construction-and-application" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 1.14 — Function Model Construction and Application
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 1.14 — Function Model Construction and Application">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1141-methods-for-constructing-a-function-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.14.1 Methods for Constructing a Function Model
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1142-rational-function-models" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.14.2 Rational Function Models
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1143-piecewise-function-models" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.14.3 Piecewise Function Models
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1144-using-a-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.14.4 Using a Model
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1145-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.14.5 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unit-1-quick-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📊 Unit 1 Quick Reference
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unit-1-common-mistakes-self-study-pitfalls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ⚠️ Unit 1 Common Mistakes (Self-Study Pitfalls)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="⚠️ Unit 1 Common Mistakes (Self-Study Pitfalls)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pitfall-1-confusing-holes-with-vertical-asymptotes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚫 Pitfall 1: Confusing Holes with Vertical Asymptotes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pitfall-2-mixing-up-end-behavior-of-polynomials-vs-rational-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚫 Pitfall 2: Mixing Up End Behavior of Polynomials vs Rational Functions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pitfall-3-incorrectly-identifying-even-odd-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🚫 Pitfall 3: Incorrectly Identifying Even / Odd Functions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ultimate-one-line-summary-of-the-three-pitfalls" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📝 Ultimate One-Line Summary of the Three Pitfalls
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="unit-1-polynomial-and-rational-functions">Unit 1: Polynomial and Rational Functions<a class="headerlink" href="#unit-1-polynomial-and-rational-functions" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>Multiple-choice weighting</strong>　30%–40%<br />
+<strong>Suggested class periods</strong>　30–40, Topics 1.1–1.14<br />
+<strong>Core topics</strong>　Polynomial and rational functions</p>
+</blockquote>
+<hr />
+<p><a id="fix-1-01"></a></p>
+<h2 id="topic-11-change-in-tandem">🔹 TOPIC 1.1 — Change in Tandem<a class="headerlink" href="#topic-11-change-in-tandem" title="Permanent link">&para;</a></h2>
+<h3 id="111-what-is-a-function">1.1.1 What Is a Function?<a class="headerlink" href="#111-what-is-a-function" title="Permanent link">&para;</a></h3>
+<p>A <strong>function</strong> is a mathematical relation that maps a set of input values to a set of output values such that <strong>each input value maps to exactly one output value</strong>.</p>
+<div class="arithmatex">\[
+f:X\to Y,\qquad \operatorname{range}(f)=\{f(x):x\in X\}\subseteq Y
+\]</div>
+<ul>
+<li><strong>Domain</strong>: the set of all input values</li>
+<li><strong>Range</strong>: the set of outputs actually attained; it can be smaller than the target set <span class="arithmatex">\(Y\)</span>.</li>
+<li><strong>Independent variable</strong>: the variable representing the input, usually written <span class="arithmatex">\(x\)</span></li>
+<li><strong>Dependent variable</strong>: the variable representing the output, usually written <span class="arithmatex">\(y\)</span> or <span class="arithmatex">\(f(x)\)</span></li>
+</ul>
+<blockquote>
+<p>A function rule can be expressed in four ways:
+1. <strong>Analytical</strong> — <span class="arithmatex">\(f(x) = x^2 + 1\)</span>
+2. <strong>Graphical</strong> — a curve in the coordinate plane
+3. <strong>Numerical</strong> — pairs of values in a table
+4. <strong>Verbal</strong> — "how distance changes over time"</p>
+</blockquote>
+<h3 id="112-covariation">1.1.2 Covariation<a class="headerlink" href="#112-covariation" title="Permanent link">&para;</a></h3>
+<p><a id="fix-1-02"></a></p>
+<p>Two quantities vary together according to a function rule. Even when the input changes, the output may stay the same. For <span class="arithmatex">\(f(x)=x^2\)</span>, the <strong>image</strong> of the input <span class="arithmatex">\(2\)</span> is <span class="arithmatex">\(4\)</span>, and the <strong>preimage</strong> of the output <span class="arithmatex">\(4\)</span> is the set <span class="arithmatex">\(\{-2,2\}\)</span>.</p>
+<p><strong>To decide whether two functions are equal</strong>, first compare their domains, then check whether every input gives the same output. For example, <span class="arithmatex">\(\frac{x^2-1}{x-1}\)</span> and <span class="arithmatex">\(x+1\)</span> take the same value whenever <span class="arithmatex">\(x\ne1\)</span>. The first expression is undefined at <span class="arithmatex">\(1\)</span>, so with their natural domains they are two different functions.</p>
+<h3 id="113-increasing-and-decreasing">1.1.3 Increasing and Decreasing<a class="headerlink" href="#113-increasing-and-decreasing" title="Permanent link">&para;</a></h3>
+<p><strong>Increasing function</strong>: on an interval of the domain, the output always increases as the input increases.</p>
+<div class="arithmatex">\[
+\text{For all } a, b \text{ in the interval, if } a &lt; b, \text{ then } f(a) &lt; f(b).
+\]</div>
+<p><strong>Decreasing function</strong>: on an interval of the domain, the output always decreases as the input increases.</p>
+<div class="arithmatex">\[
+\text{For all } a, b \text{ in the interval, if } a &lt; b, \text{ then } f(a) &gt; f(b).
+\]</div>
+<h3 id="114-features-of-a-graph">1.1.4 Features of a Graph<a class="headerlink" href="#114-features-of-a-graph" title="Permanent link">&para;</a></h3>
+<p><strong>Concavity</strong>:
+- <strong>Concave up</strong>: an interval on which the rate of change is increasing
+- <strong>Concave down</strong>: an interval on which the rate of change is decreasing</p>
+<p><strong>Zeros</strong>: when the output is <span class="arithmatex">\(0\)</span>, the graph meets the <span class="arithmatex">\(x\)</span>-axis, and the corresponding input is called a zero of the function:</p>
+<div class="arithmatex">\[
+f(x) = 0 \;\Longrightarrow\; x \text{ is a zero of } f
+\]</div>
+<h3 id="115-examples">1.1.5 Examples<a class="headerlink" href="#115-examples" title="Permanent link">&para;</a></h3>
+<p><a id="fix-1-04"></a></p>
+<blockquote>
+<p><strong>Example 1.</strong> Given the function <span class="arithmatex">\(f(x) = x^2 - 4\)</span>, is the function increasing or decreasing on the interval <span class="arithmatex">\([-3, 0]\)</span>?</p>
+<p><strong>Solution</strong> Take any <span class="arithmatex">\(-3\le u&lt;v\le0\)</span>. Then <span class="arithmatex">\(v-u&gt;0\)</span> and <span class="arithmatex">\(u+v&lt;0\)</span>. Since <span class="arithmatex">\(f(v)-f(u)=(v-u)(u+v)&lt;0\)</span>, the function is strictly decreasing on the entire interval.</p>
+<p>Comparing the endpoints alone is not enough. On <span class="arithmatex">\([-2,1]\)</span>, the endpoint values of <span class="arithmatex">\(x^2\)</span> drop from 4 to 1, yet the graph first falls and then rises.</p>
+</blockquote>
+<p><a id="fix-1-05"></a></p>
+<blockquote>
+<p><strong>Example 2.</strong> Can the table below alone establish that the function is increasing on the entire interval <span class="arithmatex">\([1,5]\)</span>?</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><span class="arithmatex">\(x\)</span></th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(f(x)\)</span></td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">18</td>
+<td style="text-align: center;">25</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Solution</strong> We can only say that the five sampled values increase in order. If <span class="arithmatex">\((1.5,2)\)</span> is inserted into the original table and the points are joined in order by line segments, the curve first drops from <span class="arithmatex">\((1,3)\)</span> to <span class="arithmatex">\((1.5,2)\)</span> and still passes through every original data point. The table does not guarantee that the function increases between the sample points.</p>
+</blockquote>
+<p><a id="fix-1-03"></a></p>
+<h3 id="116-sketching-a-graph-from-a-description">1.1.6 Sketching a Graph from a Description<a class="headerlink" href="#116-sketching-a-graph-from-a-description" title="Permanent link">&para;</a></h3>
+<p><strong>Task</strong> A tank initially holds 2 L of water. For the first 3 minutes, water flows in at 2 L per minute; the pump then stops for 2 minutes; finally, the tank drains at an increasing rate for 3 minutes until it is empty. Use time <span class="arithmatex">\(t\)</span> on the horizontal axis and volume <span class="arithmatex">\(V\)</span> on the vertical axis.</p>
+<p>First mark <span class="arithmatex">\((0,2),(3,8),(5,8),(8,0)\)</span>. For constant-rate filling, draw a line segment of slope 2; for the pause, draw a horizontal segment; while draining, the slope becomes increasingly negative, so draw a decreasing, concave-down curve. The final segment can be drawn in several ways; one of them is shown below.</p>
+<p><img alt="Water volume rises at a constant rate, stays level, then falls at an increasing rate" src="../figures/tank.svg" /></p>
+<hr />
+<h2 id="topic-12-rates-of-change">🔹 TOPIC 1.2 — Rates of Change<a class="headerlink" href="#topic-12-rates-of-change" title="Permanent link">&para;</a></h2>
+<h3 id="121-average-rate-of-change">1.2.1 Average Rate of Change<a class="headerlink" href="#121-average-rate-of-change" title="Permanent link">&para;</a></h3>
+<p>The <strong>average rate of change</strong> of a function on the interval <span class="arithmatex">\([a, b]\)</span> is defined as the ratio of the change in output to the change in input:</p>
+<div class="arithmatex">\[
+\text{AROC} = \frac{\Delta y}{\Delta x} = \frac{f(b) - f(a)}{b - a}
+\]</div>
+<p>Geometric meaning: this is the slope of the <strong>secant line</strong> from the point <span class="arithmatex">\((a, f(a))\)</span> to the point <span class="arithmatex">\((b, f(b))\)</span>.</p>
+<h3 id="122-rate-of-change-at-a-point">1.2.2 Rate of Change at a Point<a class="headerlink" href="#122-rate-of-change-at-a-point" title="Permanent link">&para;</a></h3>
+<p>How fast does the output change relative to the input near a point? Computing the average rate of change on a small interval containing that point estimates the local rate of change. Near an endpoint, use the side that is available within the domain.</p>
+<p><a id="fix-1-06"></a></p>
+<p><strong>Comparing rates at two locations</strong> For <span class="arithmatex">\(f(x)=x^2+2x\)</span>, take an interval of length <span class="arithmatex">\(h&gt;0\)</span> starting at <span class="arithmatex">\(a\)</span>; the secant slope is</p>
+<div class="arithmatex">\[
+\frac{f(a+h)-f(a)}{h}=2a+2+h.
+\]</div>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Interval length <span class="arithmatex">\(h\)</span></th>
+<th style="text-align: right;">Starting at <span class="arithmatex">\(a=1\)</span></th>
+<th style="text-align: right;">Starting at <span class="arithmatex">\(a=4\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;"><span class="arithmatex">\(0.1\)</span></td>
+<td style="text-align: right;"><span class="arithmatex">\(4.1\)</span></td>
+<td style="text-align: right;"><span class="arithmatex">\(10.1\)</span></td>
+</tr>
+<tr>
+<td style="text-align: right;"><span class="arithmatex">\(0.01\)</span></td>
+<td style="text-align: right;"><span class="arithmatex">\(4.01\)</span></td>
+<td style="text-align: right;"><span class="arithmatex">\(10.01\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>Both comparisons support the same conclusion: the function rises faster near 4. The numbers in the table are average rates on small intervals.</p>
+<h3 id="123-what-the-sign-of-a-rate-of-change-means">1.2.3 What the Sign of a Rate of Change Means<a class="headerlink" href="#123-what-the-sign-of-a-rate-of-change-means" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Sign of the rate of change</th>
+<th>When the rate has that sign throughout the interval in question</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Positive</td>
+<td>One quantity increases as the other quantity increases</td>
+</tr>
+<tr>
+<td>Negative</td>
+<td>One quantity decreases as the other quantity increases</td>
+</tr>
+</tbody>
+</table>
+<p>If only the <strong>average</strong> rate of change over the entire interval is known, its sign can only indicate the net change between the endpoints.</p>
+<h3 id="124-example">1.2.4 Example<a class="headerlink" href="#124-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example.</strong> Given <span class="arithmatex">\(f(x) = x^2 + 2x\)</span>, find the average rate of change on the interval <span class="arithmatex">\([1, 4]\)</span>.</p>
+<p><strong>Solution</strong>:</p>
+<div class="arithmatex">\[
+f(1) = 1^2 + 2(1) = 1 + 2 = 3
+\]</div>
+<div class="arithmatex">\[
+f(4) = 4^2 + 2(4) = 16 + 8 = 24
+\]</div>
+<div class="arithmatex">\[
+\text{AROC} = \frac{f(4) - f(1)}{4 - 1} = \frac{24 - 3}{3} = \frac{21}{3} = 7
+\]</div>
+</blockquote>
+<hr />
+<h2 id="topic-13-rates-of-change-in-linear-and-quadratic-functions">🔹 TOPIC 1.3 — Rates of Change in Linear and Quadratic Functions<a class="headerlink" href="#topic-13-rates-of-change-in-linear-and-quadratic-functions" title="Permanent link">&para;</a></h2>
+<h3 id="131-rates-of-change-of-linear-functions">1.3.1 Rates of Change of Linear Functions<a class="headerlink" href="#131-rates-of-change-of-linear-functions" title="Permanent link">&para;</a></h3>
+<p>For a <strong>linear function</strong> <span class="arithmatex">\(f(x) = mx + b\)</span>, the average rate of change over an interval of <strong>any length</strong> is the <strong>constant</strong> slope <span class="arithmatex">\(m\)</span>:</p>
+<div class="arithmatex">\[
+\frac{f(b) - f(a)}{b - a} = m \quad \text{for all } a \neq b
+\]</div>
+<h3 id="132-rates-of-change-of-quadratic-functions">1.3.2 Rates of Change of Quadratic Functions<a class="headerlink" href="#132-rates-of-change-of-quadratic-functions" title="Permanent link">&para;</a></h3>
+<p>For a <strong>quadratic function</strong> <span class="arithmatex">\(f(x) = ax^2 + bx + c\)</span> (<span class="arithmatex">\(a \neq 0\)</span>):</p>
+<p><a id="fix-1-09"></a></p>
+<p>Take a fixed step <span class="arithmatex">\(h&gt;0\)</span>. The average rate of change from <span class="arithmatex">\(x\)</span> to <span class="arithmatex">\(x+h\)</span> is a linear expression in the starting point <span class="arithmatex">\(x\)</span>:</p>
+<div class="arithmatex">\[
+M(x)=\frac{f(x+h)-f(x)}h=2ax+ah+b.
+\]</div>
+<p>Moving the starting point another <span class="arithmatex">\(h\)</span> to the right gives <span class="arithmatex">\(M(x+h)-M(x)=2ah\)</span>. The first output difference is <span class="arithmatex">\(hM(x)\)</span>, so the <strong>second difference is <span class="arithmatex">\(2ah^2\)</span></strong>. Only after dividing the difference of consecutive slopes by the step do we obtain <span class="arithmatex">\(2a\)</span>, the rate of change of the average rate of change with respect to the starting point.</p>
+<p>For example, <span class="arithmatex">\(f(x)=x^2\)</span> has outputs <span class="arithmatex">\(0,4,16\)</span> at <span class="arithmatex">\(0,2,4\)</span>. The first differences are <span class="arithmatex">\(4,12\)</span>, the second difference is 8, the two secant slopes are <span class="arithmatex">\(2,6\)</span>, and the difference of the slopes is 4. With a step of 1, the distinction among these numbers is easily overlooked.</p>
+<h3 id="133-secant-lines-and-concavity">1.3.3 Secant Lines and Concavity<a class="headerlink" href="#133-secant-lines-and-concavity" title="Permanent link">&para;</a></h3>
+<p>The average rate of change on the closed interval <span class="arithmatex">\([a, b]\)</span> equals the slope of the secant line from the point <span class="arithmatex">\((a, f(a))\)</span> to the point <span class="arithmatex">\((b, f(b))\)</span>.</p>
+<p><strong>Concavity and rates of change</strong>:
+- When the average rates of change on all small intervals are <strong>increasing</strong> → the graph is <strong>concave up</strong>
+- When the average rates of change on all small intervals are <strong>decreasing</strong> → the graph is <strong>concave down</strong></p>
+<h3 id="134-difference-patterns-of-linear-and-quadratic-functions">1.3.4 Difference Patterns of Linear and Quadratic Functions<a class="headerlink" href="#134-difference-patterns-of-linear-and-quadratic-functions" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Function type</th>
+<th style="text-align: center;">First differences (equally spaced)</th>
+<th style="text-align: center;">Second differences (equally spaced)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>Linear</strong></td>
+<td style="text-align: center;"><strong>Constant</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(0\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Quadratic</strong></td>
+<td style="text-align: center;">Changing linearly</td>
+<td style="text-align: center;"><strong>Constant</strong> (nonzero)</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Check</strong> Starting at <span class="arithmatex">\(x=0\)</span> and increasing by 1 each time, <span class="arithmatex">\(f(x)=2x+3\)</span> has first differences equal to 2. For <span class="arithmatex">\(f(x)=x^2\)</span>, the first differences are <span class="arithmatex">\(1,3,5,7,\ldots\)</span> and the second differences are 2.</p>
+</blockquote>
+<h3 id="135-example">1.3.5 Example<a class="headerlink" href="#135-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example.</strong> How do the average rates of change of <span class="arithmatex">\(f(x) = 3x + 5\)</span> and <span class="arithmatex">\(g(x) = 2x^2 - 1\)</span> differ on intervals of equal length?</p>
+<p><strong>Solution</strong>:
+- <span class="arithmatex">\(f(x)=3x+5\)</span> is a linear function, so its average rate of change is always <span class="arithmatex">\(3\)</span> (a constant).
+- <span class="arithmatex">\(g(x)=2x^2-1\)</span> is a quadratic function. When <span class="arithmatex">\(x\)</span> increases in equally spaced steps of <span class="arithmatex">\(1\)</span>:
+  <span class="arithmatex">\(g(1)=1\)</span>, <span class="arithmatex">\(g(2)=7\)</span>, <span class="arithmatex">\(g(3)=17\)</span>, <span class="arithmatex">\(g(4)=31\)</span>
+  First differences: <span class="arithmatex">\(6, 10, 14\)</span> (increasing linearly)
+  Second differences: <span class="arithmatex">\(4, 4\)</span> (constant)</p>
+</blockquote>
+<hr />
+<h2 id="topic-14-polynomial-functions-and-rates-of-change">🔹 TOPIC 1.4 — Polynomial Functions and Rates of Change<a class="headerlink" href="#topic-14-polynomial-functions-and-rates-of-change" title="Permanent link">&para;</a></h2>
+<h3 id="141-definition-of-a-polynomial">1.4.1 Definition of a Polynomial<a class="headerlink" href="#141-definition-of-a-polynomial" title="Permanent link">&para;</a></h3>
+<p><a id="fix-1-10"></a></p>
+<p>This unit considers polynomials with real coefficients. A nonconstant polynomial can be written as</p>
+<div class="arithmatex">\[
+p(x)=\sum_{k=0}^{n}a_kx^k,\qquad a_k\in\mathbb R,\quad n\ge1,\quad a_n\ne0.
+\]</div>
+<p>Here <span class="arithmatex">\(n\)</span> is a positive integer, the degree. The leading term is <span class="arithmatex">\(a_nx^n\)</span>, and the leading coefficient is <span class="arithmatex">\(a_n\)</span>. A <strong>nonzero constant</strong> has degree 0. In this course the degree of the zero polynomial is left undefined.</p>
+<h3 id="142-local-and-global-extrema">1.4.2 Local and Global Extrema<a class="headerlink" href="#142-local-and-global-extrema" title="Permanent link">&para;</a></h3>
+<p><a id="fix-1-11"></a></p>
+<p>Let <span class="arithmatex">\(c\)</span> belong to the domain. Before comparing values, first specify the scope over which the comparison is made.</p>
+<table>
+<thead>
+<tr>
+<th>Scope of comparison</th>
+<th>Maximum condition</th>
+<th>Minimum condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Local: there is an open interval <span class="arithmatex">\(I\)</span> containing <span class="arithmatex">\(c\)</span>, and values are compared for all <span class="arithmatex">\(x\in I\cap\text{domain}\)</span></td>
+<td><span class="arithmatex">\(p(c)\ge p(x)\)</span></td>
+<td><span class="arithmatex">\(p(c)\le p(x)\)</span></td>
+</tr>
+<tr>
+<td>Global: every <span class="arithmatex">\(x\)</span> in the domain is compared</td>
+<td><span class="arithmatex">\(p(c)\ge p(x)\)</span></td>
+<td><span class="arithmatex">\(p(c)\le p(x)\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>A local maximum occurs where the function changes from increasing to decreasing, and a local minimum occurs where it changes from decreasing to increasing. On a restricted domain, also check the endpoints <strong>included in the domain</strong>.</p>
+<p><strong>Counterexample</strong> The polynomial <span class="arithmatex">\(p(x)=x^3-3x\)</span> has a local maximum of 2 at <span class="arithmatex">\(x=-1\)</span>, because <span class="arithmatex">\(p(x)-2=(x+1)^2(x-2)\)</span> is nonpositive on some open interval containing <span class="arithmatex">\(-1\)</span>. However, as <span class="arithmatex">\(x\)</span> increases without bound to the right, <span class="arithmatex">\(p(x)\)</span> also increases without bound, so the function has no global maximum.</p>
+<h3 id="143-zeros-and-extrema">1.4.3 Zeros and Extrema<a class="headerlink" href="#143-zeros-and-extrema" title="Permanent link">&para;</a></h3>
+<p>Between <strong>any two distinct real zeros</strong> of a nonconstant polynomial, there is at least one input at which the polynomial has a local maximum or a local minimum.</p>
+<div class="arithmatex">\[
+\text{If } f(a) = f(b) = 0 \text{ and } a &lt; b, \text{ then } \exists c \in (a, b) \text{ such that } f(c) \text{ is a local extremum.}
+\]</div>
+<h3 id="144-extrema-of-polynomials-of-even-degree">1.4.4 Extrema of Polynomials of Even Degree<a class="headerlink" href="#144-extrema-of-polynomials-of-even-degree" title="Permanent link">&para;</a></h3>
+<p><a id="fix-1-12"></a></p>
+<p>On the <strong>entire real line</strong>, a polynomial of positive even degree has either a global maximum or a global minimum, but not both. A constant function attains both a maximum and a minimum at every point. If the domain is restricted to a closed interval, check the endpoints separately; for example, <span class="arithmatex">\(x^2\)</span> has minimum 0 and maximum 1 on <span class="arithmatex">\([-1,1]\)</span>.</p>
+<ul>
+<li>If <span class="arithmatex">\(a_n &gt; 0\)</span> (positive leading coefficient): there is a <strong>global minimum</strong> (both ends tend to <span class="arithmatex">\(+\infty\)</span>)</li>
+<li>If <span class="arithmatex">\(a_n &lt; 0\)</span> (negative leading coefficient): there is a <strong>global maximum</strong> (both ends tend to <span class="arithmatex">\(-\infty\)</span>)</li>
+</ul>
+<h3 id="145-points-of-inflection">1.4.5 Points of Inflection<a class="headerlink" href="#145-points-of-inflection" title="Permanent link">&para;</a></h3>
+<p>A <strong>point of inflection</strong> occurs at an input where the rate of change changes from increasing to decreasing, or from decreasing to increasing. That is, it is a point where the graph changes from <strong>concave up to concave down</strong> or from <strong>concave down to concave up</strong>.</p>
+<p><a id="fix-1-07"></a></p>
+<p>For example, <span class="arithmatex">\(y=x^3\)</span> changes from concave down to concave up across the origin, so the origin is a point of inflection. The graph of <span class="arithmatex">\(y=x^4\)</span> is concave up on both sides of the origin, and the origin is a local minimum. To identify a point of inflection, check the direction of concavity on both sides.</p>
+<h3 id="146-example">1.4.6 Example<a class="headerlink" href="#146-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example.</strong> Determine the global extrema of <span class="arithmatex">\(p(x) = x^4 - 4x^2\)</span>.</p>
+<p><strong>Solution</strong> Completing the square gives <span class="arithmatex">\(p(x)=(x^2-2)^2-4\ge-4\)</span>. Equality holds when <span class="arithmatex">\(x=\pm\sqrt2\)</span>, so the global minimum is <span class="arithmatex">\(-4\)</span>. Both ends rise without bound, so there is no global maximum.</p>
+</blockquote>
+<hr />
+<h2 id="topic-15-polynomial-functions-and-complex-zeros">🔹 TOPIC 1.5 — Polynomial Functions and Complex Zeros<a class="headerlink" href="#topic-15-polynomial-functions-and-complex-zeros" title="Permanent link">&para;</a></h2>
+<h3 id="151-zeros-and-factors">1.5.1 Zeros and Factors<a class="headerlink" href="#151-zeros-and-factors" title="Permanent link">&para;</a></h3>
+<p>If <span class="arithmatex">\(a\)</span> is a complex number and <span class="arithmatex">\(p(a) = 0\)</span>, then <span class="arithmatex">\(a\)</span> is called a <strong>zero</strong> of the polynomial <span class="arithmatex">\(p\)</span> or a <strong>root</strong> of the equation <span class="arithmatex">\(p(x) = 0\)</span>.</p>
+<ul>
+<li>If <span class="arithmatex">\(a\)</span> is real, then <span class="arithmatex">\((x - a)\)</span> is a <strong>linear factor</strong> of <span class="arithmatex">\(p(x)\)</span> <strong>if and only if</strong> <span class="arithmatex">\(a\)</span> is a zero of <span class="arithmatex">\(p\)</span>.</li>
+</ul>
+<div class="arithmatex">\[
+p(a) = 0 \iff (x - a) \text{ is a factor of } p(x)
+\]</div>
+<h3 id="152-multiplicity">1.5.2 Multiplicity<a class="headerlink" href="#152-multiplicity" title="Permanent link">&para;</a></h3>
+<p>If the linear factor <span class="arithmatex">\((x - a)\)</span> is repeated <span class="arithmatex">\(n\)</span> times, then the corresponding zero <span class="arithmatex">\(a\)</span> has <strong>multiplicity</strong> <span class="arithmatex">\(n\)</span>:</p>
+<div class="arithmatex">\[
+p(x) = (x - a)^n \cdot q(x), \quad q(a) \neq 0 \;\Longrightarrow\; \text{zero } a \text{ has multiplicity } n
+\]</div>
+<p><strong>Fundamental Theorem of Algebra</strong>: a polynomial of degree <span class="arithmatex">\(n\)</span> has exactly <span class="arithmatex">\(n\)</span> complex zeros, counted with multiplicity.</p>
+<h3 id="153-real-zeros-and-x-intercepts">1.5.3 Real Zeros and <span class="arithmatex">\(x\)</span>-Intercepts<a class="headerlink" href="#153-real-zeros-and-x-intercepts" title="Permanent link">&para;</a></h3>
+<p>If <span class="arithmatex">\(a\)</span> is a real zero of a polynomial <span class="arithmatex">\(p\)</span>, then the graph of <span class="arithmatex">\(y = p(x)\)</span> has an <strong><span class="arithmatex">\(x\)</span>-intercept</strong> at the point <span class="arithmatex">\((a, 0)\)</span>.</p>
+<p>Real zeros can serve as endpoints of the solution intervals of polynomial inequalities:</p>
+<div class="arithmatex">\[
+p(x) &gt; 0 \text{ or } p(x) &lt; 0
+\]</div>
+<h3 id="154-complex-conjugate-zeros-theorem">1.5.4 Complex Conjugate Zeros Theorem<a class="headerlink" href="#154-complex-conjugate-zeros-theorem" title="Permanent link">&para;</a></h3>
+<p>If <span class="arithmatex">\(a + bi\)</span> is a nonreal zero (<span class="arithmatex">\(b \neq 0\)</span>) of a polynomial <span class="arithmatex">\(p\)</span>, then <span class="arithmatex">\(a - bi\)</span> is also a zero of <span class="arithmatex">\(p\)</span>.</p>
+<div class="arithmatex">\[
+p(a + bi) = 0 \;\Longrightarrow\; p(a - bi) = 0
+\]</div>
+<p>(provided that all coefficients of the polynomial are real.)</p>
+<h3 id="155-graphs-of-zeros-of-even-multiplicity">1.5.5 Graphs of Zeros of Even Multiplicity<a class="headerlink" href="#155-graphs-of-zeros-of-even-multiplicity" title="Permanent link">&para;</a></h3>
+<p>If a real zero <span class="arithmatex">\(a\)</span> has <strong>even multiplicity</strong>, then near <span class="arithmatex">\(x = a\)</span> the sign of the output <strong>does not change</strong>. The graph <strong>touches</strong> the <span class="arithmatex">\(x\)</span>-axis at <span class="arithmatex">\(x = a\)</span> without crossing it.</p>
+<ul>
+<li>Even multiplicity: the graph <strong>bounces</strong> (tangent to the <span class="arithmatex">\(x\)</span>-axis)</li>
+<li>Odd multiplicity: the graph <strong>crosses</strong> the <span class="arithmatex">\(x\)</span>-axis</li>
+</ul>
+<h3 id="156-finding-the-degree-by-successive-differences">1.5.6 Finding the Degree by Successive Differences<a class="headerlink" href="#156-finding-the-degree-by-successive-differences" title="Permanent link">&para;</a></h3>
+<p><a id="fix-1-13"></a></p>
+<p>For a nonconstant polynomial, take a fixed nonzero step. Across the entire equally spaced sequence, the first order at which a <strong>nonzero constant difference</strong> appears is the degree. Each round of differencing lowers the degree by one.</p>
+<table>
+<thead>
+<tr>
+<th><span class="arithmatex">\(x\)</span></th>
+<th style="text-align: right;">0</th>
+<th style="text-align: right;">1</th>
+<th style="text-align: right;">2</th>
+<th style="text-align: right;">3</th>
+<th style="text-align: right;">4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="arithmatex">\(x^2\)</span></td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">16</td>
+</tr>
+<tr>
+<td>First differences</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr>
+<td>Second differences</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+</tr>
+</tbody>
+</table>
+<p>A finite table supports a quadratic model but cannot uniquely determine the function outside the table. When only one difference value remains, there is also not enough data to decide whether it is constant.</p>
+<h3 id="157-even-and-odd-functions">1.5.7 Even and Odd Functions<a class="headerlink" href="#157-even-and-odd-functions" title="Permanent link">&para;</a></h3>
+<p>In this section the domain is symmetric about 0.</p>
+<p><strong>Even function</strong>:</p>
+<div class="arithmatex">\[
+f(-x) = f(x) \quad \text{the graph is symmetric about } x = 0 \text{ (the } y\text{-axis)}
+\]</div>
+<p>For <span class="arithmatex">\(p(x) = a_n x^n\)</span>, if <span class="arithmatex">\(n\)</span> is even, the function is even.</p>
+<p><strong>Odd function</strong>:</p>
+<div class="arithmatex">\[
+f(-x) = -f(x) \quad \text{the graph is symmetric about the origin } (0, 0)
+\]</div>
+<p>For <span class="arithmatex">\(p(x) = a_n x^n\)</span>, if <span class="arithmatex">\(n\)</span> is odd, the function is odd.</p>
+<h3 id="158-examples">1.5.8 Examples<a class="headerlink" href="#158-examples" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example 1.</strong> What are the zeros of the polynomial <span class="arithmatex">\(p(x) = (x-1)^3 (x+2)^2\)</span>, and what is the multiplicity of each zero?</p>
+<p><strong>Solution</strong>:
+- <span class="arithmatex">\(x = 1\)</span>, multiplicity <span class="arithmatex">\(3\)</span> (odd) → the graph crosses the <span class="arithmatex">\(x\)</span>-axis
+- <span class="arithmatex">\(x = -2\)</span>, multiplicity <span class="arithmatex">\(2\)</span> (even) → the graph touches the <span class="arithmatex">\(x\)</span>-axis</p>
+<p><strong>Example 2.</strong> Given <span class="arithmatex">\(p(x) = x^4 - 1\)</span>, find all zeros.</p>
+<p><strong>Solution</strong>:</p>
+<div class="arithmatex">\[
+x^4 - 1 = (x^2 - 1)(x^2 + 1) = (x-1)(x+1)(x^2+1)
+\]</div>
+<p>Real zeros: <span class="arithmatex">\(x = 1\)</span>, <span class="arithmatex">\(x = -1\)</span>; complex zeros: <span class="arithmatex">\(x = i\)</span>, <span class="arithmatex">\(x = -i\)</span> (a conjugate pair). There are <span class="arithmatex">\(4\)</span> zeros in all, counted with multiplicity, consistent with a polynomial of degree <span class="arithmatex">\(4\)</span>.</p>
+</blockquote>
+<hr />
+<h2 id="topic-16-polynomial-functions-and-end-behavior">🔹 TOPIC 1.6 — Polynomial Functions and End Behavior<a class="headerlink" href="#topic-16-polynomial-functions-and-end-behavior" title="Permanent link">&para;</a></h2>
+<h3 id="161-limit-language-for-end-behavior">1.6.1 Limit Language for End Behavior<a class="headerlink" href="#161-limit-language-for-end-behavior" title="Permanent link">&para;</a></h3>
+<p>As the input increases without bound (<span class="arithmatex">\(x \to +\infty\)</span>), the output of a nonconstant polynomial either increases without bound or decreases without bound:</p>
+<div class="arithmatex">\[
+\lim_{x \to +\infty} p(x) = +\infty \quad\text{or}\quad \lim_{x \to +\infty} p(x) = -\infty
+\]</div>
+<p>As the input decreases without bound (<span class="arithmatex">\(x \to -\infty\)</span>), similarly:</p>
+<div class="arithmatex">\[
+\lim_{x \to -\infty} p(x) = +\infty \quad\text{or}\quad \lim_{x \to -\infty} p(x) = -\infty
+\]</div>
+<h3 id="162-what-determines-end-behavior">1.6.2 What Determines End Behavior<a class="headerlink" href="#162-what-determines-end-behavior" title="Permanent link">&para;</a></h3>
+<p>The <strong>degree</strong> of the polynomial and the <strong>sign of the leading coefficient</strong> together determine the end behavior, because when <span class="arithmatex">\(|x|\)</span> is large the leading term <span class="arithmatex">\(a_n x^n\)</span> <strong>dominates</strong> all lower-degree terms.</p>
+<div class="arithmatex">\[
+p(x) = a_n x^n + a_{n-1} x^{n-1} + \cdots + a_0 \;\approx\; a_n x^n \quad \text{as } |x| \to \infty
+\]</div>
+<h3 id="163-end-behavior-at-a-glance">1.6.3 End Behavior at a Glance<a class="headerlink" href="#163-end-behavior-at-a-glance" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Degree</th>
+<th style="text-align: center;">Leading coefficient</th>
+<th style="text-align: center;"><span class="arithmatex">\(x \to +\infty\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(x \to -\infty\)</span></th>
+<th style="text-align: center;">Graph description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">Positive even</td>
+<td style="text-align: center;"><span class="arithmatex">\(a_n &gt; 0\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(+\infty\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(+\infty\)</span></td>
+<td style="text-align: center;">Both ends up</td>
+</tr>
+<tr>
+<td style="text-align: center;">Positive even</td>
+<td style="text-align: center;"><span class="arithmatex">\(a_n &lt; 0\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(-\infty\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(-\infty\)</span></td>
+<td style="text-align: center;">Both ends down</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Odd</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(a_n &gt; 0\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(+\infty\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(-\infty\)</span></td>
+<td style="text-align: center;">Down on the left, up on the right</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Odd</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(a_n &lt; 0\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(-\infty\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(+\infty\)</span></td>
+<td style="text-align: center;">Up on the left, down on the right</td>
+</tr>
+</tbody>
+</table>
+<h3 id="164-example">1.6.4 Example<a class="headerlink" href="#164-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example.</strong> Determine the end behavior of <span class="arithmatex">\(p(x) = -2x^5 + 4x^3 - x + 7\)</span>.</p>
+<p><strong>Solution</strong>: degree <span class="arithmatex">\(n = 5\)</span> (odd), leading coefficient <span class="arithmatex">\(a_n = -2 &lt; 0\)</span>.</p>
+<div class="arithmatex">\[
+\lim_{x \to +\infty} p(x) = -\infty, \quad \lim_{x \to -\infty} p(x) = +\infty
+\]</div>
+<p>The graph is "up on the left, down on the right."</p>
+</blockquote>
+<hr />
+<h2 id="topic-17-rational-functions-and-end-behavior">🔹 TOPIC 1.7 — Rational Functions and End Behavior<a class="headerlink" href="#topic-17-rational-functions-and-end-behavior" title="Permanent link">&para;</a></h2>
+<h3 id="171-definition-of-a-rational-function">1.7.1 Definition of a Rational Function<a class="headerlink" href="#171-definition-of-a-rational-function" title="Permanent link">&para;</a></h3>
+<p>A <strong>rational function</strong> is the ratio of two polynomial functions:</p>
+<div class="arithmatex">\[
+r(x) = \frac{p(x)}{q(x)}, \quad q(x) \neq 0
+\]</div>
+<p>It measures the <strong>relative size</strong> of the numerator polynomial compared with the denominator polynomial for each <span class="arithmatex">\(x\)</span> in the domain.</p>
+<h3 id="172-end-behavior-comparing-numerator-and-denominator-degrees">1.7.2 End Behavior: Comparing Numerator and Denominator Degrees<a class="headerlink" href="#172-end-behavior-comparing-numerator-and-denominator-degrees" title="Permanent link">&para;</a></h3>
+<p><a id="fix-1-24"></a></p>
+<p>Let the numerator and denominator be nonzero polynomials with leading terms <span class="arithmatex">\(a_mx^m\)</span> and <span class="arithmatex">\(b_nx^n\)</span>. Far from the origin, the dominant behavior is determined by their ratio <span class="arithmatex">\((a_m/b_n)x^{m-n}\)</span>. The difference of the degrees determines the power, and the ratio of the two leading coefficients determines the coefficient.</p>
+<h4 id="case-a-degree-of-numerator-degree-of-denominator-numerator-dominates">Case A: Degree of numerator &gt; degree of denominator (numerator dominates)<a class="headerlink" href="#case-a-degree-of-numerator-degree-of-denominator-numerator-dominates" title="Permanent link">&para;</a></h4>
+<div class="arithmatex">\[
+\deg(p) &gt; \deg(q)
+\]</div>
+<p><a id="fix-1-14"></a></p>
+<p>The ratio of the leading terms gives the dominant behavior. If the numerator has degree one higher than the denominator, the <strong>linear quotient</strong> from long division gives the slant asymptote.</p>
+<div class="arithmatex">\[
+\frac{x^2+3x}{x+1}=x+2-\frac{2}{x+1}.
+\]</div>
+<p>As <span class="arithmatex">\(x\to\pm\infty\)</span> the remainder term tends to 0, so the slant asymptote is <span class="arithmatex">\(y=x+2\)</span>. Computing only <span class="arithmatex">\(x^2/x=x\)</span> reveals the slope but misses the intercept 2.</p>
+<h4 id="case-b-degree-of-numerator-degree-of-denominator-a-tie">Case B: Degree of numerator = degree of denominator (a tie)<a class="headerlink" href="#case-b-degree-of-numerator-degree-of-denominator-a-tie" title="Permanent link">&para;</a></h4>
+<div class="arithmatex">\[
+\deg(p) = \deg(q)
+\]</div>
+<p>The ratio of the leading terms is a <strong>constant</strong>, and that constant gives the location of the <strong>horizontal asymptote</strong>:</p>
+<div class="arithmatex">\[
+y = \frac{a_m}{b_n}
+\]</div>
+<h4 id="case-c-degree-of-denominator-degree-of-numerator-denominator-dominates">Case C: Degree of denominator &gt; degree of numerator (denominator dominates)<a class="headerlink" href="#case-c-degree-of-denominator-degree-of-numerator-denominator-dominates" title="Permanent link">&para;</a></h4>
+<div class="arithmatex">\[
+\deg(p) &lt; \deg(q)
+\]</div>
+<p>The ratio of the leading terms is a rational function with a constant numerator and a polynomial denominator, so the graph has a <strong>horizontal asymptote</strong> <span class="arithmatex">\(y = 0\)</span>.</p>
+<h3 id="173-definition-of-a-horizontal-asymptote">1.7.3 Definition of a Horizontal Asymptote<a class="headerlink" href="#173-definition-of-a-horizontal-asymptote" title="Permanent link">&para;</a></h3>
+<p>When the graph of a rational function <span class="arithmatex">\(r\)</span> has a horizontal asymptote <span class="arithmatex">\(y = b\)</span>, the output values get arbitrarily close to <span class="arithmatex">\(b\)</span>:</p>
+<div class="arithmatex">\[
+\lim_{x \to +\infty} r(x) = b \quad\text{or}\quad \lim_{x \to -\infty} r(x) = b
+\]</div>
+<h3 id="174-example">1.7.4 Example<a class="headerlink" href="#174-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example.</strong> Determine the end behavior of the following rational function:</p>
+<div class="arithmatex">\[
+r(x) = \frac{3x^2 + 2x - 1}{x^2 - 4}
+\]</div>
+<p><strong>Solution</strong>: the numerator has degree <span class="arithmatex">\(2\)</span> and the denominator has degree <span class="arithmatex">\(2\)</span> (equal). The ratio of the leading coefficients is <span class="arithmatex">\(\frac{3}{1} = 3\)</span>, so the horizontal asymptote is <span class="arithmatex">\(y = 3\)</span>.</p>
+<div class="arithmatex">\[
+\lim_{x \to \pm\infty} r(x) = 3
+\]</div>
+</blockquote>
+<hr />
+<h2 id="topic-18-rational-functions-and-zeros">🔹 TOPIC 1.8 — Rational Functions and Zeros<a class="headerlink" href="#topic-18-rational-functions-and-zeros" title="Permanent link">&para;</a></h2>
+<h3 id="181-zeros-of-a-rational-function">1.8.1 Zeros of a Rational Function<a class="headerlink" href="#181-zeros-of-a-rational-function" title="Permanent link">&para;</a></h3>
+<p>A <strong>real zero</strong> of a rational function corresponds to a real zero of its numerator polynomial, and that value must lie in the <strong>domain</strong> of the rational function (that is, the denominator must be nonzero):</p>
+<div class="arithmatex">\[
+r(x) = \frac{p(x)}{q(x)} = 0 \;\Longrightarrow\; p(x) = 0 \text{ and } q(x) \neq 0
+\]</div>
+<h3 id="182-zeros-and-inequalities">1.8.2 Zeros and Inequalities<a class="headerlink" href="#182-zeros-and-inequalities" title="Permanent link">&para;</a></h3>
+<p>When solving a rational inequality, place on the number line every point where the numerator or the denominator equals zero. Any point where the original denominator is zero is always excluded, including a hole left after cancellation.</p>
+<div class="arithmatex">\[
+r(x) &gt; 0 \quad\text{or}\quad r(x) &lt; 0
+\]</div>
+<p>Procedure: find all points where <span class="arithmatex">\(r(x) = 0\)</span> or <span class="arithmatex">\(r(x)\)</span> is undefined (the denominator is zero), then use these points to divide the number line and test the sign on each interval.</p>
+<h3 id="183-example">1.8.3 Example<a class="headerlink" href="#183-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example.</strong> Find the zeros of <span class="arithmatex">\(r(x) = \frac{x^2 - 9}{x + 2}\)</span>.</p>
+<p><strong>Solution</strong>: the numerator gives <span class="arithmatex">\(x^2 - 9 = (x-3)(x+3) = 0 \Rightarrow x = 3\)</span> or <span class="arithmatex">\(x = -3\)</span>.
+The denominator gives <span class="arithmatex">\(x + 2 = 0 \Rightarrow x = -2\)</span> (not in the domain, so discard it).
+Therefore the zeros are <span class="arithmatex">\(x = 3\)</span> and <span class="arithmatex">\(x = -3\)</span>.</p>
+</blockquote>
+<p><a id="fix-1-15"></a></p>
+<p><strong>Extension</strong> Using the same function, solve <span class="arithmatex">\(r(x)\ge0\)</span>. From left to right, split the number line at <span class="arithmatex">\(-3,-2,3\)</span> and test <span class="arithmatex">\(-4,-5/2,0,4\)</span>; the signs obtained are negative, positive, negative, positive in order. Both zeros are allowed, while <span class="arithmatex">\(-2\)</span>, where the denominator is zero, must be excluded. Hence the solution set is <span class="arithmatex">\([-3,-2)\cup[3,\infty)\)</span>.</p>
+<hr />
+<h2 id="topic-19-rational-functions-and-vertical-asymptotes">🔹 TOPIC 1.9 — Rational Functions and Vertical Asymptotes<a class="headerlink" href="#topic-19-rational-functions-and-vertical-asymptotes" title="Permanent link">&para;</a></h2>
+<h3 id="191-identifying-vertical-asymptotes">1.9.1 Identifying Vertical Asymptotes<a class="headerlink" href="#191-identifying-vertical-asymptotes" title="Permanent link">&para;</a></h3>
+<p>If <span class="arithmatex">\(a\)</span> is a real zero of the denominator and <strong>not</strong> a real zero of the numerator (or the multiplicity of that zero in the numerator is <strong>less</strong> than its multiplicity in the denominator), then <span class="arithmatex">\(x = a\)</span> is a vertical asymptote.</p>
+<div class="arithmatex">\[
+r(x) = \frac{p(x)}{q(x)}, \quad q(a) = 0, \; p(a) \neq 0 \;\Longrightarrow\; x = a \text{ is a vertical asymptote}
+\]</div>
+<h3 id="192-limit-behavior-near-a-vertical-asymptote">1.9.2 Limit Behavior Near a Vertical Asymptote<a class="headerlink" href="#192-limit-behavior-near-a-vertical-asymptote" title="Permanent link">&para;</a></h3>
+<p>Near a vertical asymptote <span class="arithmatex">\(x = a\)</span>, the denominator approaches <span class="arithmatex">\(0\)</span>, so the values of the rational function increase without bound (<span class="arithmatex">\(+\infty\)</span>) or decrease without bound (<span class="arithmatex">\(-\infty\)</span>):</p>
+<div class="arithmatex">\[
+\lim_{x \to a^+} r(x) = +\infty \quad\text{or}\quad -\infty
+\]</div>
+<div class="arithmatex">\[
+\lim_{x \to a^-} r(x) = +\infty \quad\text{or}\quad -\infty
+\]</div>
+<h3 id="193-example">1.9.3 Example<a class="headerlink" href="#193-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example.</strong> Find the vertical asymptote of <span class="arithmatex">\(r(x) = \frac{2x + 1}{x - 3}\)</span>.</p>
+<p><strong>Solution</strong>: the denominator gives <span class="arithmatex">\(x - 3 = 0 \Rightarrow x = 3\)</span>. Check the numerator: <span class="arithmatex">\(2(3) + 1 = 7 \neq 0\)</span>, so <span class="arithmatex">\(x = 3\)</span> is a vertical asymptote.</p>
+<div class="arithmatex">\[
+\lim_{x \to 3^+} \frac{2x+1}{x-3} = +\infty, \quad \lim_{x \to 3^-} \frac{2x+1}{x-3} = -\infty
+\]</div>
+</blockquote>
+<p><a id="fix-1-16"></a></p>
+<p><strong>Do both sides go the same way?</strong> Compare with <span class="arithmatex">\(s(x)=1/(x-3)^2\)</span>. As <span class="arithmatex">\(x\)</span> approaches 3 from either side, the denominator approaches 0 through positive values, so both one-sided limits are <span class="arithmatex">\(+\infty\)</span>. To decide, first cancel common factors, then examine the multiplicities of the remaining denominator factors and the signs of the remaining numerator and denominator factors.</p>
+<hr />
+<h2 id="topic-110-rational-functions-and-holes">🔹 TOPIC 1.10 — Rational Functions and Holes<a class="headerlink" href="#topic-110-rational-functions-and-holes" title="Permanent link">&para;</a></h2>
+<h3 id="1101-identifying-holes">1.10.1 Identifying Holes<a class="headerlink" href="#1101-identifying-holes" title="Permanent link">&para;</a></h3>
+<p><a id="fix-1-17"></a></p>
+<p>Let <span class="arithmatex">\(c\)</span> be a real zero of the original denominator, and suppose all factors <span class="arithmatex">\((x-c)\)</span> have been factored out of the numerator and the denominator:</p>
+<div class="arithmatex">\[
+r(x)=\frac{(x-c)^m p_1(x)}{(x-c)^n q_1(x)},\qquad n\ge1,\quad m\ge0,\quad p_1(c)q_1(c)\ne0.
+\]</div>
+<ul>
+<li>If <span class="arithmatex">\(m\ge n\)</span>, the reduced denominator is nonzero at <span class="arithmatex">\(c\)</span>, and the original graph has a hole there. If <span class="arithmatex">\(m&gt;n\)</span>, the <span class="arithmatex">\(y\)</span>-coordinate of the hole is 0.</li>
+<li>If <span class="arithmatex">\(m&lt;n\)</span>, the reduced denominator is still zero at <span class="arithmatex">\(c\)</span>, so <span class="arithmatex">\(x=c\)</span> is a vertical asymptote.</li>
+</ul>
+<p>In both cases <span class="arithmatex">\(c\)</span> is not in the original domain.</p>
+<h3 id="1102-coordinates-of-a-hole">1.10.2 Coordinates of a Hole<a class="headerlink" href="#1102-coordinates-of-a-hole" title="Permanent link">&para;</a></h3>
+<p>The <span class="arithmatex">\(y\)</span>-coordinate of a hole is the limit, as <span class="arithmatex">\(x\)</span> approaches <span class="arithmatex">\(c\)</span>, of the simplified function obtained after canceling common factors:</p>
+<div class="arithmatex">\[
+\text{Hole at } (c, L) \text{ where } L = \lim_{x \to c} r(x)
+\]</div>
+<p>Both one-sided limits exist and are equal:</p>
+<div class="arithmatex">\[
+\lim_{x \to c^-} r(x) = \lim_{x \to c^+} r(x) = L
+\]</div>
+<h3 id="1103-example">1.10.3 Example<a class="headerlink" href="#1103-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example.</strong> Find the hole of <span class="arithmatex">\(r(x) = \frac{x^2 - 1}{x - 1}\)</span>.</p>
+<p><strong>Solution</strong>:</p>
+<div class="arithmatex">\[
+r(x) = \frac{(x-1)(x+1)}{x-1} = x + 1, \; x \neq 1
+\]</div>
+<p>There is a hole at <span class="arithmatex">\(x = 1\)</span>. The simplified function is <span class="arithmatex">\(f(x) = x + 1\)</span>, and <span class="arithmatex">\(\lim_{x \to 1} r(x) = 1 + 1 = 2\)</span>.
+Therefore the hole is at the point <span class="arithmatex">\((1, 2)\)</span>.</p>
+</blockquote>
+<hr />
+<h2 id="topic-111-equivalent-representations-of-polynomial-and-rational-expressions">🔹 TOPIC 1.11 — Equivalent Representations of Polynomial and Rational Expressions<a class="headerlink" href="#topic-111-equivalent-representations-of-polynomial-and-rational-expressions" title="Permanent link">&para;</a></h2>
+<h3 id="1111-uses-of-different-forms">1.11.1 Uses of Different Forms<a class="headerlink" href="#1111-uses-of-different-forms" title="Permanent link">&para;</a></h3>
+<p><a id="fix-1-18"></a></p>
+<p>The <strong>factored form</strong> makes it easy to find real zeros, excluded values of the original denominator, holes, and vertical asymptotes. The <strong>expanded form</strong> makes it easy to determine end behavior from the leading term. Finding the <strong>range</strong> still requires proving which outputs can be attained.</p>
+<p>For example, the real zeros of <span class="arithmatex">\((x-1)(x+1)\)</span> can be read off directly as <span class="arithmatex">\(1,-1\)</span>. Rewriting it as <span class="arithmatex">\(x^2-1\)</span> shows that it is never less than <span class="arithmatex">\(-1\)</span>. Every <span class="arithmatex">\(y\ge-1\)</span> is attained at <span class="arithmatex">\(x=\sqrt{y+1}\)</span>, so the range is <span class="arithmatex">\([-1,\infty)\)</span>.</p>
+<h3 id="1112-polynomial-long-division">1.11.2 Polynomial Long Division<a class="headerlink" href="#1112-polynomial-long-division" title="Permanent link">&para;</a></h3>
+<p>Polynomial long division is similar to numerical long division and involves a <strong>quotient</strong> and a <strong>remainder</strong>. If a polynomial <span class="arithmatex">\(f\)</span> is divided by a polynomial <span class="arithmatex">\(g\)</span>:</p>
+<div class="arithmatex">\[
+f(x) = g(x) \cdot q(x) + r(x)
+\]</div>
+<p>where <span class="arithmatex">\(q\)</span> is the quotient and the remainder <span class="arithmatex">\(r\)</span> is zero or satisfies <span class="arithmatex">\(\deg r&lt;\deg g\)</span>.</p>
+<p>Polynomial long division is a key tool for finding the <strong>equation of a slant asymptote</strong>.</p>
+<h3 id="1113-binomial-theorem">1.11.3 Binomial Theorem<a class="headerlink" href="#1113-binomial-theorem" title="Permanent link">&para;</a></h3>
+<p>The binomial theorem uses the coefficients in a row of <strong>Pascal's Triangle</strong> to expand <span class="arithmatex">\((a + b)^n\)</span>:</p>
+<div class="arithmatex">\[
+(a + b)^n = \sum_{k=0}^{n} \binom{n}{k} a^{n-k} b^k
+\]</div>
+<p>where <span class="arithmatex">\(\displaystyle\binom{n}{k} = \frac{n!}{k!(n-k)!}\)</span>.</p>
+<h3 id="1114-example">1.11.4 Example<a class="headerlink" href="#1114-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example.</strong> Use long division to compute <span class="arithmatex">\(\frac{2x^3 - 3x^2 + 4x - 5}{x - 2}\)</span>.</p>
+</blockquote>
+<p><strong>Solution</strong> At each round, first divide the highest-degree terms, write down the next term of the quotient, then multiply back by the divisor and subtract.</p>
+<table>
+<thead>
+<tr>
+<th>New term of the quotient</th>
+<th>Expression subtracted this round</th>
+<th>Expression remaining after subtraction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="arithmatex">\(2x^2\)</span></td>
+<td><span class="arithmatex">\(2x^3-4x^2\)</span></td>
+<td><span class="arithmatex">\(x^2+4x-5\)</span></td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(x\)</span></td>
+<td><span class="arithmatex">\(x^2-2x\)</span></td>
+<td><span class="arithmatex">\(6x-5\)</span></td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(6\)</span></td>
+<td><span class="arithmatex">\(6x-12\)</span></td>
+<td><span class="arithmatex">\(7\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>The remainder 7 has degree less than that of the divisor, so the division ends. Multiplying back to check gives <span class="arithmatex">\(2x^3-3x^2+4x-5=(x-2)(2x^2+x+6)+7\)</span>.</p>
+<hr />
+<h2 id="topic-112-transformations-of-functions">🔹 TOPIC 1.12 — Transformations of Functions<a class="headerlink" href="#topic-112-transformations-of-functions" title="Permanent link">&para;</a></h2>
+<h3 id="1121-additive-transformations-translations">1.12.1 Additive Transformations — Translations<a class="headerlink" href="#1121-additive-transformations-translations" title="Permanent link">&para;</a></h3>
+<p><strong>Vertical translation</strong>:</p>
+<div class="arithmatex">\[
+g(x) = f(x) + k
+\]</div>
+<p>The graph moves up or down by <span class="arithmatex">\(k\)</span> units (<span class="arithmatex">\(k &gt; 0\)</span> up, <span class="arithmatex">\(k &lt; 0\)</span> down).</p>
+<p><strong>Horizontal translation</strong>:</p>
+<div class="arithmatex">\[
+g(x) = f(x + h)
+\]</div>
+<p>The graph moves left or right by <span class="arithmatex">\(-h\)</span> units (<span class="arithmatex">\(h &gt; 0\)</span> left, <span class="arithmatex">\(h &lt; 0\)</span> right).</p>
+<h3 id="1122-multiplicative-transformations-dilations-and-reflections">1.12.2 Multiplicative Transformations — Dilations and Reflections<a class="headerlink" href="#1122-multiplicative-transformations-dilations-and-reflections" title="Permanent link">&para;</a></h3>
+<p><strong>Vertical dilation</strong>:</p>
+<div class="arithmatex">\[
+g(x) = a \cdot f(x), \quad a \neq 0
+\]</div>
+<ul>
+<li>If <span class="arithmatex">\(|a| &gt; 1\)</span>: vertical stretch</li>
+<li>If <span class="arithmatex">\(0 &lt; |a| &lt; 1\)</span>: vertical compression</li>
+<li>If <span class="arithmatex">\(a &lt; 0\)</span>: also a reflection across the <span class="arithmatex">\(x\)</span>-axis</li>
+</ul>
+<p><strong>Horizontal dilation</strong>:</p>
+<div class="arithmatex">\[
+g(x) = f(bx), \quad b \neq 0
+\]</div>
+<ul>
+<li>If <span class="arithmatex">\(|b| &gt; 1\)</span>: horizontal compression</li>
+<li>If <span class="arithmatex">\(0 &lt; |b| &lt; 1\)</span>: horizontal stretch</li>
+<li>If <span class="arithmatex">\(b &lt; 0\)</span>: also a reflection across the <span class="arithmatex">\(y\)</span>-axis</li>
+</ul>
+<h3 id="1123-combined-transformations">1.12.3 Combined Transformations<a class="headerlink" href="#1123-combined-transformations" title="Permanent link">&para;</a></h3>
+<p>Additive and multiplicative transformations can be combined:</p>
+<div class="arithmatex">\[
+g(x) = a \cdot f(b(x + h)) + k
+\]</div>
+<p><a id="fix-1-19"></a></p>
+<p>Take <span class="arithmatex">\(ab\ne0\)</span>. A point <span class="arithmatex">\((u,v)\)</span> on the original graph satisfies <span class="arithmatex">\(v=f(u)\)</span>. Setting <span class="arithmatex">\(b(x+h)=u\)</span> gives the point on the new graph:</p>
+<div class="arithmatex">\[
+(u,v)\longmapsto (u/b-h,\ av+k).
+\]</div>
+<p>Use this to transform the domain and the range separately. If <span class="arithmatex">\(f(x)=\sqrt x\)</span>, then <span class="arithmatex">\(g(x)=-2f(3(x-1))+5\)</span> sends <span class="arithmatex">\((0,0)\)</span> to <span class="arithmatex">\((1,5)\)</span> and <span class="arithmatex">\((9,3)\)</span> to <span class="arithmatex">\((4,-1)\)</span>. The new domain is <span class="arithmatex">\([1,\infty)\)</span> and the range is <span class="arithmatex">\((-\infty,5]\)</span>.</p>
+<h3 id="1124-example">1.12.4 Example<a class="headerlink" href="#1124-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example.</strong> Given <span class="arithmatex">\(f(x) = x^2\)</span>, write the function obtained after the following transformations: a vertical stretch by a factor of <span class="arithmatex">\(3\)</span>, a shift right by <span class="arithmatex">\(2\)</span> units, and a shift up by <span class="arithmatex">\(1\)</span> unit.</p>
+<p><strong>Solution</strong>:</p>
+<div class="arithmatex">\[
+g(x) = 3 f(x - 2) + 1 = 3(x - 2)^2 + 1
+\]</div>
+</blockquote>
+<hr />
+<h2 id="topic-113-function-model-selection-and-assumption-articulation">🔹 TOPIC 1.13 — Function Model Selection and Assumption Articulation<a class="headerlink" href="#topic-113-function-model-selection-and-assumption-articulation" title="Permanent link">&para;</a></h2>
+<h3 id="1131-choosing-among-function-types">1.13.1 Choosing Among Function Types<a class="headerlink" href="#1131-choosing-among-function-types" title="Permanent link">&para;</a></h3>
+<p><a id="fix-1-20"></a></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Feature of the data or situation</th>
+<th style="text-align: center;">Suggested function model</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">Roughly <strong>constant</strong> rate of change</td>
+<td style="text-align: center;"><strong>Linear function</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;">Roughly <strong>linear</strong> rates of change, or a unique maximum or minimum occurring symmetrically</td>
+<td style="text-align: center;"><strong>Quadratic function</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;">All lengths of similar figures scale by the same positive factor</td>
+<td style="text-align: center;">Area scales with the square of the factor</td>
+</tr>
+<tr>
+<td style="text-align: center;">All lengths of similar solids scale by the same positive factor</td>
+<td style="text-align: center;">Volume scales with the cube of the factor</td>
+</tr>
+<tr>
+<td style="text-align: center;">Multiple real zeros or multiple turning points</td>
+<td style="text-align: center;">Try a polynomial model</td>
+</tr>
+<tr>
+<td style="text-align: center;">The <span class="arithmatex">\(n\)</span>-th differences of equally spaced inputs are the first differences to be approximately a nonzero constant</td>
+<td style="text-align: center;">Try a polynomial of degree <span class="arithmatex">\(n\)</span></td>
+</tr>
+</tbody>
+</table>
+<p><strong>First determine which lengths are changing.</strong> For a rectangle with fixed width 3, the area <span class="arithmatex">\(A=3x\)</span> changes linearly with the length. Only a square of side length <span class="arithmatex">\(x\)</span> has <span class="arithmatex">\(A=x^2\)</span>.
+If different intervals follow different rules, a piecewise model can be used.</p>
+<h3 id="1132-assumptions-and-limitations-of-a-model">1.13.2 Assumptions and Limitations of a Model<a class="headerlink" href="#1132-assumptions-and-limitations-of-a-model" title="Permanent link">&para;</a></h3>
+<p>When constructing a function model, consider:
+- <strong>Underlying assumptions</strong>: what is held constant in the model?
+- Assumptions about <strong>how the quantities vary together</strong>
+- <strong>Domain restrictions</strong>: from mathematical restrictions, context clues, or extreme data values
+- <strong>Range restrictions</strong>: for example, outputs restricted to integer values</p>
+<h3 id="1133-determining-the-degree-of-a-polynomial-from-the-number-of-points">1.13.3 Determining the Degree of a Polynomial from the Number of Points<a class="headerlink" href="#1133-determining-the-degree-of-a-polynomial-from-the-number-of-points" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><span class="arithmatex">\(n+1\)</span> points with distinct input values can be modeled by a polynomial of degree <strong>at most</strong> <span class="arithmatex">\(n\)</span>.</p>
+</blockquote>
+<h3 id="1134-example">1.13.4 Example<a class="headerlink" href="#1134-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example.</strong> The table below records the distance <span class="arithmatex">\(d\)</span> (in meters) that an object has fallen at time <span class="arithmatex">\(t\)</span> (in seconds). Which function model should be chosen?</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><span class="arithmatex">\(t\)</span></th>
+<th style="text-align: center;">0</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(d\)</span></td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">4.9</td>
+<td style="text-align: center;">19.6</td>
+<td style="text-align: center;">44.1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Solution</strong>: the first differences are <span class="arithmatex">\(4.9, 14.7, 24.5\)</span> (not constant), and the second differences are <span class="arithmatex">\(9.8, 9.8\)</span> (constant). Therefore a <strong>quadratic function</strong> can model the data. In fact, the physics formula <span class="arithmatex">\(d = \frac{1}{2}gt^2\)</span> is exactly a quadratic function.</p>
+</blockquote>
+<hr />
+<h2 id="topic-114-function-model-construction-and-application">🔹 TOPIC 1.14 — Function Model Construction and Application<a class="headerlink" href="#topic-114-function-model-construction-and-application" title="Permanent link">&para;</a></h2>
+<h3 id="1141-methods-for-constructing-a-function-model">1.14.1 Methods for Constructing a Function Model<a class="headerlink" href="#1141-methods-for-constructing-a-function-model" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>From constraints</strong>: construct the model from restrictions in the mathematics or in the context</li>
+<li><strong>From transformations</strong>: construct the model by transforming a parent function</li>
+<li><strong>From regression</strong>: use technology (a calculator) to perform linear, quadratic, cubic, or quartic regression</li>
+</ol>
+<h3 id="1142-rational-function-models">1.14.2 Rational Function Models<a class="headerlink" href="#1142-rational-function-models" title="Permanent link">&para;</a></h3>
+<p>When quantities are <strong>inversely proportional</strong>, rational functions are often used to model them.</p>
+<div class="arithmatex">\[
+y = \frac{k}{x} \quad\text{or}\quad y = \frac{k}{x^2}
+\]</div>
+<p>For example, the magnitudes of gravitational force and electromagnetic force are inversely proportional to the square of the distance:</p>
+<div class="arithmatex">\[
+F = \frac{G m_1 m_2}{r^2}
+\]</div>
+<h3 id="1143-piecewise-function-models">1.14.3 Piecewise Function Models<a class="headerlink" href="#1143-piecewise-function-models" title="Permanent link">&para;</a></h3>
+<p><a id="fix-1-22"></a></p>
+<p><strong>Example</strong> Parking costs 5 yuan for the first hour; time beyond the first hour is charged at 2 yuan per hour, prorated to the actual time. Let <span class="arithmatex">\(t&gt;0\)</span> be the number of hours parked.</p>
+<div class="arithmatex">\[
+C(t)=\begin{cases}
+5 &amp; 0&lt;t\le1,\\
+5+2(t-1) &amp; t&gt;1.
+\end{cases}
+\]</div>
+<p><span class="arithmatex">\(t=1\)</span> belongs only to the first piece. The second piece subtracts the first hour already paid for, so <span class="arithmatex">\(C(1.5)=6\)</span>. After defining the pieces, check that each allowed input corresponds to exactly one cost.</p>
+<h3 id="1144-using-a-model">1.14.4 Using a Model<a class="headerlink" href="#1144-using-a-model" title="Permanent link">&para;</a></h3>
+<p>A completed model can be used to:
+- Answer questions
+- Predict values
+- Compute rates of change, average rates of change, and changes in rates of change
+- Extract or infer appropriate units</p>
+<h3 id="1145-example">1.14.5 Example<a class="headerlink" href="#1145-example" title="Permanent link">&para;</a></h3>
+<p><a id="fix-1-21"></a></p>
+<blockquote>
+<p><strong>Example.</strong> For an item, sales <span class="arithmatex">\(S\)</span> (in thousands of units) and price <span class="arithmatex">\(p\)</span> (in dollars) satisfy: <span class="arithmatex">\(S = 100\)</span> when <span class="arithmatex">\(p = 1\)</span>, <span class="arithmatex">\(S = 50\)</span> when <span class="arithmatex">\(p = 2\)</span>, and <span class="arithmatex">\(S = 25\)</span> when <span class="arithmatex">\(p = 4\)</span>. Conjecture a model for the relationship between sales and price.</p>
+<p><strong>Solution</strong> All three data points satisfy <span class="arithmatex">\(Sp=100\)</span>, which supports the model <span class="arithmatex">\(S=100/p\)</span>. For example, when <span class="arithmatex">\(p=2.5\)</span>, the predicted sales are 40 thousand units.</p>
+<p><strong>Limits of the model</strong> The price must satisfy <span class="arithmatex">\(p&gt;0\)</span>. As <span class="arithmatex">\(p\to0^+\)</span>, the model predicts sales increasing without bound, but actual inventory is finite. If inventory is 200 thousand units, the model's predictions for <span class="arithmatex">\(p&lt;0.5\)</span> necessarily exceed inventory. Three data points alone cannot guarantee reliability outside the observed range.</p>
+</blockquote>
+<hr />
+<h2 id="unit-1-quick-reference">📊 Unit 1 Quick Reference<a class="headerlink" href="#unit-1-quick-reference" title="Permanent link">&para;</a></h2>
+<p><a id="fix-1-23"></a></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Concept</th>
+<th style="text-align: center;">Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>Average rate of change</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(\displaystyle \frac{f(b) - f(a)}{b - a}\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Standard form of a polynomial</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(\displaystyle p(x) = \sum_{k=0}^{n} a_k x^k,\quad a_k\in\mathbb{R},\ a_n\ne 0\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Factor theorem</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(p(a) = 0 \iff (x-a) \text{ is a factor}\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Complex conjugate theorem</strong></td>
+<td style="text-align: center;">For a polynomial with real coefficients, if <span class="arithmatex">\(a+bi\)</span> is a nonreal zero, then <span class="arithmatex">\(a-bi\)</span> is also a zero</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Even function</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(f(-x) = f(x)\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Odd function</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(f(-x) = -f(x)\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>End behavior (polynomial)</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(\displaystyle \lim_{x\to\pm\infty} p(x) = \lim_{x\to\pm\infty} a_n x^n\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Horizontal asymptote (rational function)</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(y=0\)</span> when <span class="arithmatex">\(m&lt;n\)</span>, and <span class="arithmatex">\(y=a_m/b_n\)</span> when <span class="arithmatex">\(m=n\)</span>, where <span class="arithmatex">\(m\)</span> and <span class="arithmatex">\(n\)</span> are the degrees of the numerator and the denominator, respectively</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Polynomial long division</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(f(x) = g(x) \cdot q(x) + r(x)\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Binomial theorem</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(\displaystyle (a+b)^n = \sum_{k=0}^n \binom{n}{k} a^{n-k} b^k\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Vertical translation</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(g(x) = f(x) + k\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Horizontal translation</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(g(x) = f(x + h)\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Vertical dilation</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(g(x) = a \cdot f(x)\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Horizontal dilation</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(g(x) = f(bx)\)</span></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="unit-1-common-mistakes-self-study-pitfalls">⚠️ Unit 1 Common Mistakes (Self-Study Pitfalls)<a class="headerlink" href="#unit-1-common-mistakes-self-study-pitfalls" title="Permanent link">&para;</a></h2>
+<hr />
+<h3 id="pitfall-1-confusing-holes-with-vertical-asymptotes">🚫 Pitfall 1: Confusing Holes with Vertical Asymptotes<a class="headerlink" href="#pitfall-1-confusing-holes-with-vertical-asymptotes" title="Permanent link">&para;</a></h3>
+<p>This is the classic source of confusion with rational functions.</p>
+<h4 id="correct-rule">✅ Correct Rule<a class="headerlink" href="#correct-rule" title="Permanent link">&para;</a></h4>
+<p>The key is whether the common factor between the numerator and denominator <strong>cancels completely</strong>.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Condition</th>
+<th style="text-align: center;">Result</th>
+<th style="text-align: center;">Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">Denominator has a zero at <span class="arithmatex">\(a\)</span>, numerator does <strong>not</strong> have a zero at <span class="arithmatex">\(a\)</span></td>
+<td style="text-align: center;">Vertical asymptote <span class="arithmatex">\(x = a\)</span></td>
+<td style="text-align: center;">Denominator <span class="arithmatex">\(\to 0\)</span>, numerator <span class="arithmatex">\(\to\)</span> nonzero, function <span class="arithmatex">\(\to \pm\infty\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;">Both numerator and denominator have a zero at <span class="arithmatex">\(a\)</span>, and <strong>multiplicity in numerator <span class="arithmatex">\(\ge\)</span> multiplicity in denominator</strong></td>
+<td style="text-align: center;">Hole at <span class="arithmatex">\(x = a\)</span></td>
+<td style="text-align: center;">Common factor cancels; denominator no longer zero</td>
+</tr>
+<tr>
+<td style="text-align: center;">Both have a zero at <span class="arithmatex">\(a\)</span>, but <strong>multiplicity in numerator <span class="arithmatex">\(&lt;\)</span> multiplicity in denominator</strong></td>
+<td style="text-align: center;">Vertical asymptote <span class="arithmatex">\(x = a\)</span></td>
+<td style="text-align: center;">After cancellation, denominator still has a zero</td>
+</tr>
+</tbody>
+</table>
+<h4 id="one-sentence-reminder">📌 One-sentence reminder<a class="headerlink" href="#one-sentence-reminder" title="Permanent link">&para;</a></h4>
+<blockquote>
+<p><strong>"Cancel completely → hole; cannot cancel completely → asymptote"</strong></p>
+</blockquote>
+<h4 id="comparative-examples">💥 Comparative Examples<a class="headerlink" href="#comparative-examples" title="Permanent link">&para;</a></h4>
+<p><strong>Example A (Hole):</strong></p>
+<div class="arithmatex">\[
+r(x) = \frac{x^2 - 4}{x - 2}
+\]</div>
+<p>Simplify:</p>
+<div class="arithmatex">\[
+r(x) = \frac{(x-2)(x+2)}{x-2} = x + 2,\; x \neq 2
+\]</div>
+<p>At <span class="arithmatex">\(x = 2\)</span> there is a <strong>hole</strong> at <span class="arithmatex">\((2, 4)\)</span>.</p>
+<p><strong>Example B (Vertical Asymptote):</strong></p>
+<div class="arithmatex">\[
+r(x) = \frac{x + 2}{x - 2}
+\]</div>
+<p>At <span class="arithmatex">\(x=2\)</span> the numerator is <span class="arithmatex">\(2+2=4\ne0\)</span>, so nothing cancels; therefore <span class="arithmatex">\(x=2\)</span> is a <strong>vertical asymptote</strong>.</p>
+<p><strong>Example C (Tricky – numerator multiplicity &lt; denominator multiplicity):</strong></p>
+<div class="arithmatex">\[
+r(x) = \frac{x-1}{(x-1)^2} = \frac{1}{x-1},\; x \neq 1
+\]</div>
+<p>One <span class="arithmatex">\((x-1)\)</span> cancels but denominator still has a zero → <span class="arithmatex">\(x = 1\)</span> is still a <strong>vertical asymptote</strong>, not a hole!</p>
+<hr />
+<h3 id="pitfall-2-mixing-up-end-behavior-of-polynomials-vs-rational-functions">🚫 Pitfall 2: Mixing Up End Behavior of Polynomials vs Rational Functions<a class="headerlink" href="#pitfall-2-mixing-up-end-behavior-of-polynomials-vs-rational-functions" title="Permanent link">&para;</a></h3>
+<p>Both use leading terms to determine end behavior. A polynomial is the special case <span class="arithmatex">\(p(x)/1\)</span>. For a general rational function, keep the leading terms of both the numerator and the denominator.</p>
+<h4 id="polynomial-end-behavior-look-only-at-the-leading-term">✅ Polynomial End Behavior: Look Only at the Leading Term<a class="headerlink" href="#polynomial-end-behavior-look-only-at-the-leading-term" title="Permanent link">&para;</a></h4>
+<div class="arithmatex">\[
+p(x) = a_n x^n + a_{n-1} x^{n-1} + \cdots + a_0 \;\approx\; a_n x^n \quad \text{as } |x| \to \infty
+\]</div>
+<p>Use the table for nonconstant polynomials of degree <span class="arithmatex">\(n\ge1\)</span> on the real line. A constant function approaches its constant value at both ends.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><span class="arithmatex">\(n\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(a_n &gt; 0\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(a_n &lt; 0\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>Even</strong></td>
+<td style="text-align: center;">both ends <span class="arithmatex">\(\to +\infty\)</span></td>
+<td style="text-align: center;">both ends <span class="arithmatex">\(\to -\infty\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Odd</strong></td>
+<td style="text-align: center;">left <span class="arithmatex">\(\to -\infty\)</span>, right <span class="arithmatex">\(\to +\infty\)</span></td>
+<td style="text-align: center;">left <span class="arithmatex">\(\to +\infty\)</span>, right <span class="arithmatex">\(\to -\infty\)</span></td>
+</tr>
+</tbody>
+</table>
+<h4 id="rational-function-end-behavior-compare-degrees-of-numerator-and-denominator">✅ Rational Function End Behavior: Compare Degrees of Numerator and Denominator<a class="headerlink" href="#rational-function-end-behavior-compare-degrees-of-numerator-and-denominator" title="Permanent link">&para;</a></h4>
+<div class="arithmatex">\[
+r(x) = \frac{p(x)}{q(x)}, \quad \deg(p)=m,\; \deg(q)=n
+\]</div>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Condition</th>
+<th style="text-align: center;">End Behavior</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(m &lt; n\)</span></td>
+<td style="text-align: center;">Horizontal asymptote <span class="arithmatex">\(y = 0\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(m = n\)</span></td>
+<td style="text-align: center;">Horizontal asymptote <span class="arithmatex">\(y = \dfrac{a_m}{b_n}\)</span> (ratio of leading coefficients)</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(m&gt;n\)</span></td>
+<td style="text-align: center;">No horizontal asymptote. For <span class="arithmatex">\(m=n+1\)</span>, the slant asymptote is the linear quotient from long division.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Check with the same rule.</strong> Far from the origin, the leading-term ratio is <span class="arithmatex">\((a_m/b_n)x^{m-n}\)</span>. The degree difference determines the dominant power, and the coefficient ratio together with the parity of that power determines the sign. To recover the full asymptote, keep the lower-degree terms of the quotient (see 1.7).</p>
+<h4 id="side-by-side-examples">Side-by-side Examples<a class="headerlink" href="#side-by-side-examples" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Function</th>
+<th style="text-align: center;">Type</th>
+<th style="text-align: center;">Analysis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(f(x) = -3x^4 + 2x^2\)</span></td>
+<td style="text-align: center;">✅ Polynomial</td>
+<td style="text-align: center;"><span class="arithmatex">\(n=4\)</span> even, <span class="arithmatex">\(a_n=-3&lt;0\)</span> → both ends <span class="arithmatex">\(\to -\infty\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(f(x) = \dfrac{-3x^4 + 2x^2}{x^2 + 1}\)</span></td>
+<td style="text-align: center;">✅ Rational</td>
+<td style="text-align: center;"><span class="arithmatex">\(m=4, n=2, m&gt;n\)</span> → no horizontal asymptote; end behavior like <span class="arithmatex">\(-3x^2\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(f(x) = \dfrac{-3x^4 + 2x^2}{2x^4 - 5}\)</span></td>
+<td style="text-align: center;">✅ Rational</td>
+<td style="text-align: center;"><span class="arithmatex">\(m=n=4\)</span> → horizontal asymptote <span class="arithmatex">\(y = \dfrac{-3}{2}\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(f(x) = \dfrac{2x}{x^2+1}\)</span></td>
+<td style="text-align: center;">✅ Rational</td>
+<td style="text-align: center;"><span class="arithmatex">\(m=1 &lt; n=2\)</span> → horizontal asymptote <span class="arithmatex">\(y = 0\)</span></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="pitfall-3-incorrectly-identifying-even-odd-functions">🚫 Pitfall 3: Incorrectly Identifying Even / Odd Functions<a class="headerlink" href="#pitfall-3-incorrectly-identifying-even-odd-functions" title="Permanent link">&para;</a></h3>
+<h4 id="the-reliable-method">✅ The Reliable Method<a class="headerlink" href="#the-reliable-method" title="Permanent link">&para;</a></h4>
+<p>Use the definitions directly (most reliable):</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Type</th>
+<th style="text-align: center;">Definition</th>
+<th style="text-align: center;">Symmetry</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>Even</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(f(-x) = f(x)\)</span></td>
+<td style="text-align: center;">Symmetric about the <span class="arithmatex">\(y\)</span>-axis</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Odd</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(f(-x) = -f(x)\)</span></td>
+<td style="text-align: center;">Symmetric about the origin</td>
+</tr>
+</tbody>
+</table>
+<h4 id="common-misconceptions">💥 Common Misconceptions<a class="headerlink" href="#common-misconceptions" title="Permanent link">&para;</a></h4>
+<p><strong>Misconception 1: Look only at the highest-degree term.</strong></p>
+<p>No! Consider <span class="arithmatex">\(p(x) = x^3 + x^2\)</span>. Here <span class="arithmatex">\(x^3\)</span> is an odd-degree term, while <span class="arithmatex">\(x^2\)</span> is an even-degree term.<br />
+Check:</p>
+<div class="arithmatex">\[
+p(-x) = (-x)^3 + (-x)^2 = -x^3 + x^2
+\]</div>
+<p>This is neither <span class="arithmatex">\(p(x)\)</span> nor <span class="arithmatex">\(-p(x)=-x^3-x^2\)</span> → <strong>neither even nor odd</strong>.</p>
+<blockquote>
+<p>Combine like terms and consider only terms with nonzero coefficients. A nonzero constant term has degree zero. All even degrees give an even polynomial, all odd degrees give an odd polynomial, and a mixture gives neither. The zero polynomial is both.</p>
+</blockquote>
+<p><a id="fix-1-25"></a></p>
+<p><strong>Misconception 2. Assuming that <span class="arithmatex">\(f(0)=0\)</span> guarantees odd symmetry.</strong></p>
+<p>Counterexample: <span class="arithmatex">\(f(x) = x^2\)</span>, <span class="arithmatex">\(f(0)=0\)</span> but it is <strong>even</strong>!</p>
+<blockquote>
+<p>✅ <strong>Correct rule:</strong> An odd function <strong>must</strong> satisfy <span class="arithmatex">\(f(0)=0\)</span> (if <span class="arithmatex">\(0\)</span> is in the domain), but <span class="arithmatex">\(f(0)=0\)</span> does <strong>not</strong> guarantee oddness.</p>
+</blockquote>
+<p><a id="fix-1-08"></a></p>
+<p><strong>Misconception 3. Counting terms with zero coefficients.</strong></p>
+<p>In <span class="arithmatex">\(x^4+0x^3+2x^2+0x+1\)</span>, the terms with nonzero coefficients have degrees <span class="arithmatex">\(4,2,0\)</span>, so the polynomial is even. In <span class="arithmatex">\(x^3+1\)</span>, the constant term has a nonzero coefficient. Its degree is zero, so the polynomial is neither odd nor even.</p>
+<h4 id="quick-reference-table">📌 Quick Reference Table<a class="headerlink" href="#quick-reference-table" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Function</th>
+<th style="text-align: center;">Substitute <span class="arithmatex">\(-x\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(f(-x)=f(x)\)</span>?</th>
+<th style="text-align: center;"><span class="arithmatex">\(f(-x)=-f(x)\)</span>?</th>
+<th style="text-align: center;">Conclusion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(f(x)=x^2\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((-x)^2=x^2\)</span></td>
+<td style="text-align: center;">✅</td>
+<td style="text-align: center;">❌</td>
+<td style="text-align: center;"><strong>Even</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(f(x)=x^3\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((-x)^3=-x^3\)</span></td>
+<td style="text-align: center;">❌</td>
+<td style="text-align: center;">✅</td>
+<td style="text-align: center;"><strong>Odd</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(f(x)=x^3+x\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((-x)^3+(-x) = -x^3-x = -(x^3+x)\)</span></td>
+<td style="text-align: center;">❌</td>
+<td style="text-align: center;">✅</td>
+<td style="text-align: center;"><strong>Odd</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(f(x)=x^2+x\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((-x)^2+(-x)=x^2-x\)</span></td>
+<td style="text-align: center;">❌</td>
+<td style="text-align: center;">❌</td>
+<td style="text-align: center;"><strong>Neither</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(f(x)=5\)</span> (constant)</td>
+<td style="text-align: center;"><span class="arithmatex">\(5\)</span></td>
+<td style="text-align: center;">✅</td>
+<td style="text-align: center;">❌</td>
+<td style="text-align: center;"><strong>Even</strong> (degree 0 is even)</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(f(x)=0\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(0\)</span></td>
+<td style="text-align: center;">✅</td>
+<td style="text-align: center;">✅</td>
+<td style="text-align: center;"><strong>Both even and odd</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="ultimate-one-line-summary-of-the-three-pitfalls">📝 Ultimate One-Line Summary of the Three Pitfalls<a class="headerlink" href="#ultimate-one-line-summary-of-the-three-pitfalls" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">#</th>
+<th style="text-align: center;">Pitfall</th>
+<th style="text-align: center;">One-Sentence Reminder</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;"><strong>Hole vs Vertical Asymptote</strong></td>
+<td style="text-align: center;">"Cancel completely → hole; cannot cancel completely → asymptote"</td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;"><strong>Polynomial vs Rational End Behavior</strong></td>
+<td style="text-align: center;">Polynomial → <strong>leading term</strong>; Rational → <strong>compare degrees</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;"><strong>Even / Odd Function</strong></td>
+<td style="text-align: center;">Substituting <span class="arithmatex">\(-x\)</span> is the safest method – don't just look at the highest power.</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="页脚" >
+        
+          
+          <a href="../../cn/unit04/" class="md-footer__link md-footer__link--prev" aria-label="上一页: 第 4 单元：参数、向量与矩阵（校选）">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                上一页
+              </span>
+              <div class="md-ellipsis">
+                第 4 单元：参数、向量与矩阵（校选）
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../unit02/" class="md-footer__link md-footer__link--next" aria-label="下一页: Unit 2: Exponential and Logarithmic Functions">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                下一页
+              </span>
+              <div class="md-ellipsis">
+                Unit 2: Exponential and Logarithmic Functions
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © 2026 Leo Yang · Licensed under CC BY-NC-SA 4.0
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "navigation.indexes", "search.suggest", "search.highlight", "content.code.copy", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/config.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

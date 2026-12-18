@@ -1,0 +1,3580 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A periodic function repeats its output values over equal-length input intervals. If there exists a smallest positive number such that for all :">
+      
+      
+        <meta name="author" content="Leo Yang (LG-leo)">
+      
+      
+        <link rel="canonical" href="https://lg-leo.github.io/AP-precalculus-note/en/unit03/">
+      
+      
+        <link rel="prev" href="../unit02/">
+      
+      
+        <link rel="next" href="../unit04/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Unit 3: Trigonometric and Polar Functions - AP Precalculus Notes</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+  <meta name="keywords" content="AP Precalculus, AP Precalculus notes, AP Precalculus 笔记, AP 预备微积分, precalculus notes, unit 1 polynomial functions, unit 2 exponential logarithmic, unit 3 trigonometric polar, unit 4 parametric vectors matrices, free AP notes, College Board AP Precalculus">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AP Precalculus Notes">
+  <meta property="og:title" content="Unit 3: Trigonometric and Polar Functions · AP Precalculus Notes">
+  <meta property="og:description" content="A periodic function repeats its output values over equal-length input intervals. If there exists a smallest positive number such that for all :">
+  <meta property="og:url" content="https://lg-leo.github.io/AP-precalculus-note/en/unit03/">
+  <meta name="twitter:card" content="summary">
+  
+
+  <link rel="alternate" hreflang="zh-Hans" href="https://lg-leo.github.io/AP-precalculus-note/cn/unit03/">
+<link rel="alternate" hreflang="en" href="https://lg-leo.github.io/AP-precalculus-note/en/unit03/">
+<link rel="alternate" hreflang="x-default" href="https://lg-leo.github.io/AP-precalculus-note/en/unit03/">
+</head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#unit-3-trigonometric-and-polar-functions" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="AP Precalculus Notes" class="md-header__button md-logo" aria-label="AP Precalculus Notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AP Precalculus Notes
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Unit 3: Trigonometric and Polar Functions
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/LG-leo/AP-precalculus-note" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    LG-leo/AP-precalculus-note
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页 / Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../cn/unit01/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  中文笔记 (Chinese)
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../unit01/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  English Notes
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="AP Precalculus Notes" class="md-nav__button md-logo" aria-label="AP Precalculus Notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    AP Precalculus Notes
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/LG-leo/AP-precalculus-note" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    LG-leo/AP-precalculus-note
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页 / Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    中文笔记 (Chinese)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    中文笔记 (Chinese)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cn/unit01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 1 单元：多项式与有理函数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cn/unit02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 2 单元：指数与对数函数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cn/unit03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 3 单元：三角函数与极坐标
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cn/unit04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 4 单元：参数、向量与矩阵（校选）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    English Notes
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    English Notes
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unit01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 1: Polynomial and Rational Functions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unit02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 2: Exponential and Logarithmic Functions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 3: Trigonometric and Polar Functions
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 3: Trigonometric and Polar Functions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#topic-31-periodic-phenomena" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.1 — Periodic Phenomena
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.1 — Periodic Phenomena">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#311-core-concept" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1.1 Core Concept
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#312-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1.2 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-32-sine-cosine-and-tangent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.2 — Sine, Cosine, and Tangent
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.2 — Sine, Cosine, and Tangent">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#321-unit-circle-definition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2.1 Unit Circle Definition
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#322-trigonometric-definitions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2.2 Trigonometric Definitions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#323-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2.3 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-33-sine-and-cosine-function-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.3 — Sine and Cosine Function Values
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.3 — Sine and Cosine Function Values">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#331-coordinates-on-a-circle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3.1 Coordinates on a Circle
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#332-exact-values-for-special-angles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3.2 Exact Values for Special Angles
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-34-sine-and-cosine-function-graphs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.4 — Sine and Cosine Function Graphs
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.4 — Sine and Cosine Function Graphs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#341-sine-function-ftheta-sintheta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4.1 Sine function \(f(\theta) = \sin\theta\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#342-cosine-function-gtheta-costheta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4.2 Cosine function \(g(\theta) = \cos\theta\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#343-graph-symmetry" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4.3 Graph Symmetry
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#344-build-the-curves-from-the-unit-circle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4.4 Build the curves from the unit circle
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-35-sinusoidal-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.5 — Sinusoidal Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.5 — Sinusoidal Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#351-definition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5.1 Definition
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#352-key-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5.2 Key Features
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-36-sinusoidal-function-transformations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.6 — Sinusoidal Function Transformations
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.6 — Sinusoidal Function Transformations">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#361-general-form-standard-notation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6.1 General Form (Standard Notation)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#362-role-of-each-parameter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6.2 Role of Each Parameter
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#363-complete-formula-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6.3 Complete Formula Summary
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#364-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6.4 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-37-sinusoidal-function-context-and-data-modeling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.7 — Sinusoidal Function Context and Data Modeling
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.7 — Sinusoidal Function Context and Data Modeling">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#371-modeling-steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.7.1 Modeling Steps
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#372-no-calculator-practice-with-an-unscaled-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.7.2 No-calculator practice with an unscaled graph
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-38-the-tangent-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.8 — The Tangent Function
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.8 — The Tangent Function">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#381-definition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.8.1 Definition
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#382-key-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.8.2 Key Features
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#383-transformed-form" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.8.3 Transformed Form
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-39-inverse-trigonometric-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.9 — Inverse Trigonometric Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.9 — Inverse Trigonometric Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#391-definition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9.1 Definition
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#392-common-notation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9.2 Common Notation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#393-domain-restrictions-to-make-them-invertible" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9.3 Domain Restrictions (to make them invertible)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#394-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9.4 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#395-graph-the-inverse-sine" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9.5 Graph the inverse sine
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-310-trigonometric-equations-and-inequalities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.10 — Trigonometric Equations and Inequalities
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.10 — Trigonometric Equations and Inequalities">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3101-solving-trigonometric-equations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.10.1 Solving Trigonometric Equations
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3102-find-every-solution-for-a-multiple-angle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.10.2 Find every solution for a multiple angle
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3103-solving-trigonometric-inequalities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.10.3 Solving Trigonometric Inequalities
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3104-important-principles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.10.4 Important Principles
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-311-the-secant-cosecant-and-cotangent-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.11 — The Secant, Cosecant, and Cotangent Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.11 — The Secant, Cosecant, and Cotangent Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3111-definitions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.11.1 Definitions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3112-key-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.11.2 Key Features
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-312-equivalent-representations-of-trigonometric-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.12 — Equivalent Representations of Trigonometric Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.12 — Equivalent Representations of Trigonometric Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3121-pythagorean-identities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.1 Pythagorean Identities
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3122-sum-identities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.2 Sum Identities
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3123-difference-identities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.3 Difference Identities
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3124-double-angle-identities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.4 Double-Angle Identities
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3125-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.5 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3126-solve-an-equation-using-an-identity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.6 Solve an equation using an identity
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-313-trigonometry-and-polar-coordinates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.13 — Trigonometry and Polar Coordinates
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.13 — Trigonometry and Polar Coordinates">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3131-polar-coordinate-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.13.1 Polar Coordinate System
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3132-conversion-between-polar-and-rectangular-coordinates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.13.2 Conversion Between Polar and Rectangular Coordinates
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3133-complex-numbers-in-polar-form" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.13.3 Complex Numbers in Polar Form
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3134-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.13.4 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-314-polar-function-graphs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.14 — Polar Function Graphs
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.14 — Polar Function Graphs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3141-polar-function-r-ftheta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.14.1 Polar Function \(r = f(\theta)\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3142-graph-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.14.2 Graph Features
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3143-common-polar-curves" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.14.3 Common Polar Curves
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3144-trace-a-specified-arc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.14.4 Trace a specified arc
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-315-rates-of-change-in-polar-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.15 — Rates of Change in Polar Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.15 — Rates of Change in Polar Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3151-analyzing-radius-change-and-distance-from-the-origin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.15.1 Analyzing Radius Change and Distance from the Origin
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3152-average-rate-of-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.15.2 Average Rate of Change
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3153-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.15.3 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unit-3-quick-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📊 Unit 3 Quick Reference
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📊 Unit 3 Quick Reference">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#basic-definitions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Basic Definitions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sinusoidal-function-standard-form" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sinusoidal Function (Standard Form)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tangent-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tangent Function
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reciprocal-trigonometric-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reciprocal Trigonometric Functions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pythagorean-identities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pythagorean Identities
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sum-difference-double-angle-identities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sum / Difference / Double-Angle Identities
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#polar-and-rectangular-coordinates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Polar and rectangular coordinates
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#average-rate-of-change-polar-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Average Rate of Change (Polar Function)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unit04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 4: Functions Involving Parameters, Vectors, and Matrices
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#topic-31-periodic-phenomena" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.1 — Periodic Phenomena
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.1 — Periodic Phenomena">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#311-core-concept" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1.1 Core Concept
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#312-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1.2 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-32-sine-cosine-and-tangent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.2 — Sine, Cosine, and Tangent
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.2 — Sine, Cosine, and Tangent">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#321-unit-circle-definition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2.1 Unit Circle Definition
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#322-trigonometric-definitions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2.2 Trigonometric Definitions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#323-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2.3 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-33-sine-and-cosine-function-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.3 — Sine and Cosine Function Values
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.3 — Sine and Cosine Function Values">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#331-coordinates-on-a-circle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3.1 Coordinates on a Circle
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#332-exact-values-for-special-angles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3.2 Exact Values for Special Angles
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-34-sine-and-cosine-function-graphs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.4 — Sine and Cosine Function Graphs
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.4 — Sine and Cosine Function Graphs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#341-sine-function-ftheta-sintheta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4.1 Sine function \(f(\theta) = \sin\theta\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#342-cosine-function-gtheta-costheta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4.2 Cosine function \(g(\theta) = \cos\theta\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#343-graph-symmetry" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4.3 Graph Symmetry
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#344-build-the-curves-from-the-unit-circle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4.4 Build the curves from the unit circle
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-35-sinusoidal-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.5 — Sinusoidal Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.5 — Sinusoidal Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#351-definition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5.1 Definition
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#352-key-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5.2 Key Features
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-36-sinusoidal-function-transformations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.6 — Sinusoidal Function Transformations
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.6 — Sinusoidal Function Transformations">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#361-general-form-standard-notation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6.1 General Form (Standard Notation)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#362-role-of-each-parameter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6.2 Role of Each Parameter
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#363-complete-formula-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6.3 Complete Formula Summary
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#364-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6.4 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-37-sinusoidal-function-context-and-data-modeling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.7 — Sinusoidal Function Context and Data Modeling
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.7 — Sinusoidal Function Context and Data Modeling">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#371-modeling-steps" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.7.1 Modeling Steps
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#372-no-calculator-practice-with-an-unscaled-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.7.2 No-calculator practice with an unscaled graph
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-38-the-tangent-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.8 — The Tangent Function
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.8 — The Tangent Function">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#381-definition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.8.1 Definition
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#382-key-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.8.2 Key Features
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#383-transformed-form" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.8.3 Transformed Form
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-39-inverse-trigonometric-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.9 — Inverse Trigonometric Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.9 — Inverse Trigonometric Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#391-definition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9.1 Definition
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#392-common-notation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9.2 Common Notation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#393-domain-restrictions-to-make-them-invertible" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9.3 Domain Restrictions (to make them invertible)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#394-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9.4 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#395-graph-the-inverse-sine" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9.5 Graph the inverse sine
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-310-trigonometric-equations-and-inequalities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.10 — Trigonometric Equations and Inequalities
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.10 — Trigonometric Equations and Inequalities">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3101-solving-trigonometric-equations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.10.1 Solving Trigonometric Equations
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3102-find-every-solution-for-a-multiple-angle" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.10.2 Find every solution for a multiple angle
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3103-solving-trigonometric-inequalities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.10.3 Solving Trigonometric Inequalities
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3104-important-principles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.10.4 Important Principles
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-311-the-secant-cosecant-and-cotangent-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.11 — The Secant, Cosecant, and Cotangent Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.11 — The Secant, Cosecant, and Cotangent Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3111-definitions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.11.1 Definitions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3112-key-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.11.2 Key Features
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-312-equivalent-representations-of-trigonometric-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.12 — Equivalent Representations of Trigonometric Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.12 — Equivalent Representations of Trigonometric Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3121-pythagorean-identities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.1 Pythagorean Identities
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3122-sum-identities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.2 Sum Identities
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3123-difference-identities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.3 Difference Identities
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3124-double-angle-identities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.4 Double-Angle Identities
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3125-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.5 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3126-solve-an-equation-using-an-identity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.6 Solve an equation using an identity
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-313-trigonometry-and-polar-coordinates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.13 — Trigonometry and Polar Coordinates
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.13 — Trigonometry and Polar Coordinates">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3131-polar-coordinate-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.13.1 Polar Coordinate System
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3132-conversion-between-polar-and-rectangular-coordinates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.13.2 Conversion Between Polar and Rectangular Coordinates
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3133-complex-numbers-in-polar-form" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.13.3 Complex Numbers in Polar Form
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3134-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.13.4 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-314-polar-function-graphs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.14 — Polar Function Graphs
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.14 — Polar Function Graphs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3141-polar-function-r-ftheta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.14.1 Polar Function \(r = f(\theta)\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3142-graph-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.14.2 Graph Features
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3143-common-polar-curves" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.14.3 Common Polar Curves
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3144-trace-a-specified-arc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.14.4 Trace a specified arc
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-315-rates-of-change-in-polar-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.15 — Rates of Change in Polar Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.15 — Rates of Change in Polar Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3151-analyzing-radius-change-and-distance-from-the-origin" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.15.1 Analyzing Radius Change and Distance from the Origin
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3152-average-rate-of-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.15.2 Average Rate of Change
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3153-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.15.3 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unit-3-quick-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📊 Unit 3 Quick Reference
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📊 Unit 3 Quick Reference">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#basic-definitions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Basic Definitions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sinusoidal-function-standard-form" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sinusoidal Function (Standard Form)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#tangent-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tangent Function
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reciprocal-trigonometric-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reciprocal Trigonometric Functions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pythagorean-identities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pythagorean Identities
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sum-difference-double-angle-identities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sum / Difference / Double-Angle Identities
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#polar-and-rectangular-coordinates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Polar and rectangular coordinates
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#average-rate-of-change-polar-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Average Rate of Change (Polar Function)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="unit-3-trigonometric-and-polar-functions">Unit 3: Trigonometric and Polar Functions<a class="headerlink" href="#unit-3-trigonometric-and-polar-functions" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>Multiple-choice weighting</strong>　30%–35%<br />
+<strong>Suggested class periods</strong>　35–50<br />
+<strong>Core topics</strong>　Trigonometric and polar functions (3.1–3.15, 15 topics)</p>
+</blockquote>
+<hr />
+<h2 id="topic-31-periodic-phenomena">🔹 TOPIC 3.1 — Periodic Phenomena<a class="headerlink" href="#topic-31-periodic-phenomena" title="Permanent link">&para;</a></h2>
+<h3 id="311-core-concept">3.1.1 Core Concept<a class="headerlink" href="#311-core-concept" title="Permanent link">&para;</a></h3>
+<p>A <strong>periodic function</strong> repeats its output values over equal-length input intervals. If there exists a smallest positive number <span class="arithmatex">\(k\)</span> such that for all <span class="arithmatex">\(x\)</span>:</p>
+<div class="arithmatex">\[
+f(x + k) = f(x)
+\]</div>
+<p>then <span class="arithmatex">\(k\)</span> is the <strong>minimum positive period</strong>.</p>
+<p><a id="fix-3-01"></a></p>
+<p><strong>Key properties:</strong>
+- All features of a periodic function (intervals of increase/decrease, concavity, rate of change) repeat exactly in each period.
+- Knowing the graph over one full period allows you to draw the entire graph via translations.
+- For a sinusoidal model with one peak per cycle, consecutive peaks give the period. If a cycle contains several peaks, check that heights, troughs and direction repeat after the proposed shift. If high and low peaks alternate every 3 hours and the full pattern repeats every 6 hours, the period is 6 hours.</p>
+<h3 id="312-example">3.1.2 Example<a class="headerlink" href="#312-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example 1:</strong> Tide data shows high tide at <span class="arithmatex">\(t=0\)</span> and the next high tide at <span class="arithmatex">\(t=12\)</span> hours. Estimate the period.</p>
+</blockquote>
+<div class="arithmatex">\[
+\text{Period} = 12 \text{ hours}
+\]</div>
+<hr />
+<h2 id="topic-32-sine-cosine-and-tangent">🔹 TOPIC 3.2 — Sine, Cosine, and Tangent<a class="headerlink" href="#topic-32-sine-cosine-and-tangent" title="Permanent link">&para;</a></h2>
+<h3 id="321-unit-circle-definition">3.2.1 Unit Circle Definition<a class="headerlink" href="#321-unit-circle-definition" title="Permanent link">&para;</a></h3>
+<p>For an angle <span class="arithmatex">\(\theta\)</span> in standard position:
+- <strong>Vertex</strong> at the origin
+- <strong>Initial side</strong> along the positive <span class="arithmatex">\(x\)</span>-axis
+- <strong>Terminal ray</strong> is the other side</p>
+<blockquote>
+<p><strong>Positive angle</strong> = counterclockwise rotation; <strong>Negative angle</strong> = clockwise rotation.</p>
+</blockquote>
+<p>Angles that are coterminal differ by integer multiples of <span class="arithmatex">\(2\pi\)</span>, with <span class="arithmatex">\(k \in \mathbb{Z}\)</span>:</p>
+<div class="arithmatex">\[
+\theta + 2\pi k \quad (k \in \mathbb{Z})
+\]</div>
+<p><strong>Radian measure:</strong> angle (radians) = arc length / radius. On the unit circle (radius <span class="arithmatex">\(=1\)</span>), radians = arc length.</p>
+<h3 id="322-trigonometric-definitions">3.2.2 Trigonometric Definitions<a class="headerlink" href="#322-trigonometric-definitions" title="Permanent link">&para;</a></h3>
+<p>For the intersection point <span class="arithmatex">\(P\)</span> on the unit circle:</p>
+<div class="arithmatex">\[
+\sin\theta = y\text{-coordinate of } P
+\]</div>
+<div class="arithmatex">\[
+\cos\theta = x\text{-coordinate of } P
+\]</div>
+<div class="arithmatex">\[
+\tan\theta = \frac{\sin\theta}{\cos\theta} = \text{slope of terminal ray (when } \cos\theta \neq 0\text{)}
+\]</div>
+<h3 id="323-example">3.2.3 Example<a class="headerlink" href="#323-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example 2:</strong> Find <span class="arithmatex">\(\sin\frac{\pi}{6}\)</span>, <span class="arithmatex">\(\cos\frac{\pi}{6}\)</span>, and <span class="arithmatex">\(\tan\frac{\pi}{6}\)</span>.</p>
+</blockquote>
+<p>On the unit circle, <span class="arithmatex">\(\theta = \frac{\pi}{6}\)</span> corresponds to <span class="arithmatex">\(P\left(\frac{\sqrt{3}}{2}, \frac{1}{2}\right)\)</span></p>
+<div class="arithmatex">\[
+\sin\frac{\pi}{6} = \frac{1}{2},\quad \cos\frac{\pi}{6} = \frac{\sqrt{3}}{2},\quad \tan\frac{\pi}{6} = \frac{1/2}{\sqrt{3}/2} = \frac{1}{\sqrt{3}} = \frac{\sqrt{3}}{3}
+\]</div>
+<hr />
+<h2 id="topic-33-sine-and-cosine-function-values">🔹 TOPIC 3.3 — Sine and Cosine Function Values<a class="headerlink" href="#topic-33-sine-and-cosine-function-values" title="Permanent link">&para;</a></h2>
+<h3 id="331-coordinates-on-a-circle">3.3.1 Coordinates on a Circle<a class="headerlink" href="#331-coordinates-on-a-circle" title="Permanent link">&para;</a></h3>
+<p><a id="fix-3-02"></a></p>
+<p>For a circle of radius <span class="arithmatex">\(r&gt;0\)</span> centered at the origin, the terminal ray of the standard-position angle <span class="arithmatex">\(\theta\)</span> meets the circle at</p>
+<div class="arithmatex">\[
+P = (r\cos\theta,\; r\sin\theta)
+\]</div>
+<p>For a circle centered at <span class="arithmatex">\((h,k)\)</span>, measure the angle from the positive horizontal direction at the center. The point becomes <span class="arithmatex">\((h+r\cos\theta,k+r\sin\theta)\)</span>.</p>
+<h3 id="332-exact-values-for-special-angles">3.3.2 Exact Values for Special Angles<a class="headerlink" href="#332-exact-values-for-special-angles" title="Permanent link">&para;</a></h3>
+<p>Use the isosceles right triangle (<span class="arithmatex">\(45^\circ = \frac{\pi}{4}\)</span>) and the equilateral triangle (<span class="arithmatex">\(30^\circ = \frac{\pi}{6}\)</span>, <span class="arithmatex">\(60^\circ = \frac{\pi}{3}\)</span>), together with quadrant signs.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><span class="arithmatex">\(\theta\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(\sin\theta\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(\cos\theta\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(\tan\theta\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(0\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(0\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(1\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(0\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(\frac{\pi}{6}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\frac{1}{2}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\frac{\sqrt{3}}{2}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\frac{\sqrt{3}}{3}\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(\frac{\pi}{4}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\frac{\sqrt{2}}{2}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\frac{\sqrt{2}}{2}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(1\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(\frac{\pi}{3}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\frac{\sqrt{3}}{2}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\frac{1}{2}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\sqrt{3}\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(\frac{\pi}{2}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(1\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(0\)</span></td>
+<td style="text-align: center;">undefined (vertical asymptote)</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Example 3:</strong> Find <span class="arithmatex">\(\sin\frac{5\pi}{4}\)</span>.</p>
+</blockquote>
+<p><span class="arithmatex">\(\frac{5\pi}{4}\)</span> has its terminal side in the third quadrant, reference angle <span class="arithmatex">\(\frac{\pi}{4}\)</span>. In QIII, <span class="arithmatex">\(\sin\)</span> is negative.</p>
+<div class="arithmatex">\[
+\sin\frac{5\pi}{4} = -\sin\frac{\pi}{4} = -\frac{\sqrt{2}}{2}
+\]</div>
+<hr />
+<h2 id="topic-34-sine-and-cosine-function-graphs">🔹 TOPIC 3.4 — Sine and Cosine Function Graphs<a class="headerlink" href="#topic-34-sine-and-cosine-function-graphs" title="Permanent link">&para;</a></h2>
+<h3 id="341-sine-function-ftheta-sintheta">3.4.1 Sine function <span class="arithmatex">\(f(\theta) = \sin\theta\)</span><a class="headerlink" href="#341-sine-function-ftheta-sintheta" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Domain:</strong> <span class="arithmatex">\(\mathbb{R}\)</span> (all real numbers)</li>
+<li><strong>Range:</strong> <span class="arithmatex">\([-1, 1]\)</span></li>
+<li>Gives the <span class="arithmatex">\(y\)</span>-coordinate (vertical displacement) of point <span class="arithmatex">\(P\)</span> on the unit circle</li>
+<li>As <span class="arithmatex">\(\theta\)</span> increases, <span class="arithmatex">\(\sin\theta\)</span> oscillates between <span class="arithmatex">\(-1\)</span> and <span class="arithmatex">\(1\)</span></li>
+</ul>
+<h3 id="342-cosine-function-gtheta-costheta">3.4.2 Cosine function <span class="arithmatex">\(g(\theta) = \cos\theta\)</span><a class="headerlink" href="#342-cosine-function-gtheta-costheta" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Domain:</strong> <span class="arithmatex">\(\mathbb{R}\)</span> (all real numbers)</li>
+<li><strong>Range:</strong> <span class="arithmatex">\([-1, 1]\)</span></li>
+<li>Gives the <span class="arithmatex">\(x\)</span>-coordinate (horizontal displacement) of point <span class="arithmatex">\(P\)</span> on the unit circle</li>
+<li>As <span class="arithmatex">\(\theta\)</span> increases, <span class="arithmatex">\(\cos\theta\)</span> oscillates between <span class="arithmatex">\(-1\)</span> and <span class="arithmatex">\(1\)</span></li>
+</ul>
+<h3 id="343-graph-symmetry">3.4.3 Graph Symmetry<a class="headerlink" href="#343-graph-symmetry" title="Permanent link">&para;</a></h3>
+<ul>
+<li><span class="arithmatex">\(y = \sin\theta\)</span>: <strong>odd function</strong>, symmetric about the origin (<span class="arithmatex">\(\sin(-\theta) = -\sin\theta\)</span>)</li>
+<li><span class="arithmatex">\(y = \cos\theta\)</span>: <strong>even function</strong>, symmetric about the <span class="arithmatex">\(y\)</span>-axis (<span class="arithmatex">\(\cos(-\theta) = \cos\theta\)</span>)</li>
+<li>Both have period <span class="arithmatex">\(2\pi\)</span></li>
+</ul>
+<p><a id="fix-3-03"></a></p>
+<h3 id="344-build-the-curves-from-the-unit-circle">3.4.4 Build the curves from the unit circle<a class="headerlink" href="#344-build-the-curves-from-the-unit-circle" title="Permanent link">&para;</a></h3>
+<p>Move counterclockwise around the unit circle. Record <span class="arithmatex">\(P=(x,y)\)</span> at each quarter turn. On a new graph put angle <span class="arithmatex">\(\theta\)</span> on the horizontal axis. Plot the vertical coordinate for sine and the horizontal coordinate for cosine.</p>
+<table>
+<thead>
+<tr>
+<th><span class="arithmatex">\(\theta\)</span></th>
+<th style="text-align: right;">0</th>
+<th style="text-align: right;"><span class="arithmatex">\(\pi/2\)</span></th>
+<th style="text-align: right;"><span class="arithmatex">\(\pi\)</span></th>
+<th style="text-align: right;"><span class="arithmatex">\(3\pi/2\)</span></th>
+<th style="text-align: right;"><span class="arithmatex">\(2\pi\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="arithmatex">\(y=\sin\theta\)</span></td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">−1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(x=\cos\theta\)</span></td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">−1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Unit circle with the matching sine curve in solid blue and cosine curve dashed" src="../figures/unit-circle.svg" /></p>
+<p>Connect the five points smoothly for each curve and repeat by translating <span class="arithmatex">\(2\pi\)</span>. At <span class="arithmatex">\(\theta=\pi/2\)</span>, sine reaches its maximum and cosine crosses zero downward.</p>
+<hr />
+<h2 id="topic-35-sinusoidal-functions">🔹 TOPIC 3.5 — Sinusoidal Functions<a class="headerlink" href="#topic-35-sinusoidal-functions" title="Permanent link">&para;</a></h2>
+<h3 id="351-definition">3.5.1 Definition<a class="headerlink" href="#351-definition" title="Permanent link">&para;</a></h3>
+<p>A <strong>sinusoidal function</strong> is any function obtained by applying additive and multiplicative transformations to <span class="arithmatex">\(f(\theta) = \sin\theta\)</span>. Both sine and cosine are sinusoidal, and they can be converted via a phase shift:</p>
+<div class="arithmatex">\[
+\cos\theta = \sin\left(\theta + \frac{\pi}{2}\right)
+\]</div>
+<h3 id="352-key-features">3.5.2 Key Features<a class="headerlink" href="#352-key-features" title="Permanent link">&para;</a></h3>
+<p><strong>Period</strong> and <strong>frequency</strong> are reciprocals:</p>
+<div class="arithmatex">\[
+\text{Period} = 2\pi,\qquad \text{Frequency} = \frac{1}{2\pi}
+\]</div>
+<p><strong>Amplitude</strong> is half the difference between maximum and minimum:</p>
+<div class="arithmatex">\[
+\text{Amplitude} = \frac{\text{max} - \text{min}}{2}
+\]</div>
+<p>For <span class="arithmatex">\(f(\theta) = \sin\theta\)</span> and <span class="arithmatex">\(g(\theta) = \cos\theta\)</span>, amplitude <span class="arithmatex">\(=1\)</span>.</p>
+<p><strong>Midline</strong> is the average of maximum and minimum:</p>
+<div class="arithmatex">\[
+\text{Midline: } y = \frac{\text{max} + \text{min}}{2}
+\]</div>
+<p>For <span class="arithmatex">\(y = \sin\theta\)</span> and <span class="arithmatex">\(y = \cos\theta\)</span>, midline is <span class="arithmatex">\(y = 0\)</span>.</p>
+<p><strong>Symmetry:</strong>
+- <span class="arithmatex">\(y = \sin\theta\)</span>: <strong>odd</strong> (<span class="arithmatex">\(\sin(-\theta) = -\sin\theta\)</span>)
+- <span class="arithmatex">\(y = \cos\theta\)</span>: <strong>even</strong> (<span class="arithmatex">\(\cos(-\theta) = \cos\theta\)</span>)</p>
+<hr />
+<h2 id="topic-36-sinusoidal-function-transformations">🔹 TOPIC 3.6 — Sinusoidal Function Transformations<a class="headerlink" href="#topic-36-sinusoidal-function-transformations" title="Permanent link">&para;</a></h2>
+<h3 id="361-general-form-standard-notation">3.6.1 General Form (Standard Notation)<a class="headerlink" href="#361-general-form-standard-notation" title="Permanent link">&para;</a></h3>
+<p>The most common standard form is:</p>
+<div class="arithmatex">\[
+f(\theta) = a\sin(b\theta - c) + d
+\]</div>
+<div class="arithmatex">\[
+g(\theta) = a\cos(b\theta - c) + d
+\]</div>
+<p>where <span class="arithmatex">\(a, b, c, d\)</span> are real numbers, <span class="arithmatex">\(a \neq 0\)</span>, <span class="arithmatex">\(b \neq 0\)</span>.</p>
+<h3 id="362-role-of-each-parameter">3.6.2 Role of Each Parameter<a class="headerlink" href="#362-role-of-each-parameter" title="Permanent link">&para;</a></h3>
+<p><a id="fix-3-04"></a></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Parameter</th>
+<th style="text-align: left;">Transformation</th>
+<th style="text-align: left;">Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(a\)</span></td>
+<td style="text-align: left;">Vertical scaling</td>
+<td style="text-align: left;">Amplitude <span class="arithmatex">\(\lvert a\rvert\)</span>. For <span class="arithmatex">\(a&lt;0\)</span>, reflect across the horizontal axis before the vertical shift.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(b\)</span></td>
+<td style="text-align: left;">Horizontal scaling</td>
+<td style="text-align: left;">Period <span class="arithmatex">\(\dfrac{2\pi}{\lvert b\rvert}\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(c\)</span></td>
+<td style="text-align: left;">Horizontal shift</td>
+<td style="text-align: left;"><strong>Phase shift</strong> <span class="arithmatex">\(= \dfrac{c}{b}\)</span> (right if <span class="arithmatex">\(\dfrac{c}{b} &gt; 0\)</span>)</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(d\)</span></td>
+<td style="text-align: left;">Vertical shift</td>
+<td style="text-align: left;"><strong>Midline</strong> <span class="arithmatex">\(y = d\)</span></td>
+</tr>
+</tbody>
+</table>
+<h3 id="363-complete-formula-summary">3.6.3 Complete Formula Summary<a class="headerlink" href="#363-complete-formula-summary" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\text{Amplitude} = |a|,\quad \text{Period} = \frac{2\pi}{|b|},\quad \text{Phase shift} = \frac{c}{b},\quad \text{Midline: } y = d
+\]</div>
+<blockquote>
+<p><strong>Note:</strong> If you encounter the form <span class="arithmatex">\(f(\theta) = a\sin\bigl(b(\theta + c)\bigr) + d\)</span>, then the phase shift is <span class="arithmatex">\(-c\)</span> (so when <span class="arithmatex">\(c&gt;0\)</span> the graph shifts left by <span class="arithmatex">\(c\)</span> units). This document uses <span class="arithmatex">\(f(\theta) = a\sin(b\theta - c) + d\)</span>, which makes the phase shift directly <span class="arithmatex">\(c/b\)</span> and is easier to interpret.</p>
+</blockquote>
+<h3 id="364-example">3.6.4 Example<a class="headerlink" href="#364-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example 4:</strong> Find the amplitude, period, phase shift, and midline of <span class="arithmatex">\(f(x) = 3\sin(2x - \pi) + 1\)</span>.</p>
+</blockquote>
+<div class="arithmatex">\[
+a = 3,\; b = 2,\; c = \pi,\; d = 1
+\]</div>
+<div class="arithmatex">\[
+\text{Amplitude} = |3| = 3,\quad \text{Period} = \frac{2\pi}{2} = \pi,\quad \text{Phase shift} = \frac{\pi}{2} \text{ (right)},\quad \text{Midline: } y = 1
+\]</div>
+<hr />
+<h2 id="topic-37-sinusoidal-function-context-and-data-modeling">🔹 TOPIC 3.7 — Sinusoidal Function Context and Data Modeling<a class="headerlink" href="#topic-37-sinusoidal-function-context-and-data-modeling" title="Permanent link">&para;</a></h2>
+<h3 id="371-modeling-steps">3.7.1 Modeling Steps<a class="headerlink" href="#371-modeling-steps" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>Determine the period:</strong> horizontal distance between consecutive maxima (or minima)</li>
+<li><strong>Compute amplitude and vertical shift:</strong></li>
+</ol>
+<p>$$
+   \text{Amplitude} = \frac{\text{max} - \text{min}}{2},\qquad \text{Vertical shift} = \frac{\text{max} + \text{min}}{2}
+   $$</p>
+<ol>
+<li><strong>Find the phase shift:</strong> compare actual data points to a standard sine/cosine curve</li>
+<li><strong>Choose a method.</strong> Use sinusoidal regression when calculators are permitted. On FRQ 3, work without a calculator and determine the parameters from the context and graph.</li>
+<li><strong>Predict:</strong> interpolate and extrapolate only within the context-appropriate domain</li>
+</ol>
+<p><a id="fix-3-05"></a></p>
+<h3 id="372-no-calculator-practice-with-an-unscaled-graph">3.7.2 No-calculator practice with an unscaled graph<a class="headerlink" href="#372-no-calculator-practice-with-an-unscaled-graph" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example 5.</strong> The temperature has a 12-month cycle. It reaches a minimum of 10°C in January and a maximum of 30°C in July. Let <span class="arithmatex">\(t=0\)</span> in January. Find the coordinates of F, G, J, K and P. Model the temperature as <span class="arithmatex">\(T(t)=a\sin(b(t+c))+d\)</span> and describe the change from F to G.</p>
+</blockquote>
+<p><img alt="Five quarter-cycle points, the temperature midline, and the highlighted interval from F to G" src="../figures/temperature.svg" /></p>
+<p><strong>Find the five points.</strong> F is the January minimum. Adjacent marks are a quarter period apart, or <span class="arithmatex">\(12/4=3\)</span> months. The midline is <span class="arithmatex">\((30+10)/2=20\)</span> and the amplitude is <span class="arithmatex">\((30-10)/2=10\)</span>. G and K lie on the midline. J is the maximum.</p>
+<table>
+<thead>
+<tr>
+<th>Point</th>
+<th style="text-align: right;">F</th>
+<th style="text-align: right;">G</th>
+<th style="text-align: right;">J</th>
+<th style="text-align: right;">K</th>
+<th style="text-align: right;">P</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="arithmatex">\(t\)</span> (months)</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(T(t)\)</span> (°C)</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">10</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Use the required sine form.</strong> The period gives <span class="arithmatex">\(b=2\pi/12=\pi/6\)</span>. G is the rising midline crossing, so set the sine argument to 0 there.</p>
+<div class="arithmatex">\[
+T(t)=10\sin\left(\frac{\pi}{6}(t-3)\right)+20.
+\]</div>
+<p>In the form <span class="arithmatex">\(a\sin(b(t+c))+d\)</span>, the parameters are <span class="arithmatex">\((a,b,c,d)=(10,\pi/6,-3,20)\)</span>. The function starts at 10 and then rises.</p>
+<p>The July maximum gives the equivalent form <span class="arithmatex">\(T(t)=10\cos(\pi(t-6)/6)+20\)</span>.</p>
+<p><a id="fix-3-06"></a></p>
+<p><strong>Make four separate judgments.</strong> Between F and G, <span class="arithmatex">\(0&lt;t&lt;3\)</span>, the temperature is positive and increasing. The graph is concave up and the rate of change increases. A temperature below the midline of 20°C can still be positive. Compare <a href="https://apcentral.collegeboard.org/media/pdf/ap25-frq-precalculus.pdf">2025 Q3</a>, where the displacement is negative and decreasing while its rate of change increases.</p>
+<hr />
+<h2 id="topic-38-the-tangent-function">🔹 TOPIC 3.8 — The Tangent Function<a class="headerlink" href="#topic-38-the-tangent-function" title="Permanent link">&para;</a></h2>
+<h3 id="381-definition">3.8.1 Definition<a class="headerlink" href="#381-definition" title="Permanent link">&para;</a></h3>
+<p><span class="arithmatex">\(\tan\theta\)</span> represents the slope of the terminal ray:</p>
+<div class="arithmatex">\[
+\tan\theta = \frac{\sin\theta}{\cos\theta},\quad \cos\theta \neq 0
+\]</div>
+<h3 id="382-key-features">3.8.2 Key Features<a class="headerlink" href="#382-key-features" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Period:</strong> <span class="arithmatex">\(\pi\)</span> (slope repeats every half-circle)</li>
+<li><strong>Vertical asymptotes:</strong> where <span class="arithmatex">\(\cos\theta = 0\)</span>, i.e., <span class="arithmatex">\(\theta = \frac{\pi}{2} + k\pi,\; k\in\mathbb{Z}\)</span></li>
+<li>Between consecutive asymptotes: <span class="arithmatex">\(\tan\)</span> increases from <span class="arithmatex">\(-\infty\)</span> to <span class="arithmatex">\(+\infty\)</span>, the graph changes from concave down to concave up</li>
+<li><strong>Domain:</strong> <span class="arithmatex">\(\theta \neq \frac{\pi}{2} + k\pi,\; k\in\mathbb{Z}\)</span></li>
+</ul>
+<h3 id="383-transformed-form">3.8.3 Transformed Form<a class="headerlink" href="#383-transformed-form" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+f(\theta) = a\tan(b\theta - c) + d
+\]</div>
+<p><a id="fix-3-07"></a></p>
+<ul>
+<li>Assume <span class="arithmatex">\(ab\ne0\)</span>. The vertical scale factor is <span class="arithmatex">\(\lvert a\rvert\)</span>, and <span class="arithmatex">\(a&lt;0\)</span> reflects the graph across the horizontal axis. If <span class="arithmatex">\(b&lt;0\)</span>, the argument decreases as the input increases. Including the outer multiplier <span class="arithmatex">\(a\)</span>, each continuous branch increases when <span class="arithmatex">\(ab&gt;0\)</span> and decreases when <span class="arithmatex">\(ab&lt;0\)</span>.</li>
+<li><strong>Period</strong> <span class="arithmatex">\(= \dfrac{\pi}{|b|}\)</span></li>
+<li><strong>Phase shift</strong> <span class="arithmatex">\(= \dfrac{c}{b}\)</span></li>
+<li>Vertical shift <span class="arithmatex">\(d\)</span> (the inflection line becomes <span class="arithmatex">\(y = d\)</span>)</li>
+</ul>
+<p><strong>Check.</strong> <span class="arithmatex">\(-\tan(-\theta)=\tan\theta\)</span>. The two reflections cancel, so each continuous branch increases. Solve <span class="arithmatex">\(b\theta-c=\pi/2+k\pi\)</span> for the asymptotes separating the branches.</p>
+<hr />
+<h2 id="topic-39-inverse-trigonometric-functions">🔹 TOPIC 3.9 — Inverse Trigonometric Functions<a class="headerlink" href="#topic-39-inverse-trigonometric-functions" title="Permanent link">&para;</a></h2>
+<h3 id="391-definition">3.9.1 Definition<a class="headerlink" href="#391-definition" title="Permanent link">&para;</a></h3>
+<p>Inverse trigonometric functions swap the input and output of the corresponding trig functions:
+- <strong>Input:</strong> a number (from the range of the original trig function)
+- <strong>Output:</strong> an angle</p>
+<h3 id="392-common-notation">3.9.2 Common Notation<a class="headerlink" href="#392-common-notation" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\arcsin x = \sin^{-1} x,\quad \arccos x = \cos^{-1} x,\quad \arctan x = \tan^{-1} x
+\]</div>
+<h3 id="393-domain-restrictions-to-make-them-invertible">3.9.3 Domain Restrictions (to make them invertible)<a class="headerlink" href="#393-domain-restrictions-to-make-them-invertible" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Function</th>
+<th style="text-align: center;">Domain (input)</th>
+<th style="text-align: center;">Range (output)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(\sin^{-1} x\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\([-1, 1]\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\left[-\dfrac{\pi}{2},\; \dfrac{\pi}{2}\right]\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(\cos^{-1} x\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\([-1, 1]\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\([0,\; \pi]\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(\tan^{-1} x\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\mathbb{R}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\left(-\dfrac{\pi}{2},\; \dfrac{\pi}{2}\right)\)</span></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Note:</strong> <span class="arithmatex">\(\arctan x\)</span> has <strong>horizontal asymptotes</strong> <span class="arithmatex">\(y = \dfrac{\pi}{2}\)</span> and <span class="arithmatex">\(y = -\dfrac{\pi}{2}\)</span>: as <span class="arithmatex">\(x \to +\infty\)</span>, <span class="arithmatex">\(\arctan x \to \dfrac{\pi}{2}\)</span>; as <span class="arithmatex">\(x \to -\infty\)</span>, <span class="arithmatex">\(\arctan x \to -\dfrac{\pi}{2}\)</span>.</p>
+</blockquote>
+<h3 id="394-example">3.9.4 Example<a class="headerlink" href="#394-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example 6:</strong> Find <span class="arithmatex">\(\sin^{-1}\left(\frac{1}{2}\right)\)</span>.</p>
+</blockquote>
+<p>Because <span class="arithmatex">\(\sin\frac{\pi}{6} = \frac{1}{2}\)</span> and <span class="arithmatex">\(\frac{\pi}{6} \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\)</span>:</p>
+<div class="arithmatex">\[
+\sin^{-1}\left(\frac{1}{2}\right) = \frac{\pi}{6}
+\]</div>
+<p><a id="fix-3-08"></a></p>
+<h3 id="395-graph-the-inverse-sine">3.9.5 Graph the inverse sine<a class="headerlink" href="#395-graph-the-inverse-sine" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Keep the portion of the sine graph with inputs in <span class="arithmatex">\([-\pi/2,\pi/2]\)</span>. It increases strictly, so each output has a unique input.</li>
+<li>Swap the coordinates of <span class="arithmatex">\((0,0)\)</span>, <span class="arithmatex">\((\pi/6,1/2)\)</span> and <span class="arithmatex">\((\pi/2,1)\)</span> to obtain <span class="arithmatex">\((0,0)\)</span>, <span class="arithmatex">\((1/2,\pi/6)\)</span> and <span class="arithmatex">\((1,\pi/2)\)</span>.</li>
+<li>Reflect the entire restricted curve across <span class="arithmatex">\(y=x\)</span> to obtain <span class="arithmatex">\(y=\arcsin x\)</span>.</li>
+</ol>
+<p><img alt="Restricted sine and its reflection in y=x with a pair of reversed coordinates" src="../figures/inverse-sine.svg" /></p>
+<p>Although <span class="arithmatex">\(\sin(5\pi/6)=1/2\)</span>, <span class="arithmatex">\(\arcsin(\sin(5\pi/6))=\pi/6\)</span>. Only <span class="arithmatex">\(\pi/6\)</span> lies in the principal range of inverse sine.</p>
+<hr />
+<h2 id="topic-310-trigonometric-equations-and-inequalities">🔹 TOPIC 3.10 — Trigonometric Equations and Inequalities<a class="headerlink" href="#topic-310-trigonometric-equations-and-inequalities" title="Permanent link">&para;</a></h2>
+<h3 id="3101-solving-trigonometric-equations">3.10.1 Solving Trigonometric Equations<a class="headerlink" href="#3101-solving-trigonometric-equations" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Use inverse trig functions to find a <strong>principal solution</strong></li>
+<li>Because trig functions are <strong>periodic</strong>, there are usually infinitely many solutions</li>
+<li>If the problem restricts the domain (e.g., <span class="arithmatex">\([0, 2\pi)\)</span>), find all solutions within that interval</li>
+<li>Remember that the inverse function gives only <strong>one</strong> value; you must find additional solutions using quadrant analysis</li>
+</ol>
+<blockquote>
+<p><strong>Example 7a:</strong> Solve <span class="arithmatex">\(\sin\theta = \frac{\sqrt{2}}{2}\)</span> on <span class="arithmatex">\([0, 2\pi)\)</span>.</p>
+</blockquote>
+<p>Principal solution: <span class="arithmatex">\(\theta = \frac{\pi}{4}\)</span>. Since sine is also positive in QII, another solution is <span class="arithmatex">\(\pi - \frac{\pi}{4} = \frac{3\pi}{4}\)</span>.</p>
+<div class="arithmatex">\[
+\theta = \frac{\pi}{4},\; \frac{3\pi}{4}
+\]</div>
+<blockquote>
+<p><strong>Example 7b:</strong> Solve <span class="arithmatex">\(\cos\theta = -\frac{1}{2}\)</span> on <span class="arithmatex">\([0, 2\pi)\)</span>.</p>
+</blockquote>
+<p>Principal value (from <span class="arithmatex">\(\cos^{-1}\)</span>): <span class="arithmatex">\(\frac{2\pi}{3}\)</span>. Cosine is also negative in QIII, so <span class="arithmatex">\(2\pi - \frac{2\pi}{3} = \frac{4\pi}{3}\)</span>.</p>
+<div class="arithmatex">\[
+\theta = \frac{2\pi}{3},\; \frac{4\pi}{3}
+\]</div>
+<p><a id="fix-3-09"></a></p>
+<h3 id="3102-find-every-solution-for-a-multiple-angle">3.10.2 Find every solution for a multiple angle<a class="headerlink" href="#3102-find-every-solution-for-a-multiple-angle" title="Permanent link">&para;</a></h3>
+<p>In <a href="https://apcentral.collegeboard.org/media/pdf/ap26-frq-precalculus.pdf">2026 Q4C</a>, solve <span class="arithmatex">\(\tan^2(3x)=1\)</span> on <span class="arithmatex">\(0\le x\le\pi/2\)</span>.</p>
+<ol>
+<li>Set <span class="arithmatex">\(u=3x\)</span>. Scale the interval to <span class="arithmatex">\(0\le u\le3\pi/2\)</span>.</li>
+<li>Solve <span class="arithmatex">\(\tan u=\pm1\)</span>. The angles are <span class="arithmatex">\(\pi/4,3\pi/4,5\pi/4\)</span>. Tangent is undefined at <span class="arithmatex">\(\pi/2\)</span> and <span class="arithmatex">\(3\pi/2\)</span>.</li>
+<li>Divide all three by 3 to obtain <span class="arithmatex">\(x=\pi/12,\pi/4,5\pi/12\)</span>. Each yields 1 after squaring. The left endpoint gives zero and the right endpoint is undefined.</li>
+</ol>
+<h3 id="3103-solving-trigonometric-inequalities">3.10.3 Solving Trigonometric Inequalities<a class="headerlink" href="#3103-solving-trigonometric-inequalities" title="Permanent link">&para;</a></h3>
+<p>Use the <strong>unit circle</strong> or <strong>function graphs</strong>.</p>
+<blockquote>
+<p><strong>Example 7c:</strong> Solve <span class="arithmatex">\(\sin\theta &gt; \frac{1}{2}\)</span> on <span class="arithmatex">\([0, 2\pi)\)</span>.</p>
+</blockquote>
+<p><strong>Steps:</strong>
+1. Find equality solutions: <span class="arithmatex">\(\sin\theta = \frac{1}{2}\)</span> gives <span class="arithmatex">\(\theta = \frac{\pi}{6}\)</span> and <span class="arithmatex">\(\frac{5\pi}{6}\)</span>.
+2. On the unit circle, <span class="arithmatex">\(\sin\theta &gt; \frac{1}{2}\)</span> corresponds to <span class="arithmatex">\(y\)</span>-coordinate <span class="arithmatex">\(&gt; \frac{1}{2}\)</span>.
+3. On <span class="arithmatex">\([0, 2\pi)\)</span>, the solution is <span class="arithmatex">\(\left(\frac{\pi}{6},\; \frac{5\pi}{6}\right)\)</span>.
+4. For all real numbers, add periodicity: <span class="arithmatex">\(\left(\frac{\pi}{6} + 2\pi k,\; \frac{5\pi}{6} + 2\pi k\right),\; k \in \mathbb{Z}\)</span>.</p>
+<blockquote>
+<p><strong>Example 7d:</strong> Solve <span class="arithmatex">\(\cos\theta \le -\frac{1}{2}\)</span> on <span class="arithmatex">\([0, 2\pi)\)</span>.</p>
+</blockquote>
+<ol>
+<li>Equality: <span class="arithmatex">\(\cos\theta = -\frac{1}{2}\)</span> at <span class="arithmatex">\(\theta = \frac{2\pi}{3}\)</span> and <span class="arithmatex">\(\frac{4\pi}{3}\)</span>.</li>
+<li><span class="arithmatex">\(\cos\theta \le -\frac{1}{2}\)</span> means <span class="arithmatex">\(x\)</span>-coordinate <span class="arithmatex">\(\le -\frac{1}{2}\)</span>.</li>
+<li>Solution on <span class="arithmatex">\([0, 2\pi)\)</span>: <span class="arithmatex">\(\left[\frac{2\pi}{3},\; \frac{4\pi}{3}\right]\)</span>.</li>
+</ol>
+<h3 id="3104-important-principles">3.10.4 Important Principles<a class="headerlink" href="#3104-important-principles" title="Permanent link">&para;</a></h3>
+<ul>
+<li>For inequalities, first find the solution set on one fundamental period (e.g., <span class="arithmatex">\([0, 2\pi)\)</span> or <span class="arithmatex">\([0, \pi)\)</span> for tangent), then extend using periodicity.</li>
+<li>For <span class="arithmatex">\(\tan\)</span> inequalities, work on <span class="arithmatex">\((-\pi/2, \pi/2)\)</span> and then add <span class="arithmatex">\(k\pi\)</span>.</li>
+</ul>
+<p><a id="fix-3-10"></a></p>
+<p><strong>An interval containing an asymptote.</strong> Solve <span class="arithmatex">\(\tan x&gt;1\)</span> on <span class="arithmatex">\([0,\pi)\)</span>. The first branch increases past 1 at <span class="arithmatex">\(\pi/4\)</span>. On the second branch tangent is negative. The answer is <span class="arithmatex">\((\pi/4,\pi/2)\)</span>. The strict inequality excludes the left endpoint, and the function is undefined at the right endpoint.</p>
+<hr />
+<h2 id="topic-311-the-secant-cosecant-and-cotangent-functions">🔹 TOPIC 3.11 — The Secant, Cosecant, and Cotangent Functions<a class="headerlink" href="#topic-311-the-secant-cosecant-and-cotangent-functions" title="Permanent link">&para;</a></h2>
+<h3 id="3111-definitions">3.11.1 Definitions<a class="headerlink" href="#3111-definitions" title="Permanent link">&para;</a></h3>
+<p><strong>Secant:</strong></p>
+<div class="arithmatex">\[
+\sec\theta = \frac{1}{\cos\theta},\quad \cos\theta \neq 0
+\]</div>
+<p><strong>Cosecant:</strong></p>
+<div class="arithmatex">\[
+\csc\theta = \frac{1}{\sin\theta},\quad \sin\theta \neq 0
+\]</div>
+<p><strong>Cotangent:</strong></p>
+<p><a id="fix-3-11"></a></p>
+<div class="arithmatex">\[
+\cot\theta=\frac{\cos\theta}{\sin\theta},\qquad \sin\theta\ne0.
+\]</div>
+<p>The alternative <span class="arithmatex">\(1/\tan\theta\)</span> also requires <span class="arithmatex">\(\cos\theta\ne0\)</span>. For example, <span class="arithmatex">\(\cot(\pi/2)=0\)</span> even though <span class="arithmatex">\(\tan(\pi/2)\)</span> is undefined.</p>
+<h3 id="3112-key-features">3.11.2 Key Features<a class="headerlink" href="#3112-key-features" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Function</th>
+<th style="text-align: center;">Domain restrictions</th>
+<th style="text-align: center;">Vertical asymptotes</th>
+<th style="text-align: center;">Range</th>
+<th style="text-align: center;">Period</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(\sec\theta\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\cos\theta \neq 0\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\theta = \frac{\pi}{2} + k\pi\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((-\infty, -1] \cup [1, \infty)\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(2\pi\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(\csc\theta\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\sin\theta \neq 0\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\theta = k\pi\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((-\infty, -1] \cup [1, \infty)\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(2\pi\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(\cot\theta\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\sin\theta \neq 0\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\theta = k\pi\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\mathbb{R}\)</span> (decreasing between asymptotes)</td>
+<td style="text-align: center;"><span class="arithmatex">\(\pi\)</span></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Note:</strong> <span class="arithmatex">\(\sec\theta\)</span> and <span class="arithmatex">\(\csc\theta\)</span> never take values in <span class="arithmatex">\((-1, 1)\)</span>; their graphs are U-shaped curves obtained by taking reciprocals of the cosine and sine graphs.</p>
+</blockquote>
+<hr />
+<h2 id="topic-312-equivalent-representations-of-trigonometric-functions">🔹 TOPIC 3.12 — Equivalent Representations of Trigonometric Functions<a class="headerlink" href="#topic-312-equivalent-representations-of-trigonometric-functions" title="Permanent link">&para;</a></h2>
+<h3 id="3121-pythagorean-identities">3.12.1 Pythagorean Identities<a class="headerlink" href="#3121-pythagorean-identities" title="Permanent link">&para;</a></h3>
+<p>From the unit circle (Pythagorean theorem):</p>
+<div class="arithmatex">\[
+\sin^2\theta + \cos^2\theta = 1
+\]</div>
+<p><strong>Common variations:</strong></p>
+<div class="arithmatex">\[
+\tan^2\theta + 1 = \sec^2\theta \quad\Longrightarrow\quad \tan^2\theta = \sec^2\theta - 1
+\]</div>
+<div class="arithmatex">\[
+\cot^2\theta + 1 = \csc^2\theta \quad\Longrightarrow\quad \cot^2\theta = \csc^2\theta - 1
+\]</div>
+<h3 id="3122-sum-identities">3.12.2 Sum Identities<a class="headerlink" href="#3122-sum-identities" title="Permanent link">&para;</a></h3>
+<p><strong>Sine sum:</strong></p>
+<div class="arithmatex">\[
+\sin(\alpha + \beta) = \sin\alpha\cos\beta + \cos\alpha\sin\beta
+\]</div>
+<p><strong>Cosine sum:</strong></p>
+<div class="arithmatex">\[
+\cos(\alpha + \beta) = \cos\alpha\cos\beta - \sin\alpha\sin\beta
+\]</div>
+<h3 id="3123-difference-identities">3.12.3 Difference Identities<a class="headerlink" href="#3123-difference-identities" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\sin(\alpha - \beta) = \sin\alpha\cos\beta - \cos\alpha\sin\beta
+\]</div>
+<div class="arithmatex">\[
+\cos(\alpha - \beta) = \cos\alpha\cos\beta + \sin\alpha\sin\beta
+\]</div>
+<h3 id="3124-double-angle-identities">3.12.4 Double-Angle Identities<a class="headerlink" href="#3124-double-angle-identities" title="Permanent link">&para;</a></h3>
+<p>Set <span class="arithmatex">\(\alpha = \beta = \theta\)</span>:</p>
+<div class="arithmatex">\[
+\sin(2\theta) = 2\sin\theta\cos\theta
+\]</div>
+<div class="arithmatex">\[
+\cos(2\theta) = \cos^2\theta - \sin^2\theta = 1 - 2\sin^2\theta = 2\cos^2\theta - 1
+\]</div>
+<h3 id="3125-example">3.12.5 Example<a class="headerlink" href="#3125-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example 8:</strong> Use a sum identity to find <span class="arithmatex">\(\sin\frac{7\pi}{12}\)</span>.</p>
+</blockquote>
+<div class="arithmatex">\[
+\frac{7\pi}{12} = \frac{\pi}{3} + \frac{\pi}{4}
+\]</div>
+<div class="arithmatex">\[
+\sin\frac{7\pi}{12} = \sin\left(\frac{\pi}{3} + \frac{\pi}{4}\right) = \sin\frac{\pi}{3}\cos\frac{\pi}{4} + \cos\frac{\pi}{3}\sin\frac{\pi}{4}
+\]</div>
+<div class="arithmatex">\[
+= \frac{\sqrt{3}}{2} \cdot \frac{\sqrt{2}}{2} + \frac{1}{2} \cdot \frac{\sqrt{2}}{2} = \frac{\sqrt{6} + \sqrt{2}}{4}
+\]</div>
+<p><a id="fix-3-12"></a></p>
+<h3 id="3126-solve-an-equation-using-an-identity">3.12.6 Solve an equation using an identity<a class="headerlink" href="#3126-solve-an-equation-using-an-identity" title="Permanent link">&para;</a></h3>
+<p>Solve <span class="arithmatex">\(\sin(2x)=\sin x\)</span> on <span class="arithmatex">\([0,2\pi)\)</span>. Apply the double-angle identity and collect terms.</p>
+<div class="arithmatex">\[
+2\sin x\cos x-\sin x=\sin x(2\cos x-1)=0.
+\]</div>
+<p>The first factor gives <span class="arithmatex">\(0,\pi\)</span>. The second gives <span class="arithmatex">\(\pi/3,5\pi/3\)</span>. Together the solutions are <span class="arithmatex">\(0,\pi/3,\pi,5\pi/3\)</span>. Dividing by <span class="arithmatex">\(\sin x\)</span> at the start loses the solutions <span class="arithmatex">\(0\)</span> and <span class="arithmatex">\(\pi\)</span>. The given interval excludes <span class="arithmatex">\(2\pi\)</span>.</p>
+<hr />
+<h2 id="topic-313-trigonometry-and-polar-coordinates">🔹 TOPIC 3.13 — Trigonometry and Polar Coordinates<a class="headerlink" href="#topic-313-trigonometry-and-polar-coordinates" title="Permanent link">&para;</a></h2>
+<h3 id="3131-polar-coordinate-system">3.13.1 Polar Coordinate System<a class="headerlink" href="#3131-polar-coordinate-system" title="Permanent link">&para;</a></h3>
+<p><a id="fix-3-13"></a></p>
+<p>A polar point is written <span class="arithmatex">\((r,\theta)\)</span>. The angle determines a terminal ray. The <strong>signed radial displacement</strong> is <span class="arithmatex">\(r\)</span>, and the distance from the origin is <span class="arithmatex">\(\lvert r\rvert\)</span>.</p>
+<ul>
+<li>For <span class="arithmatex">\(r&gt;0\)</span> move along the ray. For <span class="arithmatex">\(r&lt;0\)</span> move <span class="arithmatex">\(\lvert r\rvert\)</span> units along the opposite ray. For <span class="arithmatex">\(r=0\)</span> the point is the origin.</li>
+<li><span class="arithmatex">\((r,\theta)\)</span> and <span class="arithmatex">\((-r,\theta+\pi)\)</span> represent the same point. For example, polar <span class="arithmatex">\((-2,0)\)</span> and <span class="arithmatex">\((2,\pi)\)</span> both give rectangular <span class="arithmatex">\((-2,0)\)</span>. Adding any integer multiple of <span class="arithmatex">\(2\pi\)</span> to the angle also preserves the point.</li>
+</ul>
+<h3 id="3132-conversion-between-polar-and-rectangular-coordinates">3.13.2 Conversion Between Polar and Rectangular Coordinates<a class="headerlink" href="#3132-conversion-between-polar-and-rectangular-coordinates" title="Permanent link">&para;</a></h3>
+<p><strong>Polar → Rectangular:</strong></p>
+<div class="arithmatex">\[
+\begin{cases}
+x = r\cos\theta \\[4pt]
+y = r\sin\theta
+\end{cases}
+\]</div>
+<p><a id="fix-3-14"></a></p>
+<p><strong>Rectangular to polar.</strong> Choose a nonnegative radius. At the origin use <span class="arithmatex">\(r=0\)</span> with any angle. Away from the origin the following gives one representation.</p>
+<div class="arithmatex">\[
+\begin{cases}
+r = \sqrt{x^2 + y^2} \\[6pt]
+\theta =
+\begin{cases}
+\arctan\dfrac{y}{x}, &amp; x &gt; 0 \\[8pt]
+\arctan\dfrac{y}{x} + \pi, &amp; x &lt; 0 \\[8pt]
+\dfrac{\pi}{2}, &amp; x = 0,\; y &gt; 0 \\[8pt]
+-\dfrac{\pi}{2}\;\left(\text{or } \dfrac{3\pi}{2}\right), &amp; x = 0,\; y &lt; 0
+\end{cases}
+\end{cases}
+\]</div>
+<blockquote>
+<p>Away from the origin, this choice of angle and <span class="arithmatex">\(\operatorname{atan2}(y,x)\)</span> can differ by an integer multiple of <span class="arithmatex">\(2\pi\)</span>. For <span class="arithmatex">\((-1,-1)\)</span>, both <span class="arithmatex">\(5\pi/4\)</span> and <span class="arithmatex">\(-3\pi/4\)</span> work.</p>
+</blockquote>
+<h3 id="3133-complex-numbers-in-polar-form">3.13.3 Complex Numbers in Polar Form<a class="headerlink" href="#3133-complex-numbers-in-polar-form" title="Permanent link">&para;</a></h3>
+<p>A nonzero complex number <span class="arithmatex">\(a+bi\)</span> has the following polar form. Zero has modulus zero and no distinguished argument.</p>
+<div class="arithmatex">\[
+a + bi = r(\cos\theta + i\sin\theta),\quad \text{where } r = \sqrt{a^2 + b^2},\; \theta = \operatorname{atan2}(b, a)
+\]</div>
+<h3 id="3134-example">3.13.4 Example<a class="headerlink" href="#3134-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example 9:</strong> Convert <span class="arithmatex">\((x, y) = (1, \sqrt{3})\)</span> to polar coordinates.</p>
+</blockquote>
+<div class="arithmatex">\[
+r = \sqrt{1^2 + (\sqrt{3})^2} = \sqrt{4} = 2
+\]</div>
+<div class="arithmatex">\[
+\theta = \arctan\frac{\sqrt{3}}{1} = \frac{\pi}{3}\quad (\text{since } x &gt; 0)
+\]</div>
+<p>Polar coordinates: <span class="arithmatex">\(\left(2,\; \dfrac{\pi}{3}\right)\)</span>.</p>
+<hr />
+<h2 id="topic-314-polar-function-graphs">🔹 TOPIC 3.14 — Polar Function Graphs<a class="headerlink" href="#topic-314-polar-function-graphs" title="Permanent link">&para;</a></h2>
+<h3 id="3141-polar-function-r-ftheta">3.14.1 Polar Function <span class="arithmatex">\(r = f(\theta)\)</span><a class="headerlink" href="#3141-polar-function-r-ftheta" title="Permanent link">&para;</a></h3>
+<p>For the function <span class="arithmatex">\(r=f(\theta)\)</span>, the input-output pair is <span class="arithmatex">\((\theta,r)\)</span>. The output is a signed radius. When plotting the point in the plane, use the polar coordinate order <span class="arithmatex">\((r,\theta)\)</span>.</p>
+<h3 id="3142-graph-features">3.14.2 Graph Features<a class="headerlink" href="#3142-graph-features" title="Permanent link">&para;</a></h3>
+<p><a id="fix-3-16"></a></p>
+<ul>
+<li>Changing <span class="arithmatex">\(\theta\)</span> rotates the terminal ray. If the output changes from <span class="arithmatex">\(-2\)</span> to 2, the signed radius increases by 4, while the net change in distance is zero.</li>
+<li>Restricting the angle interval can select part of a curve or reduce retracing. For <span class="arithmatex">\(r=1\)</span>, changing <span class="arithmatex">\([0,4\pi]\)</span> to <span class="arithmatex">\([0,2\pi]\)</span> still gives the whole circle.</li>
+</ul>
+<h3 id="3143-common-polar-curves">3.14.3 Common Polar Curves<a class="headerlink" href="#3143-common-polar-curves" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Type</th>
+<th style="text-align: left;">Example form</th>
+<th style="text-align: left;">Graph description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>Circle</strong></td>
+<td style="text-align: left;"><span class="arithmatex">\(r=a\)</span> with <span class="arithmatex">\(a\ne0\)</span></td>
+<td style="text-align: left;">Center at the origin, radius <span class="arithmatex">\(\lvert a\rvert\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Cardioid</strong></td>
+<td style="text-align: left;"><span class="arithmatex">\(r=a(1\pm\sin\theta)\)</span> or <span class="arithmatex">\(r=a(1\pm\cos\theta)\)</span> with <span class="arithmatex">\(a\ne0\)</span></td>
+<td style="text-align: left;">Look for the cusp where the radius vanishes</td>
+</tr>
+</tbody>
+</table>
+<p><a id="fix-3-17"></a></p>
+<p><strong>Optional extension.</strong> For a rose <span class="arithmatex">\(r=a\sin(n\theta)\)</span> or <span class="arithmatex">\(a\cos(n\theta)\)</span> with <span class="arithmatex">\(a\ne0\)</span> and positive integer <span class="arithmatex">\(n\)</span>, odd <span class="arithmatex">\(n\)</span> gives <span class="arithmatex">\(n\)</span> petals and even <span class="arithmatex">\(n\)</span> gives <span class="arithmatex">\(2n\)</span>. Start a sketch by locating zeros and checking the sign and size of the radius.</p>
+<p><a id="fix-3-18"></a></p>
+<p><strong>A fixed-angle relation.</strong> The equation <span class="arithmatex">\(\theta=\alpha\)</span> assigns many radii to one angle, so it cannot be a single-valued function <span class="arithmatex">\(r=f(\theta)\)</span>. All real <span class="arithmatex">\(r\)</span> trace a line through the origin. Restricting <span class="arithmatex">\(r\ge0\)</span> gives a ray.</p>
+<p><a id="fix-3-15"></a></p>
+<h3 id="3144-trace-a-specified-arc">3.14.4 Trace a specified arc<a class="headerlink" href="#3144-trace-a-specified-arc" title="Permanent link">&para;</a></h3>
+<p>Let <span class="arithmatex">\(r=2\cos\theta\)</span> with <span class="arithmatex">\(0\le\theta\le\pi/2\)</span>.</p>
+<table>
+<thead>
+<tr>
+<th><span class="arithmatex">\(\theta\)</span></th>
+<th style="text-align: right;"><span class="arithmatex">\(r\)</span></th>
+<th>Rectangular <span class="arithmatex">\((x,y)\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td style="text-align: right;">2</td>
+<td><span class="arithmatex">\((2,0)\)</span></td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(\pi/4\)</span></td>
+<td style="text-align: right;"><span class="arithmatex">\(\sqrt2\)</span></td>
+<td><span class="arithmatex">\((1,1)\)</span></td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(\pi/2\)</span></td>
+<td style="text-align: right;">0</td>
+<td><span class="arithmatex">\((0,0)\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>From <span class="arithmatex">\(r^2=2r\cos\theta\)</span> we get <span class="arithmatex">\((x-1)^2+y^2=1\)</span>. Since <span class="arithmatex">\(x=1+\cos(2\theta),y=\sin(2\theta)\)</span>, the angle <span class="arithmatex">\(2\theta\)</span> runs from 0 to <span class="arithmatex">\(\pi\)</span>. Trace the upper semicircle from right to left.</p>
+<p><img alt="The solid upper semicircle is traced in the given interval. The dashed lower semicircle is excluded." src="../figures/polar-arc.svg" /></p>
+<hr />
+<h2 id="topic-315-rates-of-change-in-polar-functions">🔹 TOPIC 3.15 — Rates of Change in Polar Functions<a class="headerlink" href="#topic-315-rates-of-change-in-polar-functions" title="Permanent link">&para;</a></h2>
+<h3 id="3151-analyzing-radius-change-and-distance-from-the-origin">3.15.1 Analyzing Radius Change and Distance from the Origin<a class="headerlink" href="#3151-analyzing-radius-change-and-distance-from-the-origin" title="Permanent link">&para;</a></h3>
+<p>For <span class="arithmatex">\(r = f(\theta)\)</span>:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Sign of <span class="arithmatex">\(f(\theta)\)</span></th>
+<th style="text-align: center;">Monotonicity</th>
+<th style="text-align: center;">Distance from origin</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(&gt; 0\)</span></td>
+<td style="text-align: center;">Increasing</td>
+<td style="text-align: center;"><strong>Increasing</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(&lt; 0\)</span></td>
+<td style="text-align: center;">Decreasing</td>
+<td style="text-align: center;"><strong>Increasing</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(&gt; 0\)</span></td>
+<td style="text-align: center;">Decreasing</td>
+<td style="text-align: center;"><strong>Decreasing</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(&lt; 0\)</span></td>
+<td style="text-align: center;">Increasing</td>
+<td style="text-align: center;"><strong>Decreasing</strong></td>
+</tr>
+</tbody>
+</table>
+<p><a id="fix-3-19"></a></p>
+<p>A change in direction of <span class="arithmatex">\(r\)</span> locates a local extremum of the signed radius. To find the closest and farthest points, compare <span class="arithmatex">\(\lvert r\rvert\)</span> and include zeros and any endpoints in the domain. For <span class="arithmatex">\(r=\theta\)</span> on <span class="arithmatex">\([-1,1]\)</span>, the radius increases throughout, but <span class="arithmatex">\(\lvert\theta\rvert\)</span> decreases and then increases. The point is closest to the origin at <span class="arithmatex">\(\theta=0\)</span>.</p>
+<h3 id="3152-average-rate-of-change">3.15.2 Average Rate of Change<a class="headerlink" href="#3152-average-rate-of-change" title="Permanent link">&para;</a></h3>
+<p>The <strong>average rate of change</strong> of <span class="arithmatex">\(r\)</span> with respect to <span class="arithmatex">\(\theta\)</span> on <span class="arithmatex">\([\theta_1, \theta_2]\)</span> is:</p>
+<div class="arithmatex">\[
+\frac{\Delta r}{\Delta \theta} = \frac{f(\theta_2) - f(\theta_1)}{\theta_2 - \theta_1}
+\]</div>
+<ul>
+<li>This measures average change in signed radius per radian. For distance, use <span class="arithmatex">\(\Delta\lvert r\rvert/\Delta\theta\)</span>.</li>
+<li>Can be used to estimate values of <span class="arithmatex">\(r\)</span> within the interval.</li>
+</ul>
+<h3 id="3153-example">3.15.3 Example<a class="headerlink" href="#3153-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example 10:</strong> For the polar function <span class="arithmatex">\(r = 2 + 3\sin\theta\)</span>, find the average rate of change of <span class="arithmatex">\(r\)</span> as <span class="arithmatex">\(\theta\)</span> goes from <span class="arithmatex">\(0\)</span> to <span class="arithmatex">\(\dfrac{\pi}{2}\)</span>.</p>
+</blockquote>
+<div class="arithmatex">\[
+f(0) = 2 + 3\sin(0) = 2,\qquad f\left(\frac{\pi}{2}\right) = 2 + 3\sin\left(\frac{\pi}{2}\right) = 2 + 3 = 5
+\]</div>
+<div class="arithmatex">\[
+\text{Average rate of change} = \frac{5 - 2}{\frac{\pi}{2} - 0} = \frac{3}{\frac{\pi}{2}} = \frac{6}{\pi} \approx 1.91
+\]</div>
+<p>Over this interval, the signed radius increases by about <span class="arithmatex">\(1.91\)</span> units per radian on average.</p>
+<p><a id="fix-3-20"></a></p>
+<p><strong>Estimate using the average rate.</strong> Starting at <span class="arithmatex">\(\theta=0\)</span>, use the secant line to estimate the radius at <span class="arithmatex">\(\theta=\pi/4\)</span>.</p>
+<div class="arithmatex">\[
+\widehat r=2+\frac6\pi\cdot\frac\pi4=3.5.
+\]</div>
+<p>The actual value is <span class="arithmatex">\(r=2+3\sqrt2/2\approx4.121\)</span>. The graph of <span class="arithmatex">\(r\)</span> against <span class="arithmatex">\(\theta\)</span> is concave down over this interval, so the secant estimate is low.</p>
+<hr />
+<h2 id="unit-3-quick-reference">📊 Unit 3 Quick Reference<a class="headerlink" href="#unit-3-quick-reference" title="Permanent link">&para;</a></h2>
+<h3 id="basic-definitions">Basic Definitions<a class="headerlink" href="#basic-definitions" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\sin\theta = y,\quad \cos\theta = x,\quad \tan\theta = \frac{y}{x} = \frac{\sin\theta}{\cos\theta}
+\]</div>
+<h3 id="sinusoidal-function-standard-form">Sinusoidal Function (Standard Form)<a class="headerlink" href="#sinusoidal-function-standard-form" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+f(\theta) = a\sin(b\theta - c) + d \quad\text{or}\quad f(\theta) = a\cos(b\theta - c) + d
+\]</div>
+<div class="arithmatex">\[
+\text{Amplitude} = |a|,\quad \text{Period} = \frac{2\pi}{|b|},\quad \text{Phase shift} = \frac{c}{b},\quad \text{Midline } y = d
+\]</div>
+<h3 id="tangent-function">Tangent Function<a class="headerlink" href="#tangent-function" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\tan\theta = \frac{\sin\theta}{\cos\theta},\quad \text{Period} = \pi
+\]</div>
+<div class="arithmatex">\[
+f(\theta) = a\tan(b\theta - c) + d,\quad \text{Period} = \frac{\pi}{|b|}
+\]</div>
+<h3 id="reciprocal-trigonometric-functions">Reciprocal Trigonometric Functions<a class="headerlink" href="#reciprocal-trigonometric-functions" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\sec\theta = \frac{1}{\cos\theta},\quad \csc\theta = \frac{1}{\sin\theta},\quad \cot\theta = \frac{\cos\theta}{\sin\theta}
+\]</div>
+<h3 id="pythagorean-identities">Pythagorean Identities<a class="headerlink" href="#pythagorean-identities" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\sin^2\theta + \cos^2\theta = 1,\quad \tan^2\theta + 1 = \sec^2\theta,\quad \cot^2\theta + 1 = \csc^2\theta
+\]</div>
+<h3 id="sum-difference-double-angle-identities">Sum / Difference / Double-Angle Identities<a class="headerlink" href="#sum-difference-double-angle-identities" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\sin(\alpha \pm \beta) = \sin\alpha\cos\beta \pm \cos\alpha\sin\beta
+\]</div>
+<div class="arithmatex">\[
+\cos(\alpha \pm \beta) = \cos\alpha\cos\beta \mp \sin\alpha\sin\beta
+\]</div>
+<div class="arithmatex">\[
+\sin(2\theta) = 2\sin\theta\cos\theta,\quad \cos(2\theta) = \cos^2\theta - \sin^2\theta
+\]</div>
+<h3 id="polar-and-rectangular-coordinates">Polar and rectangular coordinates<a class="headerlink" href="#polar-and-rectangular-coordinates" title="Permanent link">&para;</a></h3>
+<p>The inverse formula on the right chooses a nonnegative radius away from the origin. At the origin use <span class="arithmatex">\(r=0\)</span> and any angle.</p>
+<div class="arithmatex">\[
+\begin{cases}
+x = r\cos\theta \\[2pt]
+y = r\sin\theta
+\end{cases}
+\qquad
+\begin{cases}
+r = \sqrt{x^2 + y^2} \\[2pt]
+\theta = \operatorname{atan2}(y, x)
+\end{cases}
+\]</div>
+<h3 id="average-rate-of-change-polar-function">Average Rate of Change (Polar Function)<a class="headerlink" href="#average-rate-of-change-polar-function" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\frac{\Delta r}{\Delta \theta} = \frac{f(\theta_2) - f(\theta_1)}{\theta_2 - \theta_1}
+\]</div>
+<hr />
+<p><a id="fix-3-21"></a></p>
+<blockquote>
+<p><strong>Exam scope.</strong> Unit 3 accounts for 30%–35% of the multiple-choice section. Free-response Q3 covers periodic modeling, and Q4 can combine symbolic work from Units 2 and 3. Both are completed without a calculator.</p>
+<p><strong>Summary.</strong> Unit 3 starts with <strong>periodic phenomena</strong>, introduces trigonometric functions through the <strong>unit circle</strong>, develops <strong>sinusoidal transformations and modeling</strong>, and then extends to <strong>tangent</strong>, <strong>reciprocal trigonometric functions</strong>, <strong>trigonometric identities</strong>, <strong>inverse trigonometric functions</strong>, and <strong>trigonometric equations and inequalities</strong>. It closes with the <strong>polar coordinate system</strong>.</p>
+</blockquote>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="页脚" >
+        
+          
+          <a href="../unit02/" class="md-footer__link md-footer__link--prev" aria-label="上一页: Unit 2: Exponential and Logarithmic Functions">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                上一页
+              </span>
+              <div class="md-ellipsis">
+                Unit 2: Exponential and Logarithmic Functions
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../unit04/" class="md-footer__link md-footer__link--next" aria-label="下一页: Unit 4: Functions Involving Parameters, Vectors, and Matrices">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                下一页
+              </span>
+              <div class="md-ellipsis">
+                Unit 4: Functions Involving Parameters, Vectors, and Matrices
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © 2026 Leo Yang · Licensed under CC BY-NC-SA 4.0
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "navigation.indexes", "search.suggest", "search.highlight", "content.code.copy", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/config.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

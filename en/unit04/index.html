@@ -1,0 +1,3603 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A parametric function maps an input (the parameter ) to an output ordered pair:">
+      
+      
+        <meta name="author" content="Leo Yang (LG-leo)">
+      
+      
+        <link rel="canonical" href="https://lg-leo.github.io/AP-precalculus-note/en/unit04/">
+      
+      
+        <link rel="prev" href="../unit03/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Unit 4: Functions Involving Parameters, Vectors, and Matrices - AP Precalculus Notes</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+  <meta name="keywords" content="AP Precalculus, AP Precalculus notes, AP Precalculus 笔记, AP 预备微积分, precalculus notes, unit 1 polynomial functions, unit 2 exponential logarithmic, unit 3 trigonometric polar, unit 4 parametric vectors matrices, free AP notes, College Board AP Precalculus">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AP Precalculus Notes">
+  <meta property="og:title" content="Unit 4: Functions Involving Parameters, Vectors, and Matrices · AP Precalculus Notes">
+  <meta property="og:description" content="A parametric function maps an input (the parameter ) to an output ordered pair:">
+  <meta property="og:url" content="https://lg-leo.github.io/AP-precalculus-note/en/unit04/">
+  <meta name="twitter:card" content="summary">
+  
+
+  <link rel="alternate" hreflang="zh-Hans" href="https://lg-leo.github.io/AP-precalculus-note/cn/unit04/">
+<link rel="alternate" hreflang="en" href="https://lg-leo.github.io/AP-precalculus-note/en/unit04/">
+<link rel="alternate" hreflang="x-default" href="https://lg-leo.github.io/AP-precalculus-note/en/unit04/">
+</head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#unit-4-functions-involving-parameters-vectors-and-matrices" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="AP Precalculus Notes" class="md-header__button md-logo" aria-label="AP Precalculus Notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AP Precalculus Notes
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Unit 4: Functions Involving Parameters, Vectors, and Matrices
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/LG-leo/AP-precalculus-note" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    LG-leo/AP-precalculus-note
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页 / Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../cn/unit01/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  中文笔记 (Chinese)
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../unit01/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  English Notes
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="AP Precalculus Notes" class="md-nav__button md-logo" aria-label="AP Precalculus Notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    AP Precalculus Notes
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/LG-leo/AP-precalculus-note" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    LG-leo/AP-precalculus-note
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页 / Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    中文笔记 (Chinese)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    中文笔记 (Chinese)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cn/unit01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 1 单元：多项式与有理函数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cn/unit02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 2 单元：指数与对数函数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cn/unit03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 3 单元：三角函数与极坐标
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../cn/unit04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 4 单元：参数、向量与矩阵（校选）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    English Notes
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    English Notes
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unit01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 1: Polynomial and Rational Functions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unit02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 2: Exponential and Logarithmic Functions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unit03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 3: Trigonometric and Polar Functions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 4: Functions Involving Parameters, Vectors, and Matrices
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 4: Functions Involving Parameters, Vectors, and Matrices
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#topic-41-parametric-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.1 — Parametric Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.1 — Parametric Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#411-core-concept" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.1 Core Concept
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#412-generating-a-numerical-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.2 Generating a Numerical Table
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#413-domain-and-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.3 Domain and Graph
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#414-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.4 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-42-parametric-functions-modeling-planar-motion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.2 — Parametric Functions Modeling Planar Motion
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.2 — Parametric Functions Modeling Planar Motion">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#421-core-concept" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2.1 Core Concept
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#422-key-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2.2 Key Features
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#423-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2.3 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-43-parametric-functions-and-rates-of-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.3 — Parametric Functions and Rates of Change
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.3 — Parametric Functions and Rates of Change">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#431-direction-of-motion-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3.1 Direction of Motion Analysis
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#432-average-rate-of-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3.2 Average Rate of Change
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#433-different-parametrizations-of-the-same-curve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3.3 Different Parametrizations of the Same Curve
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#434-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3.4 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-44-parametrically-defined-circles-and-lines" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.4 — Parametrically Defined Circles and Lines
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.4 — Parametrically Defined Circles and Lines">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#441-unit-circle-counterclockwise" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4.1 Unit Circle (Counterclockwise)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#442-arbitrary-circleellipse-after-transformations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4.2 Arbitrary Circle/Ellipse (After Transformations)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#443-parametrization-of-a-line-segment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4.3 Parametrization of a Line Segment
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#444-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4.4 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-45-implicitly-defined-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.5 — Implicitly Defined Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.5 — Implicitly Defined Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#451-core-concept" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5.1 Core Concept
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#452-solving-for-explicit-form" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5.2 Solving for Explicit Form
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#453-covariation-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5.3 Covariation Analysis
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#454-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5.4 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-46-conic-sections" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.6 — Conic Sections
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.6 — Conic Sections">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#461-parabola" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6.1 Parabola
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#462-ellipse" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6.2 Ellipse
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#463-hyperbola" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6.3 Hyperbola
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#464-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6.4 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-47-parametrization-of-implicitly-defined-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.7 — Parametrization of Implicitly Defined Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.7 — Parametrization of Implicitly Defined Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#471-core-idea" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.7.1 Core Idea
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#472-parametrization-of-explicit-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.7.2 Parametrization of Explicit Functions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#473-parametrization-of-conic-sections" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.7.3 Parametrization of Conic Sections
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#474-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.7.4 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-48-vectors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.8 — Vectors
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.8 — Vectors">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#481-vector-definition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.1 Vector Definition
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#482-magnitude" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.2 Magnitude
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#483-scalar-multiplication" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.3 Scalar Multiplication
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#484-vector-addition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.4 Vector Addition
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#485-dot-product" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.5 Dot Product
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#486-unit-vector" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.6 Unit Vector
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#487-basis-vector-representation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.7 Basis Vector Representation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#488-law-of-sines-and-law-of-cosines" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.8 Law of Sines and Law of Cosines
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#489-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.9 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-49-vector-valued-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.9 — Vector-Valued Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.9 — Vector-Valued Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#491-position-vector" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.9.1 Position Vector
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#492-velocity-vector" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.9.2 Velocity Vector
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#493-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.9.3 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-410-matrices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.10 — Matrices
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.10 — Matrices">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4101-matrix-definition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.10.1 Matrix Definition
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4102-matrix-multiplication" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.10.2 Matrix Multiplication
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4103-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.10.3 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-411-the-inverse-and-determinant-of-a-matrix" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.11 — The Inverse and Determinant of a Matrix
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.11 — The Inverse and Determinant of a Matrix">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4111-identity-matrix" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.1 Identity Matrix
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4112-inverse-matrix" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.2 Inverse Matrix
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4113-inverse-of-a-2-times-2-matrix" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.3 Inverse of a \(2 \times 2\) Matrix
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4114-determinant" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.4 Determinant
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4115-geometric-interpretation-of-the-determinant" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.5 Geometric Interpretation of the Determinant
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4116-condition-for-invertibility" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.6 Condition for Invertibility
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4117-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.7 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-412-linear-transformations-and-matrices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.12 — Linear Transformations and Matrices
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.12 — Linear Transformations and Matrices">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4121-definition-of-a-linear-transformation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.12.1 Definition of a Linear Transformation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4122-zero-vector-property" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.12.2 Zero Vector Property
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4123-correspondence-between-linear-transformations-and-matrices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.12.3 Correspondence Between Linear Transformations and Matrices
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4124-batch-transformation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.12.4 Batch Transformation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4125-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.12.5 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-413-matrices-as-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.13 — Matrices as Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.13 — Matrices as Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4131-association-between-transformations-and-matrices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.1 Association Between Transformations and Matrices
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4132-rotation-matrix" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.2 Rotation Matrix
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4133-mapping-of-unit-vectors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.3 Mapping of Unit Vectors
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4134-determinant-and-area-scaling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.4 Determinant and Area Scaling
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4135-composition-of-transformations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.5 Composition of Transformations
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4136-inverse-transformation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.6 Inverse Transformation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4137-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.7 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-414-matrices-modeling-contexts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.14 — Matrices Modeling Contexts
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.14 — Matrices Modeling Contexts">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4141-state-transition-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.14.1 State Transition Model
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4142-predicting-future-states" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.14.2 Predicting Future States
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4143-steady-state" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.14.3 Steady State
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4144-predicting-past-states" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.14.4 Predicting Past States
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4145-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.14.5 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unit-4-quick-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📊 Unit 4 Quick Reference
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#topic-41-parametric-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.1 — Parametric Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.1 — Parametric Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#411-core-concept" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.1 Core Concept
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#412-generating-a-numerical-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.2 Generating a Numerical Table
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#413-domain-and-graph" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.3 Domain and Graph
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#414-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.4 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-42-parametric-functions-modeling-planar-motion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.2 — Parametric Functions Modeling Planar Motion
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.2 — Parametric Functions Modeling Planar Motion">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#421-core-concept" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2.1 Core Concept
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#422-key-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2.2 Key Features
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#423-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2.3 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-43-parametric-functions-and-rates-of-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.3 — Parametric Functions and Rates of Change
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.3 — Parametric Functions and Rates of Change">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#431-direction-of-motion-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3.1 Direction of Motion Analysis
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#432-average-rate-of-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3.2 Average Rate of Change
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#433-different-parametrizations-of-the-same-curve" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3.3 Different Parametrizations of the Same Curve
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#434-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3.4 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-44-parametrically-defined-circles-and-lines" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.4 — Parametrically Defined Circles and Lines
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.4 — Parametrically Defined Circles and Lines">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#441-unit-circle-counterclockwise" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4.1 Unit Circle (Counterclockwise)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#442-arbitrary-circleellipse-after-transformations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4.2 Arbitrary Circle/Ellipse (After Transformations)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#443-parametrization-of-a-line-segment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4.3 Parametrization of a Line Segment
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#444-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4.4 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-45-implicitly-defined-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.5 — Implicitly Defined Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.5 — Implicitly Defined Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#451-core-concept" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5.1 Core Concept
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#452-solving-for-explicit-form" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5.2 Solving for Explicit Form
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#453-covariation-analysis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5.3 Covariation Analysis
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#454-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5.4 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-46-conic-sections" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.6 — Conic Sections
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.6 — Conic Sections">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#461-parabola" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6.1 Parabola
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#462-ellipse" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6.2 Ellipse
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#463-hyperbola" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6.3 Hyperbola
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#464-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6.4 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-47-parametrization-of-implicitly-defined-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.7 — Parametrization of Implicitly Defined Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.7 — Parametrization of Implicitly Defined Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#471-core-idea" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.7.1 Core Idea
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#472-parametrization-of-explicit-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.7.2 Parametrization of Explicit Functions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#473-parametrization-of-conic-sections" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.7.3 Parametrization of Conic Sections
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#474-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.7.4 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-48-vectors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.8 — Vectors
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.8 — Vectors">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#481-vector-definition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.1 Vector Definition
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#482-magnitude" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.2 Magnitude
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#483-scalar-multiplication" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.3 Scalar Multiplication
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#484-vector-addition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.4 Vector Addition
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#485-dot-product" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.5 Dot Product
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#486-unit-vector" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.6 Unit Vector
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#487-basis-vector-representation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.7 Basis Vector Representation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#488-law-of-sines-and-law-of-cosines" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.8 Law of Sines and Law of Cosines
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#489-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.9 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-49-vector-valued-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.9 — Vector-Valued Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.9 — Vector-Valued Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#491-position-vector" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.9.1 Position Vector
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#492-velocity-vector" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.9.2 Velocity Vector
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#493-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.9.3 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-410-matrices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.10 — Matrices
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.10 — Matrices">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4101-matrix-definition" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.10.1 Matrix Definition
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4102-matrix-multiplication" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.10.2 Matrix Multiplication
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4103-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.10.3 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-411-the-inverse-and-determinant-of-a-matrix" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.11 — The Inverse and Determinant of a Matrix
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.11 — The Inverse and Determinant of a Matrix">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4111-identity-matrix" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.1 Identity Matrix
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4112-inverse-matrix" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.2 Inverse Matrix
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4113-inverse-of-a-2-times-2-matrix" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.3 Inverse of a \(2 \times 2\) Matrix
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4114-determinant" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.4 Determinant
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4115-geometric-interpretation-of-the-determinant" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.5 Geometric Interpretation of the Determinant
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4116-condition-for-invertibility" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.6 Condition for Invertibility
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4117-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.7 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-412-linear-transformations-and-matrices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.12 — Linear Transformations and Matrices
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.12 — Linear Transformations and Matrices">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4121-definition-of-a-linear-transformation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.12.1 Definition of a Linear Transformation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4122-zero-vector-property" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.12.2 Zero Vector Property
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4123-correspondence-between-linear-transformations-and-matrices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.12.3 Correspondence Between Linear Transformations and Matrices
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4124-batch-transformation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.12.4 Batch Transformation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4125-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.12.5 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-413-matrices-as-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.13 — Matrices as Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.13 — Matrices as Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4131-association-between-transformations-and-matrices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.1 Association Between Transformations and Matrices
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4132-rotation-matrix" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.2 Rotation Matrix
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4133-mapping-of-unit-vectors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.3 Mapping of Unit Vectors
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4134-determinant-and-area-scaling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.4 Determinant and Area Scaling
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4135-composition-of-transformations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.5 Composition of Transformations
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4136-inverse-transformation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.6 Inverse Transformation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4137-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.7 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-414-matrices-modeling-contexts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 4.14 — Matrices Modeling Contexts
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 4.14 — Matrices Modeling Contexts">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4141-state-transition-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.14.1 State Transition Model
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4142-predicting-future-states" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.14.2 Predicting Future States
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4143-steady-state" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.14.3 Steady State
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4144-predicting-past-states" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.14.4 Predicting Past States
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4145-example" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.14.5 📌 Example
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unit-4-quick-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📊 Unit 4 Quick Reference
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="unit-4-functions-involving-parameters-vectors-and-matrices">Unit 4: Functions Involving Parameters, Vectors, and Matrices<a class="headerlink" href="#unit-4-functions-involving-parameters-vectors-and-matrices" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>⚠️ Important Note</strong>: Unit 4 consists of <strong>Additional Topics Available to Schools</strong>, and is <strong>NOT assessed on the AP Exam</strong>. Schools may decide whether to teach it based on local requirements.</p>
+</blockquote>
+<hr />
+<h2 id="topic-41-parametric-functions">🔹 TOPIC 4.1 — Parametric Functions<a class="headerlink" href="#topic-41-parametric-functions" title="Permanent link">&para;</a></h2>
+<h3 id="411-core-concept">4.1.1 Core Concept<a class="headerlink" href="#411-core-concept" title="Permanent link">&para;</a></h3>
+<p>A <strong>parametric function</strong> maps an input (the parameter <span class="arithmatex">\(t\)</span>) to an output ordered pair:</p>
+<div class="arithmatex">\[
+f(t) = (x(t),\; y(t))
+\]</div>
+<p><a id="fix-4-01"></a></p>
+<ul>
+<li>Both coordinate functions <span class="arithmatex">\(x(t)\)</span> and <span class="arithmatex">\(y(t)\)</span> depend on the same parameter <span class="arithmatex">\(t\)</span>, often time.</li>
+<li>The components may be related. For example, <span class="arithmatex">\(x=t,\ y=2t\)</span> always satisfy <span class="arithmatex">\(y=2x\)</span>.</li>
+<li>Trace points in order of increasing <span class="arithmatex">\(t\)</span> and mark the direction. Between sampled points the parametric rule determines the path.</li>
+</ul>
+<h3 id="412-generating-a-numerical-table">4.1.2 Generating a Numerical Table<a class="headerlink" href="#412-generating-a-numerical-table" title="Permanent link">&para;</a></h3>
+<p>Given parameter values <span class="arithmatex">\(t_i\)</span> within the domain, a numerical table can be generated:</p>
+<div class="arithmatex">\[
+(x_i, y_i) = (x(t_i),\; y(t_i))
+\]</div>
+<h3 id="413-domain-and-graph">4.1.3 Domain and Graph<a class="headerlink" href="#413-domain-and-graph" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\text{domain}(f) = \{t \in \mathbb{R} \mid t \text{ is meaningful}\}
+\]</div>
+<ul>
+<li>The domain is often restricted, resulting in start and end points on the graph</li>
+<li>The graph of a parametric function <strong>may fail the vertical line test</strong>, yet it is still a function (because each <span class="arithmatex">\(t\)</span> uniquely determines an <span class="arithmatex">\((x,y)\)</span> pair)</li>
+</ul>
+<h3 id="414-example">4.1.4 📌 Example<a class="headerlink" href="#414-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example</strong>: Given <span class="arithmatex">\(f(t) = (t^2,\; t+1)\)</span>, <span class="arithmatex">\(t \in [0, 3]\)</span></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><span class="arithmatex">\(t\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\((x(t), y(t))\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(0\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((0, 1)\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(1\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((1, 2)\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(2\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((4, 3)\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(3\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((9, 4)\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>These points trace out a parabolic arc in order of increasing <span class="arithmatex">\(t\)</span>.</p>
+</blockquote>
+<hr />
+<h2 id="topic-42-parametric-functions-modeling-planar-motion">🔹 TOPIC 4.2 — Parametric Functions Modeling Planar Motion<a class="headerlink" href="#topic-42-parametric-functions-modeling-planar-motion" title="Permanent link">&para;</a></h2>
+<h3 id="421-core-concept">4.2.1 Core Concept<a class="headerlink" href="#421-core-concept" title="Permanent link">&para;</a></h3>
+<p>Parametric functions can be used to model the <strong>motion of a particle in the plane</strong>:</p>
+<div class="arithmatex">\[
+f(t) = (x(t),\; y(t))
+\]</div>
+<ul>
+<li>The graph represents the <strong>position</strong> of the particle at time <span class="arithmatex">\(t\)</span></li>
+<li><span class="arithmatex">\(x(t)\)</span>: horizontal position component; <span class="arithmatex">\(y(t)\)</span>: vertical position component</li>
+</ul>
+<h3 id="422-key-features">4.2.2 Key Features<a class="headerlink" href="#422-key-features" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Method</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Horizontal extrema</td>
+<td>Max/min values of <span class="arithmatex">\(x(t)\)</span></td>
+</tr>
+<tr>
+<td>Vertical extrema</td>
+<td>Max/min values of <span class="arithmatex">\(y(t)\)</span></td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(x\)</span>-intercept(s)</td>
+<td>Solve <span class="arithmatex">\(y(t)=0\)</span> for <span class="arithmatex">\(t\)</span>, then substitute into <span class="arithmatex">\(x(t)\)</span> to get the <span class="arithmatex">\(x\)</span>-coordinate</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(y\)</span>-intercept(s)</td>
+<td>Solve <span class="arithmatex">\(x(t)=0\)</span> for <span class="arithmatex">\(t\)</span>, then substitute into <span class="arithmatex">\(y(t)\)</span> to get the <span class="arithmatex">\(y\)</span>-coordinate</td>
+</tr>
+</tbody>
+</table>
+<h3 id="423-example">4.2.3 📌 Example<a class="headerlink" href="#423-example" title="Permanent link">&para;</a></h3>
+<p><a id="fix-4-02"></a></p>
+<blockquote>
+<p><strong>Example</strong>: <span class="arithmatex">\(f(t) = (\cos t,\; \sin t)\)</span>, <span class="arithmatex">\(t \in [0, 2\pi]\)</span></p>
+<ul>
+<li><span class="arithmatex">\(x(t)\)</span> reaches its maximum 1 at both <span class="arithmatex">\(t=0\)</span> and <span class="arithmatex">\(t=2\pi\)</span>, and its minimum <span class="arithmatex">\(-1\)</span> at <span class="arithmatex">\(t=\pi\)</span>. The same rightmost point <span class="arithmatex">\((1,0)\)</span> is visited twice.</li>
+<li><span class="arithmatex">\(y(t)\)</span> max <span class="arithmatex">\(= 1\)</span> (at <span class="arithmatex">\(t=\frac{\pi}{2}\)</span>), min <span class="arithmatex">\(= -1\)</span> (at <span class="arithmatex">\(t=\frac{3\pi}{2}\)</span>)</li>
+<li><span class="arithmatex">\(x\)</span>-intercept: <span class="arithmatex">\(y(t)=0 \Rightarrow \sin t = 0 \Rightarrow t=0,\pi,2\pi\)</span>, giving points <span class="arithmatex">\((1,0)\)</span> and <span class="arithmatex">\((-1,0)\)</span></li>
+<li><span class="arithmatex">\(y\)</span>-intercept: <span class="arithmatex">\(x(t)=0 \Rightarrow \cos t = 0 \Rightarrow t=\frac{\pi}{2},\frac{3\pi}{2}\)</span>, giving points <span class="arithmatex">\((0,1)\)</span> and <span class="arithmatex">\((0,-1)\)</span></li>
+</ul>
+</blockquote>
+<hr />
+<h2 id="topic-43-parametric-functions-and-rates-of-change">🔹 TOPIC 4.3 — Parametric Functions and Rates of Change<a class="headerlink" href="#topic-43-parametric-functions-and-rates-of-change" title="Permanent link">&para;</a></h2>
+<h3 id="431-direction-of-motion-analysis">4.3.1 Direction of Motion Analysis<a class="headerlink" href="#431-direction-of-motion-analysis" title="Permanent link">&para;</a></h3>
+<p>As the parameter <span class="arithmatex">\(t\)</span> increases, the direction of the particle's motion is determined by the monotonicity of <span class="arithmatex">\(x(t)\)</span> and <span class="arithmatex">\(y(t)\)</span>:</p>
+<div class="arithmatex">\[
+\begin{aligned}
+x(t) \text{ increases as } t \text{ increases} &amp;\Rightarrow \text{moving right} \\
+x(t) \text{ decreases as } t \text{ increases} &amp;\Rightarrow \text{moving left} \\
+y(t) \text{ increases as } t \text{ increases} &amp;\Rightarrow \text{moving up} \\
+y(t) \text{ decreases as } t \text{ increases} &amp;\Rightarrow \text{moving down}
+\end{aligned}
+\]</div>
+<h3 id="432-average-rate-of-change">4.3.2 Average Rate of Change<a class="headerlink" href="#432-average-rate-of-change" title="Permanent link">&para;</a></h3>
+<p>On the interval <span class="arithmatex">\([t_1, t_2]\)</span>:</p>
+<div class="arithmatex">\[
+\text{AROC}_x = \frac{x(t_2) - x(t_1)}{t_2 - t_1}
+\]</div>
+<div class="arithmatex">\[
+\text{AROC}_y = \frac{y(t_2) - y(t_1)}{t_2 - t_1}
+\]</div>
+<p><a id="fix-4-03"></a></p>
+<p>When <span class="arithmatex">\(\text{AROC}_x\ne0\)</span>, the <strong>secant slope between the two endpoint positions</strong> is the vertical average rate divided by the horizontal average rate.</p>
+<div class="arithmatex">\[
+\text{slope} = \frac{y(t_2) - y(t_1)}{x(t_2) - x(t_1)} = \frac{\text{AROC}_y}{\text{AROC}_x}
+\]</div>
+<h3 id="433-different-parametrizations-of-the-same-curve">4.3.3 Different Parametrizations of the Same Curve<a class="headerlink" href="#433-different-parametrizations-of-the-same-curve" title="Permanent link">&para;</a></h3>
+<p>The same planar curve can be traversed in different directions and at different speeds using different parametric functions.</p>
+<p><a id="fix-4-04"></a></p>
+<p>Even a single parametrization can visit the same point twice in opposite directions. For <span class="arithmatex">\((x(t),y(t))=(t^2,0)\)</span>, times <span class="arithmatex">\(-1\)</span> and 1 both give <span class="arithmatex">\((1,0)\)</span>. Near <span class="arithmatex">\(-1\)</span> the horizontal coordinate decreases as time increases, so the particle moves left. Near 1 it moves right.</p>
+<h3 id="434-example">4.3.4 📌 Example<a class="headerlink" href="#434-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example</strong>: <span class="arithmatex">\(f(t) = (t,\; t^2)\)</span>, <span class="arithmatex">\(t \in [0, 2]\)</span></p>
+<p>On <span class="arithmatex">\([0, 2]\)</span>: <span class="arithmatex">\(x(t)\)</span> increases from <span class="arithmatex">\(0\)</span> to <span class="arithmatex">\(2\)</span> (moving right), <span class="arithmatex">\(y(t)\)</span> increases from <span class="arithmatex">\(0\)</span> to <span class="arithmatex">\(4\)</span> (moving up), so the particle moves up and to the right.</p>
+<p>Average rates of change: <span class="arithmatex">\(\text{AROC}_x = \frac{2-0}{2-0}=1\)</span>, <span class="arithmatex">\(\text{AROC}_y = \frac{4-0}{2-0}=2\)</span></p>
+<p>The secant slope over <span class="arithmatex">\([0,2]\)</span> is <span class="arithmatex">\(2/1=2\)</span>. The secant slopes over <span class="arithmatex">\([0,1]\)</span> and <span class="arithmatex">\([1,2]\)</span> are 1 and 3. The value 2 describes the endpoint comparison only.</p>
+</blockquote>
+<hr />
+<h2 id="topic-44-parametrically-defined-circles-and-lines">🔹 TOPIC 4.4 — Parametrically Defined Circles and Lines<a class="headerlink" href="#topic-44-parametrically-defined-circles-and-lines" title="Permanent link">&para;</a></h2>
+<h3 id="441-unit-circle-counterclockwise">4.4.1 Unit Circle (Counterclockwise)<a class="headerlink" href="#441-unit-circle-counterclockwise" title="Permanent link">&para;</a></h3>
+<p>Starting at <span class="arithmatex">\((1,0)\)</span>, one full counterclockwise revolution around the origin:</p>
+<div class="arithmatex">\[
+(x(t),\; y(t)) = (\cos t,\; \sin t), \quad 0 \leq t \leq 2\pi
+\]</div>
+<h3 id="442-arbitrary-circleellipse-after-transformations">4.4.2 Arbitrary Circle/Ellipse (After Transformations)<a class="headerlink" href="#442-arbitrary-circleellipse-after-transformations" title="Permanent link">&para;</a></h3>
+<p>Transformations can produce circles or ellipses with any center and radii:</p>
+<div class="arithmatex">\[
+(x(t),\; y(t)) = (h + a\cos t,\; k + b\sin t)
+\]</div>
+<ul>
+<li><span class="arithmatex">\((h, k)\)</span>: center</li>
+<li><span class="arithmatex">\(a &gt; 0\)</span>: horizontal semi-axis length; <span class="arithmatex">\(b &gt; 0\)</span>: vertical semi-axis length</li>
+<li>If <span class="arithmatex">\(a = b\)</span>, it is a circle; if <span class="arithmatex">\(a \neq b\)</span>, it is an ellipse</li>
+</ul>
+<h3 id="443-parametrization-of-a-line-segment">4.4.3 Parametrization of a Line Segment<a class="headerlink" href="#443-parametrization-of-a-line-segment" title="Permanent link">&para;</a></h3>
+<p>The line segment from <span class="arithmatex">\((x_1, y_1)\)</span> to <span class="arithmatex">\((x_2, y_2)\)</span>:</p>
+<div class="arithmatex">\[
+(x(t),\; y(t)) = (x_1 + \Delta x \cdot t,\; y_1 + \Delta y \cdot t), \quad t \in [0,1]
+\]</div>
+<p>where <span class="arithmatex">\(\Delta x = x_2 - x_1\)</span>, <span class="arithmatex">\(\Delta y = y_2 - y_1\)</span>.</p>
+<p>More generally:</p>
+<div class="arithmatex">\[
+(x(t),\; y(t)) = (x_1 + v_x t,\; y_1 + v_y t)
+\]</div>
+<p>where <span class="arithmatex">\(v_x\)</span> and <span class="arithmatex">\(v_y\)</span> are the rates of change of <span class="arithmatex">\(x\)</span> and <span class="arithmatex">\(y\)</span> with respect to <span class="arithmatex">\(t\)</span>.</p>
+<h3 id="444-example">4.4.4 📌 Example<a class="headerlink" href="#444-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example</strong>: Write the parametric equation of a circle centered at <span class="arithmatex">\((2, -1)\)</span> with radius <span class="arithmatex">\(3\)</span>.</p>
+<div class="arithmatex">\[
+(x(t), y(t)) = (2 + 3\cos t,\; -1 + 3\sin t), \quad 0 \leq t \leq 2\pi
+\]</div>
+<p><strong>Example</strong>: Parametrize the line segment from <span class="arithmatex">\((1,2)\)</span> to <span class="arithmatex">\((5,6)\)</span>.</p>
+<div class="arithmatex">\[
+(x(t), y(t)) = (1 + 4t,\; 2 + 4t), \quad 0 \leq t \leq 1
+\]</div>
+</blockquote>
+<hr />
+<h2 id="topic-45-implicitly-defined-functions">🔹 TOPIC 4.5 — Implicitly Defined Functions<a class="headerlink" href="#topic-45-implicitly-defined-functions" title="Permanent link">&para;</a></h2>
+<h3 id="451-core-concept">4.5.1 Core Concept<a class="headerlink" href="#451-core-concept" title="Permanent link">&para;</a></h3>
+<p>An equation involving two variables can implicitly define one or more functions:</p>
+<div class="arithmatex">\[
+F(x, y) = 0
+\]</div>
+<h3 id="452-solving-for-explicit-form">4.5.2 Solving for Explicit Form<a class="headerlink" href="#452-solving-for-explicit-form" title="Permanent link">&para;</a></h3>
+<p>Solving the equation for one of the variables yields an explicit function:</p>
+<div class="arithmatex">\[
+y = f(x) \quad \text{or} \quad x = g(y)
+\]</div>
+<p>The graph of the solved function is part of or all of the graph of the original equation.</p>
+<h3 id="453-covariation-analysis">4.5.3 Covariation Analysis<a class="headerlink" href="#453-covariation-analysis" title="Permanent link">&para;</a></h3>
+<p><a id="fix-4-05"></a></p>
+<p>Choose two distinct points on the same branch. If <span class="arithmatex">\(\Delta x\ne0\)</span>, the ratio <span class="arithmatex">\(\Delta y/\Delta x\)</span> is the <strong>slope of the secant through those points</strong>.</p>
+<ul>
+<li>Between the two points, a positive quotient means the two coordinates change in the same direction; a negative quotient means opposite directions.</li>
+<li>If <span class="arithmatex">\(\Delta y=0\)</span> and <span class="arithmatex">\(\Delta x\ne0\)</span>, the secant is horizontal. A horizontal segment requires <span class="arithmatex">\(y\)</span> to remain constant throughout the segment.</li>
+<li>If <span class="arithmatex">\(\Delta x=0\)</span> and <span class="arithmatex">\(\Delta y\ne0\)</span>, the secant is vertical and <span class="arithmatex">\(\Delta y/\Delta x\)</span> is undefined. A vertical segment requires <span class="arithmatex">\(x\)</span> to remain constant throughout the segment.</li>
+</ul>
+<p><strong>Counterexample.</strong> On <span class="arithmatex">\(y=x^2\)</span>, the points <span class="arithmatex">\((-h,h^2)\)</span> and <span class="arithmatex">\((h,h^2)\)</span> have equal heights for any <span class="arithmatex">\(h&gt;0\)</span>, however small. The secant is horizontal, but the intervening point <span class="arithmatex">\((0,0)\)</span> lies below it. Exchange the coordinates for a vertical secant example.</p>
+<h3 id="454-example">4.5.4 📌 Example<a class="headerlink" href="#454-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example</strong>: <span class="arithmatex">\(x^2 + y^2 = 25\)</span></p>
+<p>Solving for <span class="arithmatex">\(y\)</span>: <span class="arithmatex">\(y = \pm\sqrt{25 - x^2}\)</span>, domain <span class="arithmatex">\(x \in [-5, 5]\)</span></p>
+<p>This defines <strong>two</strong> functions (the upper and lower semicircles).</p>
+<p>Near the point <span class="arithmatex">\((3,4)\)</span>: as <span class="arithmatex">\(x\)</span> increases, <span class="arithmatex">\(y\)</span> decreases (<span class="arithmatex">\(\frac{\Delta y}{\Delta x} &lt; 0\)</span>).</p>
+</blockquote>
+<hr />
+<h2 id="topic-46-conic-sections">🔹 TOPIC 4.6 — Conic Sections<a class="headerlink" href="#topic-46-conic-sections" title="Permanent link">&para;</a></h2>
+<h3 id="461-parabola">4.6.1 Parabola<a class="headerlink" href="#461-parabola" title="Permanent link">&para;</a></h3>
+<p>Vertex at <span class="arithmatex">\((h, k)\)</span>, <span class="arithmatex">\(a \neq 0\)</span>:</p>
+<p><strong>Opening up/down</strong>:</p>
+<div class="arithmatex">\[
+y - k = a(x - h)^2
+\]</div>
+<ul>
+<li><span class="arithmatex">\(a &gt; 0\)</span>: opens upward</li>
+<li><span class="arithmatex">\(a &lt; 0\)</span>: opens downward</li>
+</ul>
+<p><strong>Opening left/right</strong>:</p>
+<div class="arithmatex">\[
+x - h = a(y - k)^2
+\]</div>
+<ul>
+<li><span class="arithmatex">\(a &gt; 0\)</span>: opens to the right</li>
+<li><span class="arithmatex">\(a &lt; 0\)</span>: opens to the left</li>
+</ul>
+<h3 id="462-ellipse">4.6.2 Ellipse<a class="headerlink" href="#462-ellipse" title="Permanent link">&para;</a></h3>
+<p>Center at <span class="arithmatex">\((h, k)\)</span>, horizontal radius <span class="arithmatex">\(a &gt; 0\)</span>, vertical radius <span class="arithmatex">\(b &gt; 0\)</span>:</p>
+<div class="arithmatex">\[
+\frac{(x - h)^2}{a^2} + \frac{(y - k)^2}{b^2} = 1
+\]</div>
+<p><a id="fix-4-06"></a></p>
+<ul>
+<li>When <span class="arithmatex">\(a=b&gt;0\)</span>, the curve is a circle, a special case of an ellipse with equal semiaxes.</li>
+<li><span class="arithmatex">\(a\)</span>: horizontal semi-axis length; <span class="arithmatex">\(b\)</span>: vertical semi-axis length</li>
+</ul>
+<h3 id="463-hyperbola">4.6.3 Hyperbola<a class="headerlink" href="#463-hyperbola" title="Permanent link">&para;</a></h3>
+<p>Center at <span class="arithmatex">\((h, k)\)</span>, <span class="arithmatex">\(a &gt; 0\)</span>, <span class="arithmatex">\(b &gt; 0\)</span>:</p>
+<p><strong>Opening left and right</strong>:</p>
+<div class="arithmatex">\[
+\frac{(x - h)^2}{a^2} - \frac{(y - k)^2}{b^2} = 1
+\]</div>
+<ul>
+<li><span class="arithmatex">\(a\)</span>: length of the transverse semi-axis (distance from center to vertex)</li>
+<li><span class="arithmatex">\(b\)</span>: length of the conjugate semi-axis</li>
+</ul>
+<p><em>Asymptotes</em>: <span class="arithmatex">\(y - k = \pm\frac{b}{a}(x - h)\)</span></p>
+<p><strong>Opening up and down</strong>:</p>
+<div class="arithmatex">\[
+\frac{(y - k)^2}{a^2} - \frac{(x - h)^2}{b^2} = 1
+\]</div>
+<ul>
+<li><span class="arithmatex">\(a\)</span>: length of the transverse semi-axis (distance from center to vertex)</li>
+<li><span class="arithmatex">\(b\)</span>: length of the conjugate semi-axis</li>
+</ul>
+<p><em>Asymptotes</em>: <span class="arithmatex">\(y - k = \pm\frac{a}{b}(x - h)\)</span></p>
+<h3 id="464-example">4.6.4 📌 Example<a class="headerlink" href="#464-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example</strong>: Identify the graph of <span class="arithmatex">\(\frac{(x-1)^2}{4} + \frac{(y+2)^2}{9} = 1\)</span>.</p>
+<p>This is an ellipse, center <span class="arithmatex">\((1,-2)\)</span>, <span class="arithmatex">\(a=2\)</span> (horizontal radius), <span class="arithmatex">\(b=3\)</span> (vertical radius).</p>
+<p><strong>Example</strong>: What is <span class="arithmatex">\(y - 3 = 2(x + 1)^2\)</span>?</p>
+<p>This is a parabola, vertex <span class="arithmatex">\((-1, 3)\)</span>, opening upward.</p>
+</blockquote>
+<hr />
+<h2 id="topic-47-parametrization-of-implicitly-defined-functions">🔹 TOPIC 4.7 — Parametrization of Implicitly Defined Functions<a class="headerlink" href="#topic-47-parametrization-of-implicitly-defined-functions" title="Permanent link">&para;</a></h2>
+<h3 id="471-core-idea">4.7.1 Core Idea<a class="headerlink" href="#471-core-idea" title="Permanent link">&para;</a></h3>
+<p>A parametrization <span class="arithmatex">\((x(t), y(t))\)</span> satisfies an implicit equation: substituting <span class="arithmatex">\(x(t)\)</span> and <span class="arithmatex">\(y(t)\)</span> into the equation holds true for every value of <span class="arithmatex">\(t\)</span> in the domain.</p>
+<h3 id="472-parametrization-of-explicit-functions">4.7.2 Parametrization of Explicit Functions<a class="headerlink" href="#472-parametrization-of-explicit-functions" title="Permanent link">&para;</a></h3>
+<p>If <span class="arithmatex">\(y = f(x)\)</span>, it can be parametrized as:</p>
+<div class="arithmatex">\[
+(x(t), y(t)) = (t,\; f(t))
+\]</div>
+<p>If <span class="arithmatex">\(f\)</span> is invertible, its inverse can be parametrized as:</p>
+<div class="arithmatex">\[
+(x(t), y(t)) = (f(t),\; t)
+\]</div>
+<h3 id="473-parametrization-of-conic-sections">4.7.3 Parametrization of Conic Sections<a class="headerlink" href="#473-parametrization-of-conic-sections" title="Permanent link">&para;</a></h3>
+<p><strong>Ellipse</strong> (center <span class="arithmatex">\((h,k)\)</span>, radii <span class="arithmatex">\(a&gt;0, b&gt;0\)</span>):</p>
+<div class="arithmatex">\[
+(x(t), y(t)) = (h + a\cos t,\; k + b\sin t), \quad 0 \leq t \leq 2\pi
+\]</div>
+<p><strong>Hyperbola</strong> (opening left and right, center <span class="arithmatex">\((h,k)\)</span>, <span class="arithmatex">\(a&gt;0, b&gt;0\)</span>):</p>
+<div class="arithmatex">\[
+(x(t), y(t)) = (h + a\sec t,\; k + b\tan t), \quad 0 \leq t \leq 2\pi,\; t \neq \frac{\pi}{2}, \frac{3\pi}{2}
+\]</div>
+<blockquote>
+<p>⚠️ Note: <span class="arithmatex">\(\sec t\)</span> and <span class="arithmatex">\(\tan t\)</span> are undefined at <span class="arithmatex">\(t = \frac{\pi}{2}\)</span> and <span class="arithmatex">\(t = \frac{3\pi}{2}\)</span>; these points must be excluded.</p>
+</blockquote>
+<p><strong>Hyperbola</strong> (opening up and down, center <span class="arithmatex">\((h,k)\)</span>, <span class="arithmatex">\(a&gt;0, b&gt;0\)</span>):</p>
+<p><a id="fix-4-07"></a></p>
+<p>Keep the notation from 4.6. The vertical transverse semiaxis has length <span class="arithmatex">\(a\)</span> and the horizontal conjugate semiaxis has length <span class="arithmatex">\(b\)</span>.</p>
+<div class="arithmatex">\[
+(x(t),y(t))=(h+b\tan t,\ k+a\sec t),\quad 0\le t\le2\pi,\quad t\ne\pi/2,3\pi/2.
+\]</div>
+<p>Substitution gives <span class="arithmatex">\(\frac{(y-k)^2}{a^2}-\frac{(x-h)^2}{b^2}=\sec^2t-\tan^2t=1\)</span>. For <span class="arithmatex">\(a=2,b=3\)</span>, the times <span class="arithmatex">\(t=0,\pi\)</span> yield the vertices <span class="arithmatex">\((h,k+2)\)</span> and <span class="arithmatex">\((h,k-2)\)</span>, respectively.</p>
+<h3 id="474-example">4.7.4 📌 Example<a class="headerlink" href="#474-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example</strong>: Parametrize <span class="arithmatex">\(y = x^2\)</span>, <span class="arithmatex">\(x \in [-2, 2]\)</span></p>
+<div class="arithmatex">\[
+(x(t), y(t)) = (t,\; t^2), \quad -2 \leq t \leq 2
+\]</div>
+<p><strong>Example</strong>: Parametrize <span class="arithmatex">\(\frac{x^2}{9} + \frac{y^2}{4} = 1\)</span></p>
+<div class="arithmatex">\[
+(x(t), y(t)) = (3\cos t,\; 2\sin t), \quad 0 \leq t \leq 2\pi
+\]</div>
+</blockquote>
+<hr />
+<h2 id="topic-48-vectors">🔹 TOPIC 4.8 — Vectors<a class="headerlink" href="#topic-48-vectors" title="Permanent link">&para;</a></h2>
+<h3 id="481-vector-definition">4.8.1 Vector Definition<a class="headerlink" href="#481-vector-definition" title="Permanent link">&para;</a></h3>
+<p>A vector is a <strong>directed line segment</strong>. In the plane:</p>
+<div class="arithmatex">\[
+\overrightarrow{P_1P_2} = \langle a, b \rangle
+\]</div>
+<p>where <span class="arithmatex">\(a = x_2 - x_1\)</span>, <span class="arithmatex">\(b = y_2 - y_1\)</span>.</p>
+<p><a id="fix-4-08"></a></p>
+<p><strong>Recover components from magnitude and direction.</strong> Measure <span class="arithmatex">\(\theta\)</span> counterclockwise from the positive horizontal axis. A vector of length <span class="arithmatex">\(L&gt;0\)</span> has components <span class="arithmatex">\(\langle L\cos\theta,L\sin\theta\rangle\)</span>. With length 6 and angle <span class="arithmatex">\(150^\circ\)</span>, this gives <span class="arithmatex">\(\langle-3\sqrt3,3\rangle\)</span>. It points up and left, and <span class="arithmatex">\(\sqrt{27+9}=6\)</span>.</p>
+<ul>
+<li><strong>Tail</strong>: <span class="arithmatex">\(P_1\)</span>; <strong>Head</strong>: <span class="arithmatex">\(P_2\)</span></li>
+<li><strong>Zero vector</strong>: <span class="arithmatex">\(\langle 0, 0 \rangle\)</span></li>
+</ul>
+<h3 id="482-magnitude">4.8.2 Magnitude<a class="headerlink" href="#482-magnitude" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+|\vec{v}| = \sqrt{a^2 + b^2}
+\]</div>
+<h3 id="483-scalar-multiplication">4.8.3 Scalar Multiplication<a class="headerlink" href="#483-scalar-multiplication" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+k \cdot \langle a, b \rangle = \langle ka, kb \rangle
+\]</div>
+<p>For a nonzero vector, <span class="arithmatex">\(k&gt;0\)</span> preserves direction and <span class="arithmatex">\(k&lt;0\)</span> reverses it. If <span class="arithmatex">\(k=0\)</span> or the original vector is zero, the result is the zero vector, whose direction is undefined.</p>
+<h3 id="484-vector-addition">4.8.4 Vector Addition<a class="headerlink" href="#484-vector-addition" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\langle a_1, b_1 \rangle + \langle a_2, b_2 \rangle = \langle a_1 + a_2, \; b_1 + b_2 \rangle
+\]</div>
+<p>Graphically: the triangle rule (head-to-tail).</p>
+<h3 id="485-dot-product">4.8.5 Dot Product<a class="headerlink" href="#485-dot-product" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\langle a_1, b_1 \rangle \cdot \langle a_2, b_2 \rangle = a_1a_2 + b_1b_2
+\]</div>
+<p><strong>Geometric Interpretation</strong>:</p>
+<div class="arithmatex">\[
+\vec{u} \cdot \vec{v} = |\vec{u}|\,|\vec{v}|\cos\theta
+\]</div>
+<p><a id="fix-4-09"></a></p>
+<p>The angle <span class="arithmatex">\(\theta\in[0,\pi]\)</span> requires two <strong>nonzero vectors</strong>. If either vector is zero, the dot product is zero but the angle is undefined.</p>
+<p><strong>Perpendicularity Condition</strong>: If the dot product of two nonzero vectors is zero, then <span class="arithmatex">\(\vec{u} \perp \vec{v}\)</span>.</p>
+<h3 id="486-unit-vector">4.8.6 Unit Vector<a class="headerlink" href="#486-unit-vector" title="Permanent link">&para;</a></h3>
+<p>A unit vector has magnitude 1. For <span class="arithmatex">\(\vec v\ne\vec0\)</span>, the unit vector in the same direction is</p>
+<div class="arithmatex">\[
+\hat v=\frac{\vec v}{\lVert\vec v\rVert}.
+\]</div>
+<p>Dividing <span class="arithmatex">\(\langle3,4\rangle\)</span> by its magnitude 5 gives <span class="arithmatex">\(\langle3/5,4/5\rangle\)</span>. The zero vector cannot be normalized because its magnitude is zero.</p>
+<h3 id="487-basis-vector-representation">4.8.7 Basis Vector Representation<a class="headerlink" href="#487-basis-vector-representation" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\langle a, b \rangle = a\hat{i} + b\hat{j}
+\]</div>
+<p>where <span class="arithmatex">\(\hat{i} = \langle 1, 0 \rangle\)</span>, <span class="arithmatex">\(\hat{j} = \langle 0, 1 \rangle\)</span>.</p>
+<h3 id="488-law-of-sines-and-law-of-cosines">4.8.8 Law of Sines and Law of Cosines<a class="headerlink" href="#488-law-of-sines-and-law-of-cosines" title="Permanent link">&para;</a></h3>
+<p>Triangles formed by vector addition can be solved using the <strong>Law of Sines</strong> and the <strong>Law of Cosines</strong>.</p>
+<h3 id="489-example">4.8.9 📌 Example<a class="headerlink" href="#489-example" title="Permanent link">&para;</a></h3>
+<p><a id="fix-4-10"></a></p>
+<blockquote>
+<p><strong>Example</strong>: <span class="arithmatex">\(\vec{u} = \langle 3, 4 \rangle\)</span>, <span class="arithmatex">\(\vec{v} = \langle 1, -2 \rangle\)</span></p>
+<p><span class="arithmatex">\(|\vec{u}| = \sqrt{3^2 + 4^2} = 5\)</span></p>
+<p><span class="arithmatex">\(|\vec{v}| = \sqrt{1^2 + (-2)^2} = \sqrt{5}\)</span></p>
+<p><span class="arithmatex">\(\vec{u} + \vec{v} = \langle 4, 2 \rangle\)</span></p>
+<p><span class="arithmatex">\(\vec{u} \cdot \vec{v} = 3(1) + 4(-2) = 3 - 8 = -5\)</span></p>
+<p><span class="arithmatex">\(\cos\theta = \frac{-5}{5 \cdot \sqrt{5}} = -\frac{1}{\sqrt{5}}\)</span>, so <span class="arithmatex">\(\theta &gt; 90^\circ\)</span></p>
+<p><strong>Check the resultant using the angle.</strong> Let <span class="arithmatex">\(\theta\)</span> be the tail-to-tail angle. In the head-to-tail triangle the interior angle is <span class="arithmatex">\(\pi-\theta\)</span>. Since <span class="arithmatex">\(\cos(\pi-\theta)=-\cos\theta\)</span>, the law of cosines gives</p>
+<div class="arithmatex">\[
+\lVert u+v\rVert^2=\lVert u\rVert^2+\lVert v\rVert^2+2\lVert u\rVert\lVert v\rVert\cos\theta=25+5+2(-5)=20.
+\]</div>
+<p>The component calculation agrees, giving <span class="arithmatex">\(\sqrt{4^2+2^2}=\sqrt{20}\)</span>.</p>
+</blockquote>
+<hr />
+<h2 id="topic-49-vector-valued-functions">🔹 TOPIC 4.9 — Vector-Valued Functions<a class="headerlink" href="#topic-49-vector-valued-functions" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>💡 This section involves the concept of rates of change. The rigorous definition of the <strong>velocity vector</strong> requires derivatives from calculus; here we introduce its meaning intuitively.</p>
+</blockquote>
+<h3 id="491-position-vector">4.9.1 Position Vector<a class="headerlink" href="#491-position-vector" title="Permanent link">&para;</a></h3>
+<p>The position of a particle can be expressed as a vector-valued function:</p>
+<div class="arithmatex">\[
+\vec{p}(t) = x(t)\hat{i} + y(t)\hat{j} \quad \text{or} \quad \vec{p}(t) = \langle x(t), y(t) \rangle
+\]</div>
+<p>The magnitude of the position vector gives the <strong>distance</strong> of the particle from the origin:</p>
+<div class="arithmatex">\[
+|\vec{p}(t)| = \sqrt{[x(t)]^2 + [y(t)]^2}
+\]</div>
+<h3 id="492-velocity-vector">4.9.2 Velocity Vector<a class="headerlink" href="#492-velocity-vector" title="Permanent link">&para;</a></h3>
+<p>The velocity vector describes how position changes over time (a rigorous definition requires calculus; here we provide an intuitive understanding):</p>
+<div class="arithmatex">\[
+\vec{v}(t) \text{'s components reflect how fast and in which direction position changes}
+\]</div>
+<ul>
+<li>If <span class="arithmatex">\(x(t)\)</span> increases as <span class="arithmatex">\(t\)</span> increases <span class="arithmatex">\(\Rightarrow\)</span> moving right</li>
+<li>If <span class="arithmatex">\(x(t)\)</span> decreases as <span class="arithmatex">\(t\)</span> increases <span class="arithmatex">\(\Rightarrow\)</span> moving left</li>
+<li>If <span class="arithmatex">\(y(t)\)</span> increases as <span class="arithmatex">\(t\)</span> increases <span class="arithmatex">\(\Rightarrow\)</span> moving up</li>
+<li>If <span class="arithmatex">\(y(t)\)</span> decreases as <span class="arithmatex">\(t\)</span> increases <span class="arithmatex">\(\Rightarrow\)</span> moving down</li>
+</ul>
+<p>The <strong>magnitude</strong> of the velocity vector gives the particle's <strong>speed</strong>:</p>
+<div class="arithmatex">\[
+\text{speed} = |\vec{v}(t)| = \sqrt{(\text{horizontal rate of change})^2 + (\text{vertical rate of change})^2}
+\]</div>
+<h3 id="493-example">4.9.3 📌 Example<a class="headerlink" href="#493-example" title="Permanent link">&para;</a></h3>
+<p><a id="fix-4-11"></a></p>
+<blockquote>
+<p><strong>Example</strong>: <span class="arithmatex">\(\vec{p}(t) = \langle 3\cos t, 2\sin t \rangle\)</span></p>
+<p>At <span class="arithmatex">\(t = \frac{\pi}{2}\)</span>: position <span class="arithmatex">\(\vec{p}(\frac{\pi}{2}) = \langle 0, 2 \rangle\)</span>, distance from origin <span class="arithmatex">\(= 2\)</span></p>
+<p>At <span class="arithmatex">\(t=0\)</span>, the position is <span class="arithmatex">\((3,0)\)</span>. Given <span class="arithmatex">\(\vec v(0)=\langle0,2\rangle\)</span>, the instantaneous horizontal velocity component is zero. The particle moves straight up at speed 2 at that instant.</p>
+<p>Over the following interval <span class="arithmatex">\(0&lt;t&lt;\pi/2\)</span>, <span class="arithmatex">\(3\cos t\)</span> decreases while <span class="arithmatex">\(2\sin t\)</span> increases, so the particle moves up and left. The motion trend over this interval must be described separately from the velocity direction at the initial instant.</p>
+</blockquote>
+<hr />
+<h2 id="topic-410-matrices">🔹 TOPIC 4.10 — Matrices<a class="headerlink" href="#topic-410-matrices" title="Permanent link">&para;</a></h2>
+<h3 id="4101-matrix-definition">4.10.1 Matrix Definition<a class="headerlink" href="#4101-matrix-definition" title="Permanent link">&para;</a></h3>
+<p>An <span class="arithmatex">\(n \times m\)</span> matrix is an array with <span class="arithmatex">\(n\)</span> rows and <span class="arithmatex">\(m\)</span> columns.</p>
+<div class="arithmatex">\[
+A_{n \times m} = \begin{bmatrix} a_{11} &amp; a_{12} &amp; \cdots &amp; a_{1m} \\ a_{21} &amp; a_{22} &amp; \cdots &amp; a_{2m} \\ \vdots &amp; \vdots &amp; \ddots &amp; \vdots \\ a_{n1} &amp; a_{n2} &amp; \cdots &amp; a_{nm} \end{bmatrix}
+\]</div>
+<h3 id="4102-matrix-multiplication">4.10.2 Matrix Multiplication<a class="headerlink" href="#4102-matrix-multiplication" title="Permanent link">&para;</a></h3>
+<p><strong>Condition</strong>: The number of columns in the first matrix must equal the number of rows in the second matrix.</p>
+<p>If <span class="arithmatex">\(A\)</span> is <span class="arithmatex">\(n \times p\)</span> and <span class="arithmatex">\(B\)</span> is <span class="arithmatex">\(p \times m\)</span>, then the product <span class="arithmatex">\(C = AB\)</span> is an <span class="arithmatex">\(n \times m\)</span> matrix.</p>
+<div class="arithmatex">\[
+c_{ij} = \sum_{k=1}^{p} a_{ik} \cdot b_{kj}
+\]</div>
+<p>That is, <span class="arithmatex">\(c_{ij}\)</span> is the dot product of the <span class="arithmatex">\(i\)</span>-th row of <span class="arithmatex">\(A\)</span> and the <span class="arithmatex">\(j\)</span>-th column of <span class="arithmatex">\(B\)</span>.</p>
+<h3 id="4103-example">4.10.3 📌 Example<a class="headerlink" href="#4103-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example</strong>: <span class="arithmatex">\(A = \begin{bmatrix} 1 &amp; 2 \\ 3 &amp; 4 \end{bmatrix}\)</span>, <span class="arithmatex">\(B = \begin{bmatrix} 5 &amp; 6 \\ 7 &amp; 8 \end{bmatrix}\)</span></p>
+<div class="arithmatex">\[
+AB = \begin{bmatrix} 1(5)+2(7) &amp; 1(6)+2(8) \\ 3(5)+4(7) &amp; 3(6)+4(8) \end{bmatrix} = \begin{bmatrix} 19 &amp; 22 \\ 43 &amp; 50 \end{bmatrix}
+\]</div>
+</blockquote>
+<p><a id="fix-4-12"></a></p>
+<p><strong>Reverse the order.</strong> The top-left entry of the original product is <span class="arithmatex">\((AB)_{11}=19\)</span>. Reversing the factors gives <span class="arithmatex">\((BA)_{11}=5(1)+6(3)=23\)</span>. A single unequal entry proves <span class="arithmatex">\(AB\ne BA\)</span>.</p>
+<hr />
+<h2 id="topic-411-the-inverse-and-determinant-of-a-matrix">🔹 TOPIC 4.11 — The Inverse and Determinant of a Matrix<a class="headerlink" href="#topic-411-the-inverse-and-determinant-of-a-matrix" title="Permanent link">&para;</a></h2>
+<h3 id="4111-identity-matrix">4.11.1 Identity Matrix<a class="headerlink" href="#4111-identity-matrix" title="Permanent link">&para;</a></h3>
+<p><span class="arithmatex">\(I\)</span> is a square matrix with <span class="arithmatex">\(1\)</span>s on the diagonal (from top-left to bottom-right) and <span class="arithmatex">\(0\)</span>s everywhere else:</p>
+<div class="arithmatex">\[
+I_{2\times 2} = \begin{bmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{bmatrix}
+\]</div>
+<p>Properties: <span class="arithmatex">\(A \cdot I = A\)</span>, <span class="arithmatex">\(I \cdot A = A\)</span></p>
+<h3 id="4112-inverse-matrix">4.11.2 Inverse Matrix<a class="headerlink" href="#4112-inverse-matrix" title="Permanent link">&para;</a></h3>
+<p>If <span class="arithmatex">\(A^{-1}\)</span> is the inverse of <span class="arithmatex">\(A\)</span>, then:</p>
+<div class="arithmatex">\[
+A \cdot A^{-1} = A^{-1} \cdot A = I
+\]</div>
+<h3 id="4113-inverse-of-a-2-times-2-matrix">4.11.3 Inverse of a <span class="arithmatex">\(2 \times 2\)</span> Matrix<a class="headerlink" href="#4113-inverse-of-a-2-times-2-matrix" title="Permanent link">&para;</a></h3>
+<p>If <span class="arithmatex">\(A = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix}\)</span> and <span class="arithmatex">\(\det(A) \neq 0\)</span>:</p>
+<div class="arithmatex">\[
+A^{-1} = \frac{1}{\det(A)} \begin{bmatrix} d &amp; -b \\ -c &amp; a \end{bmatrix}
+\]</div>
+<h3 id="4114-determinant">4.11.4 Determinant<a class="headerlink" href="#4114-determinant" title="Permanent link">&para;</a></h3>
+<p>For <span class="arithmatex">\(A = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix}\)</span>:</p>
+<div class="arithmatex">\[
+\det(A) = ad - bc
+\]</div>
+<h3 id="4115-geometric-interpretation-of-the-determinant">4.11.5 Geometric Interpretation of the Determinant<a class="headerlink" href="#4115-geometric-interpretation-of-the-determinant" title="Permanent link">&para;</a></h3>
+<p>If the two columns (or two rows) of a <span class="arithmatex">\(2 \times 2\)</span> matrix are vectors in <span class="arithmatex">\(\mathbb{R}^2\)</span> originating from the origin, then:</p>
+<div class="arithmatex">\[
+|\det(A)| = \text{area of the parallelogram spanned by the two vectors}
+\]</div>
+<p><a id="fix-4-13"></a></p>
+<p><span class="arithmatex">\(\det A=0\)</span> exactly when the column vectors are <strong>linearly dependent</strong>, so their parallelogram has zero area. Two nonzero dependent columns are parallel or antiparallel. A zero column also makes the determinant zero, even though the zero vector has no direction. For example, columns <span class="arithmatex">\((1,2)\)</span> and <span class="arithmatex">\((0,0)\)</span> give a non-invertible matrix.</p>
+<h3 id="4116-condition-for-invertibility">4.11.6 Condition for Invertibility<a class="headerlink" href="#4116-condition-for-invertibility" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+A \text{ is invertible} \iff \det(A) \neq 0
+\]</div>
+<h3 id="4117-example">4.11.7 📌 Example<a class="headerlink" href="#4117-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example</strong>: <span class="arithmatex">\(A = \begin{bmatrix} 2 &amp; 3 \\ 1 &amp; 4 \end{bmatrix}\)</span></p>
+<p><span class="arithmatex">\(\det(A) = 2(4) - 3(1) = 8 - 3 = 5 \neq 0\)</span>, so it is invertible.</p>
+<div class="arithmatex">\[
+A^{-1} = \frac{1}{5} \begin{bmatrix} 4 &amp; -3 \\ -1 &amp; 2 \end{bmatrix} = \begin{bmatrix} \frac{4}{5} &amp; -\frac{3}{5} \\ -\frac{1}{5} &amp; \frac{2}{5} \end{bmatrix}
+\]</div>
+</blockquote>
+<hr />
+<h2 id="topic-412-linear-transformations-and-matrices">🔹 TOPIC 4.12 — Linear Transformations and Matrices<a class="headerlink" href="#topic-412-linear-transformations-and-matrices" title="Permanent link">&para;</a></h2>
+<h3 id="4121-definition-of-a-linear-transformation">4.12.1 Definition of a Linear Transformation<a class="headerlink" href="#4121-definition-of-a-linear-transformation" title="Permanent link">&para;</a></h3>
+<p>A linear transformation <span class="arithmatex">\(L: \mathbb{R}^2 \to \mathbb{R}^2\)</span> maps an input vector to an output vector such that each component of the output is a sum of constant multiples of the input components:</p>
+<div class="arithmatex">\[
+L\left(\begin{bmatrix} x \\ y \end{bmatrix}\right) = \begin{bmatrix} a_{11}x + a_{12}y \\ a_{21}x + a_{22}y \end{bmatrix}
+\]</div>
+<h3 id="4122-zero-vector-property">4.12.2 Zero Vector Property<a class="headerlink" href="#4122-zero-vector-property" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+L(\vec{0}) = \vec{0}
+\]</div>
+<h3 id="4123-correspondence-between-linear-transformations-and-matrices">4.12.3 Correspondence Between Linear Transformations and Matrices<a class="headerlink" href="#4123-correspondence-between-linear-transformations-and-matrices" title="Permanent link">&para;</a></h3>
+<p>Every linear transformation <span class="arithmatex">\(L: \mathbb{R}^2 \to \mathbb{R}^2\)</span> corresponds to a unique <span class="arithmatex">\(2 \times 2\)</span> matrix <span class="arithmatex">\(A\)</span>:</p>
+<div class="arithmatex">\[
+L(\vec{v}) = A\vec{v}
+\]</div>
+<p>Conversely, every <span class="arithmatex">\(2 \times 2\)</span> matrix <span class="arithmatex">\(A\)</span> defines a linear transformation.</p>
+<h3 id="4124-batch-transformation">4.12.4 Batch Transformation<a class="headerlink" href="#4124-batch-transformation" title="Permanent link">&para;</a></h3>
+<p>If <span class="arithmatex">\(A\)</span> is a <span class="arithmatex">\(2 \times 2\)</span> transformation matrix and <span class="arithmatex">\(V\)</span> is a <span class="arithmatex">\(2 \times n\)</span> matrix of input vectors (i.e., <span class="arithmatex">\(n\)</span> input vectors arranged in <span class="arithmatex">\(2\)</span> rows), then <span class="arithmatex">\(AV\)</span> is a <span class="arithmatex">\(2 \times n\)</span> matrix of output vectors.</p>
+<h3 id="4125-example">4.12.5 📌 Example<a class="headerlink" href="#4125-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example</strong>: <span class="arithmatex">\(A = \begin{bmatrix} 2 &amp; 0 \\ 0 &amp; 3 \end{bmatrix}\)</span>, <span class="arithmatex">\(\vec{v} = \begin{bmatrix} 1 \\ 2 \end{bmatrix}\)</span></p>
+<div class="arithmatex">\[
+L(\vec{v}) = \begin{bmatrix} 2 &amp; 0 \\ 0 &amp; 3 \end{bmatrix} \begin{bmatrix} 1 \\ 2 \end{bmatrix} = \begin{bmatrix} 2 \\ 6 \end{bmatrix}
+\]</div>
+<p>This represents a horizontal stretch by a factor of <span class="arithmatex">\(2\)</span> and a vertical stretch by a factor of <span class="arithmatex">\(3\)</span>.</p>
+</blockquote>
+<hr />
+<h2 id="topic-413-matrices-as-functions">🔹 TOPIC 4.13 — Matrices as Functions<a class="headerlink" href="#topic-413-matrices-as-functions" title="Permanent link">&para;</a></h2>
+<h3 id="4131-association-between-transformations-and-matrices">4.13.1 Association Between Transformations and Matrices<a class="headerlink" href="#4131-association-between-transformations-and-matrices" title="Permanent link">&para;</a></h3>
+<p>The linear transformation <span class="arithmatex">\((x, y) \mapsto (a_{11}x + a_{12}y, \; a_{21}x + a_{22}y)\)</span> is associated with the matrix:</p>
+<div class="arithmatex">\[
+\begin{bmatrix} a_{11} &amp; a_{12} \\ a_{21} &amp; a_{22} \end{bmatrix}
+\]</div>
+<h3 id="4132-rotation-matrix">4.13.2 Rotation Matrix<a class="headerlink" href="#4132-rotation-matrix" title="Permanent link">&para;</a></h3>
+<p>The transformation that rotates a vector counterclockwise by an angle <span class="arithmatex">\(\theta\)</span>:</p>
+<div class="arithmatex">\[
+R_\theta = \begin{bmatrix} \cos\theta &amp; -\sin\theta \\ \sin\theta &amp; \cos\theta \end{bmatrix}
+\]</div>
+<h3 id="4133-mapping-of-unit-vectors">4.13.3 Mapping of Unit Vectors<a class="headerlink" href="#4133-mapping-of-unit-vectors" title="Permanent link">&para;</a></h3>
+<p><a id="fix-4-14"></a></p>
+<p>Take the standard unit vectors <span class="arithmatex">\(e_1=(1,0)\)</span> and <span class="arithmatex">\(e_2=(0,1)\)</span>. Since <span class="arithmatex">\(L(x,y)=xL(e_1)+yL(e_2)\)</span>, place <span class="arithmatex">\(L(e_1)\)</span> in the first column and <span class="arithmatex">\(L(e_2)\)</span> in the second.</p>
+<p>Under a <span class="arithmatex">\(90^\circ\)</span> counterclockwise rotation, <span class="arithmatex">\(e_1\)</span> goes to <span class="arithmatex">\((0,1)\)</span> and <span class="arithmatex">\(e_2\)</span> goes to <span class="arithmatex">\((-1,0)\)</span>. Putting their images side by side yields <span class="arithmatex">\(\begin{bmatrix}0&amp;-1\\1&amp;0\end{bmatrix}\)</span>, which sends <span class="arithmatex">\((x,y)\)</span> to <span class="arithmatex">\((-y,x)\)</span>.</p>
+<h3 id="4134-determinant-and-area-scaling">4.13.4 Determinant and Area Scaling<a class="headerlink" href="#4134-determinant-and-area-scaling" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+|\det(A)| = \text{the factor by which the transformation scales areas}
+\]</div>
+<h3 id="4135-composition-of-transformations">4.13.5 Composition of Transformations<a class="headerlink" href="#4135-composition-of-transformations" title="Permanent link">&para;</a></h3>
+<p>The composition of two linear transformations is itself a linear transformation. The matrix associated with the composition is the <strong>product</strong> of the matrices associated with each individual transformation:</p>
+<div class="arithmatex">\[
+L_2 \circ L_1 \quad \text{corresponds to matrix} \quad A_2 A_1
+\]</div>
+<h3 id="4136-inverse-transformation">4.13.6 Inverse Transformation<a class="headerlink" href="#4136-inverse-transformation" title="Permanent link">&para;</a></h3>
+<p><a id="fix-4-15"></a></p>
+<p>For <span class="arithmatex">\(L(\vec v)=A\vec v\)</span>, check that <span class="arithmatex">\(\det A\ne0\)</span> before attempting to recover an input. For example, the projection <span class="arithmatex">\((x,y)\mapsto(x,0)\)</span> sends both <span class="arithmatex">\((1,2)\)</span> and <span class="arithmatex">\((1,3)\)</span> to <span class="arithmatex">\((1,0)\)</span>, so it has no inverse. For an invertible matrix,</p>
+<div class="arithmatex">\[
+L^{-1}(\vec{v}) = A^{-1}\vec{v}
+\]</div>
+<p>satisfying <span class="arithmatex">\(L^{-1}(L(\vec{v})) = \vec{v}\)</span>.</p>
+<h3 id="4137-example">4.13.7 📌 Example<a class="headerlink" href="#4137-example" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Example</strong>: The rotation matrix for <span class="arithmatex">\(90^\circ\)</span>:</p>
+<div class="arithmatex">\[
+R_{90^\circ} = \begin{bmatrix} \cos 90^\circ &amp; -\sin 90^\circ \\ \sin 90^\circ &amp; \cos 90^\circ \end{bmatrix} = \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix}
+\]</div>
+<p>Applied to <span class="arithmatex">\(\vec{v} = \langle 2, 3 \rangle\)</span>:</p>
+<div class="arithmatex">\[
+\begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix} \begin{bmatrix} 2 \\ 3 \end{bmatrix} = \begin{bmatrix} -3 \\ 2 \end{bmatrix}
+\]</div>
+<p>That is, the point <span class="arithmatex">\((2,3)\)</span> rotated <span class="arithmatex">\(90^\circ\)</span> counterclockwise reaches <span class="arithmatex">\((-3,2)\)</span>.</p>
+</blockquote>
+<hr />
+<h2 id="topic-414-matrices-modeling-contexts">🔹 TOPIC 4.14 — Matrices Modeling Contexts<a class="headerlink" href="#topic-414-matrices-modeling-contexts" title="Permanent link">&para;</a></h2>
+<h3 id="4141-state-transition-model">4.14.1 State Transition Model<a class="headerlink" href="#4141-state-transition-model" title="Permanent link">&para;</a></h3>
+<p>A contextual scenario provides transition rates (percent changes) between states. A transition matrix can be constructed based on these rates to model how states change over discrete intervals.</p>
+<h3 id="4142-predicting-future-states">4.14.2 Predicting Future States<a class="headerlink" href="#4142-predicting-future-states" title="Permanent link">&para;</a></h3>
+<p>Let <span class="arithmatex">\(M\)</span> be the transition matrix and <span class="arithmatex">\(\vec{s}_0\)</span> the initial state vector. Then:</p>
+<div class="arithmatex">\[
+\vec{s}_1 = M\vec{s}_0
+\]</div>
+<div class="arithmatex">\[
+\vec{s}_n = M^n \vec{s}_0
+\]</div>
+<h3 id="4143-steady-state">4.14.3 Steady State<a class="headerlink" href="#4143-steady-state" title="Permanent link">&para;</a></h3>
+<p>After many transitions, the state distribution no longer changes:</p>
+<div class="arithmatex">\[
+M\vec{s} = \vec{s}
+\]</div>
+<p>That is, <span class="arithmatex">\(\vec{s}\)</span> remains unchanged after one transition.</p>
+<p><a id="fix-4-16"></a></p>
+<p><strong>Must the system settle down?</strong> The swap matrix <span class="arithmatex">\(M=\begin{bmatrix}0&amp;1\\1&amp;0\end{bmatrix}\)</span> fixes <span class="arithmatex">\((1/2,1/2)^T\)</span>. Starting from <span class="arithmatex">\((1,0)^T\)</span>, however, the state alternates between <span class="arithmatex">\((0,1)^T\)</span> and <span class="arithmatex">\((1,0)^T\)</span>. A steady state can exist even when some starting states never converge to it.</p>
+<h3 id="4144-predicting-past-states">4.14.4 Predicting Past States<a class="headerlink" href="#4144-predicting-past-states" title="Permanent link">&para;</a></h3>
+<p><a id="fix-4-17"></a></p>
+<p>Check <span class="arithmatex">\(\det M\ne0\)</span> before using the inverse. Verify that a recovered state makes sense, including nonnegative counts and a conserved total in a closed system. If <span class="arithmatex">\(\det M=0\)</span>, the present state generally cannot identify a unique previous state.</p>
+<div class="arithmatex">\[
+\vec{s}_{-1} = M^{-1}\vec{s}_0
+\]</div>
+<div class="arithmatex">\[
+\vec{s}_{-n} = M^{-n}\vec{s}_0
+\]</div>
+<h3 id="4145-example">4.14.5 📌 Example<a class="headerlink" href="#4145-example" title="Permanent link">&para;</a></h3>
+<p><a id="fix-4-18"></a></p>
+<blockquote>
+<p><strong>Example</strong>: In a certain city, each year <span class="arithmatex">\(10\%\)</span> of residents move from the city center to the suburbs, and <span class="arithmatex">\(5\%\)</span> of residents move from the suburbs to the city center.</p>
+<p>Use column state vectors with city first and suburbs second. Each <strong>column gives the origin</strong> and each <strong>row gives the destination</strong>. Of city residents, 90% stay and 10% move to the suburbs, giving column one. Of suburban residents, 5% move to the city and 95% stay, giving column two. Each column sums to 1.</p>
+<div class="arithmatex">\[
+M = \begin{bmatrix} 0.90 &amp; 0.05 \\ 0.10 &amp; 0.95 \end{bmatrix}
+\]</div>
+<p>Initial state: <span class="arithmatex">\(\vec{s}_0 = \begin{bmatrix} 1000 \\ 500 \end{bmatrix}\)</span> (1000 in city center, 500 in suburbs)</p>
+<p>After one year:</p>
+<div class="arithmatex">\[
+\vec{s}_1 = \begin{bmatrix} 0.90 &amp; 0.05 \\ 0.10 &amp; 0.95 \end{bmatrix} \begin{bmatrix} 1000 \\ 500 \end{bmatrix} = \begin{bmatrix} 900 + 25 \\ 100 + 475 \end{bmatrix} = \begin{bmatrix} 925 \\ 575 \end{bmatrix}
+\]</div>
+<p><strong>Check and work backward.</strong> <span class="arithmatex">\(925+575=1500\)</span>, so the total is conserved. Also, <span class="arithmatex">\(\det M=0.90(0.95)-0.05(0.10)=0.85\ne0\)</span>. Hence</p>
+<div class="arithmatex">\[
+M^{-1}\begin{bmatrix}925\\575\end{bmatrix}
+=\frac{1}{0.85}\begin{bmatrix}0.95&amp;-0.05\\-0.10&amp;0.90\end{bmatrix}
+\begin{bmatrix}925\\575\end{bmatrix}
+=\begin{bmatrix}1000\\500\end{bmatrix}.
+\]</div>
+<p>Both entries are nonnegative integers, the total remains 1500, and the result agrees with the initial state.</p>
+<p>Solving for the steady state: <span class="arithmatex">\(M\vec{s} = \vec{s}\)</span></p>
+<div class="arithmatex">\[
+\begin{cases}
+0.9s_1 + 0.05s_2 = s_1 \\
+0.1s_1 + 0.95s_2 = s_2
+\end{cases}
+\Rightarrow
+\begin{cases}
+-0.1s_1 + 0.05s_2 = 0 \\
+0.1s_1 - 0.05s_2 = 0
+\end{cases}
+\]</div>
+<p>Both equations are equivalent, giving <span class="arithmatex">\(s_2 = 2s_1\)</span>. So the steady-state ratio is <span class="arithmatex">\(s_1 : s_2 = 1 : 2\)</span>.</p>
+<p>Total population is <span class="arithmatex">\(1500\)</span>, so at steady state: city center <span class="arithmatex">\(= 500\)</span>, suburbs <span class="arithmatex">\(= 1000\)</span> (<span class="arithmatex">\(\frac{1}{3}\)</span> city center : <span class="arithmatex">\(\frac{2}{3}\)</span> suburbs).</p>
+</blockquote>
+<hr />
+<h2 id="unit-4-quick-reference">📊 Unit 4 Quick Reference<a class="headerlink" href="#unit-4-quick-reference" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Topic</th>
+<th>Name</th>
+<th style="text-align: center;">Core Concept</th>
+<th style="text-align: center;">Periods</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>4.1</strong></td>
+<td>Parametric Functions</td>
+<td style="text-align: center;"><span class="arithmatex">\(f(t) = (x(t), y(t))\)</span></td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.2</strong></td>
+<td>Parametric Functions Modeling Planar Motion</td>
+<td style="text-align: center;">Position, extrema, intercepts</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.3</strong></td>
+<td>Parametric Functions and Rates of Change</td>
+<td style="text-align: center;">Direction analysis, AROC, slope</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.4</strong></td>
+<td>Parametrically Defined Circles and Lines</td>
+<td style="text-align: center;">Unit circle, arbitrary circle, line segment param.</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.5</strong></td>
+<td>Implicitly Defined Functions</td>
+<td style="text-align: center;"><span class="arithmatex">\(F(x,y)=0\)</span>, covariation analysis</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.6</strong></td>
+<td>Conic Sections</td>
+<td style="text-align: center;">Parabola, ellipse, hyperbola equations</td>
+<td style="text-align: center;">3</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.7</strong></td>
+<td>Parametrization of Implicitly Defined Functions</td>
+<td style="text-align: center;">Parametrizing conic sections</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.8</strong></td>
+<td>Vectors</td>
+<td style="text-align: center;">Magnitude, addition, dot product, unit vectors</td>
+<td style="text-align: center;">3</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.9</strong></td>
+<td>Vector-Valued Functions</td>
+<td style="text-align: center;">Position vector, velocity vector, speed</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.10</strong></td>
+<td>Matrices</td>
+<td style="text-align: center;">Definition, matrix multiplication</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.11</strong></td>
+<td>The Inverse and Determinant of a Matrix</td>
+<td style="text-align: center;"><span class="arithmatex">\(\det(A)\)</span>, <span class="arithmatex">\(A^{-1}\)</span>, geometric meaning</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.12</strong></td>
+<td>Linear Transformations and Matrices</td>
+<td style="text-align: center;"><span class="arithmatex">\(L(\vec{v}) = A\vec{v}\)</span></td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.13</strong></td>
+<td>Matrices as Functions</td>
+<td style="text-align: center;">Rotation, composition, inverse transformation</td>
+<td style="text-align: center;">3</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.14</strong></td>
+<td>Matrices Modeling Contexts</td>
+<td style="text-align: center;">Transition matrices, steady state</td>
+<td style="text-align: center;">3</td>
+</tr>
+<tr>
+<td style="text-align: center;"></td>
+<td><strong>Total</strong></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"><strong>30 periods</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<blockquote>
+<p>🎯 Although <strong>Unit 4</strong> is not assessed on the AP Exam, it serves as a crucial bridge to <strong>college-level linear algebra</strong> and <strong>multivariable calculus</strong>! Mastering the foundations of parametrization, vectors, and matrices will lay a solid groundwork for future studies.</p>
+</blockquote>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="页脚" >
+        
+          
+          <a href="../unit03/" class="md-footer__link md-footer__link--prev" aria-label="上一页: Unit 3: Trigonometric and Polar Functions">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                上一页
+              </span>
+              <div class="md-ellipsis">
+                Unit 3: Trigonometric and Polar Functions
+              </div>
+            </div>
+          </a>
+        
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © 2026 Leo Yang · Licensed under CC BY-NC-SA 4.0
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "navigation.indexes", "search.suggest", "search.highlight", "content.code.copy", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/config.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

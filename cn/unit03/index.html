@@ -1,0 +1,3580 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="周期函数（Periodic Function） 是指输出值在等长输入区间上重复出现的函数。若存在最小正数 使得对所有 有：">
+      
+      
+        <meta name="author" content="Leo Yang (LG-leo)">
+      
+      
+        <link rel="canonical" href="https://lg-leo.github.io/AP-precalculus-note/cn/unit03/">
+      
+      
+        <link rel="prev" href="../unit02/">
+      
+      
+        <link rel="next" href="../unit04/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>第 3 单元：三角函数与极坐标 - AP Precalculus Notes</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+  <meta name="keywords" content="AP Precalculus, AP Precalculus notes, AP Precalculus 笔记, AP 预备微积分, precalculus notes, unit 1 polynomial functions, unit 2 exponential logarithmic, unit 3 trigonometric polar, unit 4 parametric vectors matrices, free AP notes, College Board AP Precalculus">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AP Precalculus Notes">
+  <meta property="og:title" content="第 3 单元：三角函数与极坐标 · AP Precalculus Notes">
+  <meta property="og:description" content="周期函数（Periodic Function） 是指输出值在等长输入区间上重复出现的函数。若存在最小正数 使得对所有 有：">
+  <meta property="og:url" content="https://lg-leo.github.io/AP-precalculus-note/cn/unit03/">
+  <meta name="twitter:card" content="summary">
+  
+
+  <link rel="alternate" hreflang="zh-Hans" href="https://lg-leo.github.io/AP-precalculus-note/cn/unit03/">
+<link rel="alternate" hreflang="en" href="https://lg-leo.github.io/AP-precalculus-note/en/unit03/">
+<link rel="alternate" hreflang="x-default" href="https://lg-leo.github.io/AP-precalculus-note/en/unit03/">
+</head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#3-trigonometric-and-polar-functions" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="AP Precalculus Notes" class="md-header__button md-logo" aria-label="AP Precalculus Notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AP Precalculus Notes
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              第 3 单元：三角函数与极坐标
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/LG-leo/AP-precalculus-note" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    LG-leo/AP-precalculus-note
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页 / Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../unit01/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  中文笔记 (Chinese)
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../en/unit01/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  English Notes
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="AP Precalculus Notes" class="md-nav__button md-logo" aria-label="AP Precalculus Notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    AP Precalculus Notes
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/LG-leo/AP-precalculus-note" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    LG-leo/AP-precalculus-note
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页 / Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    中文笔记 (Chinese)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    中文笔记 (Chinese)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unit01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 1 单元：多项式与有理函数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unit02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 2 单元：指数与对数函数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 3 单元：三角函数与极坐标
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 3 单元：三角函数与极坐标
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#topic-31-periodic-phenomena" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.1 — Periodic Phenomena
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.1 — Periodic Phenomena">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#311" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1.1 核心概念
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#312" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1.2 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-32-sine-cosine-and-tangent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.2 — Sine, Cosine, and Tangent
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.2 — Sine, Cosine, and Tangent">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#321" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2.1 单位圆定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#322" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2.2 三角函数定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#323" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2.3 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-33-sine-and-cosine-function-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.3 — Sine and Cosine Function Values
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.3 — Sine and Cosine Function Values">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#331" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3.1 圆上的坐标
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#332" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3.2 特殊角的精确值
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-34-sine-and-cosine-function-graphs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.4 — Sine and Cosine Function Graphs
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.4 — Sine and Cosine Function Graphs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#341-ftheta-sintheta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4.1 正弦函数 \(f(\theta) = \sin\theta\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#342-gtheta-costheta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4.2 余弦函数 \(g(\theta) = \cos\theta\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#343" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4.3 图像对称性
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#344" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4.4 从单位圆构造两条曲线
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-35-sinusoidal-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.5 — Sinusoidal Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.5 — Sinusoidal Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#351" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5.1 定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#352" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5.2 关键特征
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-36-sinusoidal-function-transformations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.6 — Sinusoidal Function Transformations
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.6 — Sinusoidal Function Transformations">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#361" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6.1 一般形式（标准写法）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#362" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6.2 各参数的作用
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#363" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6.3 完整公式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#364" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6.4 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-37-sinusoidal-function-context-and-data-modeling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.7 — Sinusoidal Function Context and Data Modeling
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.7 — Sinusoidal Function Context and Data Modeling">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#371" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.7.1 建模步骤
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#372" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.7.2 无计算器练习 从无刻度图还原模型
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-38-the-tangent-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.8 — The Tangent Function
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.8 — The Tangent Function">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#381" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.8.1 定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#382" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.8.2 关键特征
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#383" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.8.3 变换形式
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-39-inverse-trigonometric-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.9 — Inverse Trigonometric Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.9 — Inverse Trigonometric Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#391" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9.1 定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#392" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9.2 常用记法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#393" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9.3 定义域限制
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#394" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9.4 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#395" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9.5 画出反正弦图像
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-310-trigonometric-equations-and-inequalities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.10 — Trigonometric Equations and Inequalities
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.10 — Trigonometric Equations and Inequalities">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3101" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.10.1 求解三角方程
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3102" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.10.2 复角方程的区间全解
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3103" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.10.3 求解三角不等式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3104" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.10.4 重要原则
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-311-the-secant-cosecant-and-cotangent-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.11 — The Secant, Cosecant, and Cotangent Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.11 — The Secant, Cosecant, and Cotangent Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3111" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.11.1 定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3112" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.11.2 关键特征
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-312-equivalent-representations-of-trigonometric-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.12 — Equivalent Representations of Trigonometric Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.12 — Equivalent Representations of Trigonometric Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3121-pythagorean-identity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.1 毕达哥拉斯恒等式（Pythagorean Identity）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3122-sum-identities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.2 和角公式（Sum Identities）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3123-difference-identities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.3 差角公式（Difference Identities）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3124-double-angle-identities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.4 倍角公式（Double-Angle Identities）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3125" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.5 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3126" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.6 用恒等式解方程
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-313-trigonometry-and-polar-coordinates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.13 — Trigonometry and Polar Coordinates
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.13 — Trigonometry and Polar Coordinates">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3131" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.13.1 极坐标系
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3132" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.13.2 极坐标 ↔ 直角坐标 转换
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3133" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.13.3 复数与极坐标
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3134" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.13.4 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-314-polar-function-graphs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.14 — Polar Function Graphs
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.14 — Polar Function Graphs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3141-r-ftheta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.14.1 极函数 \(r = f(\theta)\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3142" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.14.2 图像特征
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3143" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.14.3 常见极函数图形
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3144" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.14.4 描出指定弧段
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-315-rates-of-change-in-polar-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.15 — Rates of Change in Polar Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.15 — Rates of Change in Polar Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3151" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.15.1 极径变化与到原点的距离
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3152" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.15.2 平均变化率
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3153" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.15.3 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unit-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📊 Unit 3 核心公式速览
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📊 Unit 3 核心公式速览">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        基本定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        正弦型函数一般形式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        正切函数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        倒数三角函数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        毕达哥拉斯恒等式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        和/差/倍角公式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        极坐标与直角坐标
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        平均变化率（极函数）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unit04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 4 单元：参数、向量与矩阵（校选）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    English Notes
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    English Notes
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../en/unit01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 1: Polynomial and Rational Functions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../en/unit02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 2: Exponential and Logarithmic Functions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../en/unit03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 3: Trigonometric and Polar Functions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../en/unit04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 4: Functions Involving Parameters, Vectors, and Matrices
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#topic-31-periodic-phenomena" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.1 — Periodic Phenomena
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.1 — Periodic Phenomena">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#311" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1.1 核心概念
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#312" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1.2 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-32-sine-cosine-and-tangent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.2 — Sine, Cosine, and Tangent
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.2 — Sine, Cosine, and Tangent">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#321" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2.1 单位圆定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#322" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2.2 三角函数定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#323" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2.3 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-33-sine-and-cosine-function-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.3 — Sine and Cosine Function Values
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.3 — Sine and Cosine Function Values">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#331" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3.1 圆上的坐标
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#332" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3.2 特殊角的精确值
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-34-sine-and-cosine-function-graphs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.4 — Sine and Cosine Function Graphs
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.4 — Sine and Cosine Function Graphs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#341-ftheta-sintheta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4.1 正弦函数 \(f(\theta) = \sin\theta\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#342-gtheta-costheta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4.2 余弦函数 \(g(\theta) = \cos\theta\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#343" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4.3 图像对称性
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#344" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4.4 从单位圆构造两条曲线
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-35-sinusoidal-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.5 — Sinusoidal Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.5 — Sinusoidal Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#351" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5.1 定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#352" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5.2 关键特征
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-36-sinusoidal-function-transformations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.6 — Sinusoidal Function Transformations
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.6 — Sinusoidal Function Transformations">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#361" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6.1 一般形式（标准写法）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#362" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6.2 各参数的作用
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#363" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6.3 完整公式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#364" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6.4 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-37-sinusoidal-function-context-and-data-modeling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.7 — Sinusoidal Function Context and Data Modeling
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.7 — Sinusoidal Function Context and Data Modeling">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#371" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.7.1 建模步骤
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#372" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.7.2 无计算器练习 从无刻度图还原模型
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-38-the-tangent-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.8 — The Tangent Function
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.8 — The Tangent Function">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#381" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.8.1 定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#382" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.8.2 关键特征
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#383" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.8.3 变换形式
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-39-inverse-trigonometric-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.9 — Inverse Trigonometric Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.9 — Inverse Trigonometric Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#391" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9.1 定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#392" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9.2 常用记法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#393" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9.3 定义域限制
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#394" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9.4 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#395" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.9.5 画出反正弦图像
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-310-trigonometric-equations-and-inequalities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.10 — Trigonometric Equations and Inequalities
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.10 — Trigonometric Equations and Inequalities">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3101" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.10.1 求解三角方程
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3102" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.10.2 复角方程的区间全解
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3103" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.10.3 求解三角不等式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3104" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.10.4 重要原则
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-311-the-secant-cosecant-and-cotangent-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.11 — The Secant, Cosecant, and Cotangent Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.11 — The Secant, Cosecant, and Cotangent Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3111" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.11.1 定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3112" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.11.2 关键特征
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-312-equivalent-representations-of-trigonometric-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.12 — Equivalent Representations of Trigonometric Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.12 — Equivalent Representations of Trigonometric Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3121-pythagorean-identity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.1 毕达哥拉斯恒等式（Pythagorean Identity）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3122-sum-identities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.2 和角公式（Sum Identities）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3123-difference-identities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.3 差角公式（Difference Identities）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3124-double-angle-identities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.4 倍角公式（Double-Angle Identities）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3125" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.5 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3126" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.12.6 用恒等式解方程
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-313-trigonometry-and-polar-coordinates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.13 — Trigonometry and Polar Coordinates
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.13 — Trigonometry and Polar Coordinates">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3131" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.13.1 极坐标系
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3132" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.13.2 极坐标 ↔ 直角坐标 转换
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3133" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.13.3 复数与极坐标
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3134" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.13.4 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-314-polar-function-graphs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.14 — Polar Function Graphs
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.14 — Polar Function Graphs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3141-r-ftheta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.14.1 极函数 \(r = f(\theta)\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3142" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.14.2 图像特征
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3143" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.14.3 常见极函数图形
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3144" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.14.4 描出指定弧段
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-315-rates-of-change-in-polar-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        🔹 TOPIC 3.15 — Rates of Change in Polar Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="🔹 TOPIC 3.15 — Rates of Change in Polar Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#3151" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.15.1 极径变化与到原点的距离
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3152" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.15.2 平均变化率
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3153" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.15.3 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unit-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        📊 Unit 3 核心公式速览
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="📊 Unit 3 核心公式速览">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        基本定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        正弦型函数一般形式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        正切函数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        倒数三角函数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        毕达哥拉斯恒等式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        和/差/倍角公式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        极坐标与直角坐标
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        平均变化率（极函数）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="3-trigonometric-and-polar-functions">第 3 单元：三角函数与极坐标（Trigonometric and Polar Functions）<a class="headerlink" href="#3-trigonometric-and-polar-functions" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>选择题权重</strong>　30%–35%<br />
+<strong>建议课时</strong>　35–50 课时<br />
+<strong>核心主题</strong>　三角函数与极坐标（3.1–3.15，共 15 个主题）</p>
+</blockquote>
+<hr />
+<h2 id="topic-31-periodic-phenomena">🔹 TOPIC 3.1 — Periodic Phenomena<a class="headerlink" href="#topic-31-periodic-phenomena" title="Permanent link">&para;</a></h2>
+<h3 id="311">3.1.1 核心概念<a class="headerlink" href="#311" title="Permanent link">&para;</a></h3>
+<p><strong>周期函数（Periodic Function）</strong> 是指输出值在等长输入区间上重复出现的函数。若存在最小正数 <span class="arithmatex">\(k\)</span> 使得对所有 <span class="arithmatex">\(x\)</span> 有：</p>
+<div class="arithmatex">\[
+f(x + k) = f(x)
+\]</div>
+<p>则 <span class="arithmatex">\(k\)</span> 为最小正周期。</p>
+<p><a id="fix-3-01"></a></p>
+<p><strong>关键性质：</strong>
+- 周期函数在一个周期内的所有特征（增减区间、凹凸性、变化率）会在每个周期中完全重复。
+- 只需知道一个完整周期的图像，即可通过平移画出整个函数图像。
+- 对每周期只有一个峰的正弦模型，可以用相邻峰的横向间距估周期。一般波形若出现多个峰，应比较同一阶段的点，并检查平移后峰高、谷值、方向和整段形状是否重复。例如高峰和低峰每隔 3 小时交替出现，其他细节每 6 小时重复，则周期为 6 小时。</p>
+<h3 id="312">3.1.2 示例<a class="headerlink" href="#312" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>例 1：</strong> 某潮汐数据显示高潮在 <span class="arithmatex">\(t=0\)</span> 时出现，下一次高潮在 <span class="arithmatex">\(t=12\)</span> 小时后。估计周期。</p>
+</blockquote>
+<div class="arithmatex">\[
+\text{周期} = 12 \text{ 小时}
+\]</div>
+<hr />
+<h2 id="topic-32-sine-cosine-and-tangent">🔹 TOPIC 3.2 — Sine, Cosine, and Tangent<a class="headerlink" href="#topic-32-sine-cosine-and-tangent" title="Permanent link">&para;</a></h2>
+<h3 id="321">3.2.1 单位圆定义<a class="headerlink" href="#321" title="Permanent link">&para;</a></h3>
+<p>在标准位置的角 <span class="arithmatex">\(\theta\)</span>：
+- <strong>顶点</strong>在原点
+- <strong>起始边</strong>在正 <span class="arithmatex">\(x\)</span>-轴上
+- <strong>终边</strong>（terminal ray）为另一条射线</p>
+<blockquote>
+<p><strong>正角</strong> = 逆时针旋转；<strong>负角</strong> = 顺时针旋转。</p>
+</blockquote>
+<p>终边相同的角相差整数倍的 <span class="arithmatex">\(2\pi\)</span>，即 <span class="arithmatex">\(k \in \mathbb{Z}\)</span>：</p>
+<div class="arithmatex">\[
+\theta + 2\pi k \quad (k \in \mathbb{Z})
+\]</div>
+<p><strong>弧度制：</strong> 角的弧度 = 弧长 / 半径。对于单位圆（半径 <span class="arithmatex">\(= 1\)</span>），弧度 = 弧长。</p>
+<h3 id="322">3.2.2 三角函数定义<a class="headerlink" href="#322" title="Permanent link">&para;</a></h3>
+<p>对于单位圆上的交点 <span class="arithmatex">\(P\)</span>：</p>
+<div class="arithmatex">\[
+\sin\theta = y\text{-坐标 of } P
+\]</div>
+<div class="arithmatex">\[
+\cos\theta = x\text{-坐标 of } P
+\]</div>
+<div class="arithmatex">\[
+\tan\theta = \frac{\sin\theta}{\cos\theta} = \text{终边的斜率（当 } \cos\theta \neq 0 \text{ 时）}
+\]</div>
+<h3 id="323">3.2.3 示例<a class="headerlink" href="#323" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>例 2：</strong> 求 <span class="arithmatex">\(\theta = \frac{\pi}{6}\)</span> 的正弦、余弦和正切值。</p>
+</blockquote>
+<p>在单位圆上，<span class="arithmatex">\(\theta = \frac{\pi}{6}\)</span> 对应点 <span class="arithmatex">\(P\left(\frac{\sqrt{3}}{2}, \frac{1}{2}\right)\)</span></p>
+<div class="arithmatex">\[
+\sin\frac{\pi}{6} = \frac{1}{2}, \quad \cos\frac{\pi}{6} = \frac{\sqrt{3}}{2}, \quad \tan\frac{\pi}{6} = \frac{1/2}{\sqrt{3}/2} = \frac{1}{\sqrt{3}} = \frac{\sqrt{3}}{3}
+\]</div>
+<hr />
+<h2 id="topic-33-sine-and-cosine-function-values">🔹 TOPIC 3.3 — Sine and Cosine Function Values<a class="headerlink" href="#topic-33-sine-and-cosine-function-values" title="Permanent link">&para;</a></h2>
+<h3 id="331">3.3.1 圆上的坐标<a class="headerlink" href="#331" title="Permanent link">&para;</a></h3>
+<p><a id="fix-3-02"></a></p>
+<p>圆心在原点、半径为 <span class="arithmatex">\(r&gt;0\)</span> 时，标准位置角 <span class="arithmatex">\(\theta\)</span> 的终边与圆相交于</p>
+<div class="arithmatex">\[
+P = (r\cos\theta,\; r\sin\theta)
+\]</div>
+<p>若圆心为 <span class="arithmatex">\((h,k)\)</span>，从该圆心沿与正横轴成 <span class="arithmatex">\(\theta\)</span> 的方向量出半径，点的坐标为 <span class="arithmatex">\((h+r\cos\theta,k+r\sin\theta)\)</span>。</p>
+<h3 id="332">3.3.2 特殊角的精确值<a class="headerlink" href="#332" title="Permanent link">&para;</a></h3>
+<p>利用等腰直角三角形（<span class="arithmatex">\(45^\circ = \frac{\pi}{4}\)</span>）和等边三角形（<span class="arithmatex">\(30^\circ = \frac{\pi}{6}\)</span>，<span class="arithmatex">\(60^\circ = \frac{\pi}{3}\)</span>），结合象限符号可得精确值。</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><span class="arithmatex">\(\theta\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(\sin\theta\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(\cos\theta\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(\tan\theta\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(0\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(0\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(1\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(0\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(\frac{\pi}{6}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\frac{1}{2}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\frac{\sqrt{3}}{2}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\frac{\sqrt{3}}{3}\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(\frac{\pi}{4}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\frac{\sqrt{2}}{2}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\frac{\sqrt{2}}{2}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(1\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(\frac{\pi}{3}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\frac{\sqrt{3}}{2}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\frac{1}{2}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\sqrt{3}\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(\frac{\pi}{2}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(1\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(0\)</span></td>
+<td style="text-align: center;">无定义（垂直渐近线）</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>例 3：</strong> 求 <span class="arithmatex">\(\sin\frac{5\pi}{4}\)</span> 的值。</p>
+</blockquote>
+<p><span class="arithmatex">\(\frac{5\pi}{4}\)</span> 的终边在第三象限，参考角为 <span class="arithmatex">\(\frac{\pi}{4}\)</span>。在第三象限 <span class="arithmatex">\(\sin\)</span> 为负：</p>
+<div class="arithmatex">\[
+\sin\frac{5\pi}{4} = -\sin\frac{\pi}{4} = -\frac{\sqrt{2}}{2}
+\]</div>
+<hr />
+<h2 id="topic-34-sine-and-cosine-function-graphs">🔹 TOPIC 3.4 — Sine and Cosine Function Graphs<a class="headerlink" href="#topic-34-sine-and-cosine-function-graphs" title="Permanent link">&para;</a></h2>
+<h3 id="341-ftheta-sintheta">3.4.1 正弦函数 <span class="arithmatex">\(f(\theta) = \sin\theta\)</span><a class="headerlink" href="#341-ftheta-sintheta" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>定义域：</strong> <span class="arithmatex">\(\mathbb{R}\)</span>（全体实数）</li>
+<li><strong>值域：</strong> <span class="arithmatex">\([-1, 1]\)</span></li>
+<li>给出单位圆上点 <span class="arithmatex">\(P\)</span> 的 <span class="arithmatex">\(y\)</span>-坐标（垂直位移）</li>
+<li>随 <span class="arithmatex">\(\theta\)</span> 增加，<span class="arithmatex">\(\sin\theta\)</span> 在 <span class="arithmatex">\(-1\)</span> 与 <span class="arithmatex">\(1\)</span> 之间振荡</li>
+</ul>
+<h3 id="342-gtheta-costheta">3.4.2 余弦函数 <span class="arithmatex">\(g(\theta) = \cos\theta\)</span><a class="headerlink" href="#342-gtheta-costheta" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>定义域：</strong> <span class="arithmatex">\(\mathbb{R}\)</span>（全体实数）</li>
+<li><strong>值域：</strong> <span class="arithmatex">\([-1, 1]\)</span></li>
+<li>给出单位圆上点 <span class="arithmatex">\(P\)</span> 的 <span class="arithmatex">\(x\)</span>-坐标（水平位移）</li>
+<li>随 <span class="arithmatex">\(\theta\)</span> 增加，<span class="arithmatex">\(\cos\theta\)</span> 在 <span class="arithmatex">\(-1\)</span> 与 <span class="arithmatex">\(1\)</span> 之间振荡</li>
+</ul>
+<h3 id="343">3.4.3 图像对称性<a class="headerlink" href="#343" title="Permanent link">&para;</a></h3>
+<ul>
+<li><span class="arithmatex">\(y = \sin\theta\)</span>：<strong>奇函数</strong>，图像关于原点对称（<span class="arithmatex">\(\sin(-\theta) = -\sin\theta\)</span>）</li>
+<li><span class="arithmatex">\(y = \cos\theta\)</span>：<strong>偶函数</strong>，图像关于 <span class="arithmatex">\(y\)</span>-轴对称（<span class="arithmatex">\(\cos(-\theta) = \cos\theta\)</span>）</li>
+<li>两者周期均为 <span class="arithmatex">\(2\pi\)</span></li>
+</ul>
+<p><a id="fix-3-03"></a></p>
+<h3 id="344">3.4.4 从单位圆构造两条曲线<a class="headerlink" href="#344" title="Permanent link">&para;</a></h3>
+<p>沿单位圆逆时针走一圈。每转四分之一圈，记录点 <span class="arithmatex">\(P=(x,y)\)</span> 的坐标。作图时把角 <span class="arithmatex">\(\theta\)</span> 放在横轴，依次用点的纵坐标画正弦、横坐标画余弦。</p>
+<table>
+<thead>
+<tr>
+<th><span class="arithmatex">\(\theta\)</span></th>
+<th style="text-align: right;">0</th>
+<th style="text-align: right;"><span class="arithmatex">\(\pi/2\)</span></th>
+<th style="text-align: right;"><span class="arithmatex">\(\pi\)</span></th>
+<th style="text-align: right;"><span class="arithmatex">\(3\pi/2\)</span></th>
+<th style="text-align: right;"><span class="arithmatex">\(2\pi\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="arithmatex">\(y=\sin\theta\)</span></td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">−1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(x=\cos\theta\)</span></td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">−1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="左侧为单位圆，右侧为同一角度对应的正弦实线和余弦虚线" src="../figures/unit-circle.svg" /></p>
+<p>用光滑曲线连接对应的五点，再平移 <span class="arithmatex">\(2\pi\)</span> 延续。检查 <span class="arithmatex">\(\theta=\pi/2\)</span> 处正弦达到最大值，余弦向下过零。</p>
+<hr />
+<h2 id="topic-35-sinusoidal-functions">🔹 TOPIC 3.5 — Sinusoidal Functions<a class="headerlink" href="#topic-35-sinusoidal-functions" title="Permanent link">&para;</a></h2>
+<h3 id="351">3.5.1 定义<a class="headerlink" href="#351" title="Permanent link">&para;</a></h3>
+<p><strong>正弦型函数（Sinusoidal Function）</strong> 是指通过加法和乘法变换从 <span class="arithmatex">\(f(\theta) = \sin\theta\)</span> 得到的任何函数。正弦和余弦都是正弦型函数，且二者可通过相位移动互相转化：</p>
+<div class="arithmatex">\[
+\cos\theta = \sin\left(\theta + \frac{\pi}{2}\right)
+\]</div>
+<h3 id="352">3.5.2 关键特征<a class="headerlink" href="#352" title="Permanent link">&para;</a></h3>
+<p><strong>周期（Period）</strong> 与 <strong>频率（Frequency）</strong> 互为倒数：</p>
+<div class="arithmatex">\[
+\text{周期} = 2\pi, \quad \text{频率} = \frac{1}{2\pi}
+\]</div>
+<p><strong>振幅（Amplitude）</strong> 是最大值与最小值之差的一半：</p>
+<div class="arithmatex">\[
+\text{振幅} = \frac{\text{最大值} - \text{最小值}}{2}
+\]</div>
+<p>对 <span class="arithmatex">\(f(\theta) = \sin\theta\)</span> 和 <span class="arithmatex">\(g(\theta) = \cos\theta\)</span>，振幅为 <span class="arithmatex">\(1\)</span>。</p>
+<p><strong>中线（Midline）</strong> 是最大值与最小值的平均值：</p>
+<div class="arithmatex">\[
+\text{中线： } y = \frac{\text{最大值} + \text{最小值}}{2}
+\]</div>
+<p>对 <span class="arithmatex">\(y = \sin\theta\)</span> 和 <span class="arithmatex">\(y = \cos\theta\)</span>，中线为 <span class="arithmatex">\(y = 0\)</span>。</p>
+<p><strong>对称性：</strong>
+- <span class="arithmatex">\(y = \sin\theta\)</span>：<strong>奇函数</strong>（原点对称，<span class="arithmatex">\(\sin(-\theta) = -\sin\theta\)</span>）
+- <span class="arithmatex">\(y = \cos\theta\)</span>：<strong>偶函数</strong>（<span class="arithmatex">\(y\)</span>-轴对称，<span class="arithmatex">\(\cos(-\theta) = \cos\theta\)</span>）</p>
+<hr />
+<h2 id="topic-36-sinusoidal-function-transformations">🔹 TOPIC 3.6 — Sinusoidal Function Transformations<a class="headerlink" href="#topic-36-sinusoidal-function-transformations" title="Permanent link">&para;</a></h2>
+<h3 id="361">3.6.1 一般形式（标准写法）<a class="headerlink" href="#361" title="Permanent link">&para;</a></h3>
+<p>正弦型函数最常用的标准形式为：</p>
+<div class="arithmatex">\[
+f(\theta) = a\sin(b\theta - c) + d
+\]</div>
+<div class="arithmatex">\[
+g(\theta) = a\cos(b\theta - c) + d
+\]</div>
+<p>其中 <span class="arithmatex">\(a, b, c, d\)</span> 为实数，<span class="arithmatex">\(a \neq 0\)</span>，<span class="arithmatex">\(b \neq 0\)</span>。</p>
+<h3 id="362">3.6.2 各参数的作用<a class="headerlink" href="#362" title="Permanent link">&para;</a></h3>
+<p><a id="fix-3-04"></a></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">参数</th>
+<th style="text-align: left;">变换类型</th>
+<th style="text-align: left;">效果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(a\)</span></td>
+<td style="text-align: left;">垂直伸缩</td>
+<td style="text-align: left;">振幅 <span class="arithmatex">\(\lvert a\rvert\)</span>，若 <span class="arithmatex">\(a&lt;0\)</span>，先关于横轴反射，再作垂直平移</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(b\)</span></td>
+<td style="text-align: left;">水平伸缩</td>
+<td style="text-align: left;">周期 <span class="arithmatex">\(\dfrac{2\pi}{\lvert b\rvert}\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(c\)</span></td>
+<td style="text-align: left;">水平平移</td>
+<td style="text-align: left;"><strong>相位移动（phase shift）</strong> <span class="arithmatex">\(= \dfrac{c}{b}\)</span>（右移当 <span class="arithmatex">\(\dfrac{c}{b} &gt; 0\)</span>）</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(d\)</span></td>
+<td style="text-align: left;">垂直平移</td>
+<td style="text-align: left;"><strong>中线</strong> <span class="arithmatex">\(y = d\)</span></td>
+</tr>
+</tbody>
+</table>
+<h3 id="363">3.6.3 完整公式<a class="headerlink" href="#363" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\text{振幅} = |a|, \quad \text{周期} = \frac{2\pi}{|b|}, \quad \text{相位移动} = \frac{c}{b}, \quad \text{中线： } y = d
+\]</div>
+<blockquote>
+<p><strong>注意：</strong> 若使用另一种形式 <span class="arithmatex">\(f(\theta) = a\sin\bigl(b(\theta + c)\bigr) + d\)</span>，则相位移动为 <span class="arithmatex">\(-c\)</span>（即当 <span class="arithmatex">\(c&gt;0\)</span> 时图像左移 <span class="arithmatex">\(c\)</span> 单位）。本讲义采用 <span class="arithmatex">\(f(\theta) = a\sin(b\theta - c) + d\)</span> 形式，使相位移动直接为 <span class="arithmatex">\(c/b\)</span>，更便于理解。</p>
+</blockquote>
+<h3 id="364">3.6.4 示例<a class="headerlink" href="#364" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>例 4：</strong> 求函数 <span class="arithmatex">\(f(x) = 3\sin(2x - \pi) + 1\)</span> 的振幅、周期、相位移动和中线。</p>
+</blockquote>
+<div class="arithmatex">\[
+a = 3,\quad b = 2,\quad c = \pi,\quad d = 1
+\]</div>
+<div class="arithmatex">\[
+\text{振幅} = |3| = 3,\quad \text{周期} = \frac{2\pi}{2} = \pi,\quad \text{相位移动} = \frac{c}{b} = \frac{\pi}{2}\text{（右移）},\quad \text{中线： } y = 1
+\]</div>
+<hr />
+<h2 id="topic-37-sinusoidal-function-context-and-data-modeling">🔹 TOPIC 3.7 — Sinusoidal Function Context and Data Modeling<a class="headerlink" href="#topic-37-sinusoidal-function-context-and-data-modeling" title="Permanent link">&para;</a></h2>
+<h3 id="371">3.7.1 建模步骤<a class="headerlink" href="#371" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>确定周期：</strong> 相邻最大值（或相邻最小值）之间的水平距离</li>
+<li><strong>计算振幅和垂直位移：</strong></li>
+</ol>
+<p>$$
+   \text{振幅} = \frac{\text{最大值} - \text{最小值}}{2}, \quad \text{垂直位移} = \frac{\text{最大值} + \text{最小值}}{2}
+   $$</p>
+<ol>
+<li><strong>确定相位移动：</strong> 将实际数据点与标准正弦/余弦曲线进行比较</li>
+<li><strong>选择工具</strong>　允许计算器时可用正弦回归（sinusoidal regression）拟合数据。FRQ 第 3 题禁用计算器，应从给定情境和图形确定参数。</li>
+<li><strong>预测：</strong> 仅在情境定义域内进行内插和外推</li>
+</ol>
+<p><a id="fix-3-05"></a></p>
+<h3 id="372">3.7.2 无计算器练习　从无刻度图还原模型<a class="headerlink" href="#372" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>例 5</strong>　某地气温以 12 个月为周期。1 月最低，为 10°C，7 月最高，为 30°C。令 1 月为 <span class="arithmatex">\(t=0\)</span>。求图中 F、G、J、K、P 的坐标，按 <span class="arithmatex">\(T(t)=a\sin(b(t+c))+d\)</span> 建模，并描述从 F 到 G 的变化。</p>
+</blockquote>
+<p><img alt="温度曲线的五个四分之一周期点和中线，突出从 F 到 G 的区间" src="../figures/temperature.svg" /></p>
+<p><strong>先找五点。</strong> 最低点 F 对应 1 月。相邻标记间隔四分之一周期，即 <span class="arithmatex">\(12/4=3\)</span> 个月。中线高度为 <span class="arithmatex">\((30+10)/2=20\)</span>，振幅为 <span class="arithmatex">\((30-10)/2=10\)</span>。G 和 K 在中线上，J 在最高处。</p>
+<table>
+<thead>
+<tr>
+<th>点</th>
+<th style="text-align: right;">F</th>
+<th style="text-align: right;">G</th>
+<th style="text-align: right;">J</th>
+<th style="text-align: right;">K</th>
+<th style="text-align: right;">P</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="arithmatex">\(t\)</span>（月）</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">12</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(T(t)\)</span>（°C）</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">10</td>
+</tr>
+</tbody>
+</table>
+<p><strong>改写为指定正弦式。</strong> 由周期得 <span class="arithmatex">\(b=2\pi/12=\pi/6\)</span>。G 是向上穿过中线的点，正弦的相位在此可以取 0。于是</p>
+<div class="arithmatex">\[
+T(t)=10\sin\left(\frac{\pi}{6}(t-3)\right)+20.
+\]</div>
+<p>若题式为 <span class="arithmatex">\(a\sin(b(t+c))+d\)</span>，则 <span class="arithmatex">\((a,b,c,d)=(10,\pi/6,-3,20)\)</span>。代入 <span class="arithmatex">\(t=0\)</span> 得 10，接下来上升，符合题意。以 7 月的最高点为参照，也可写成 <span class="arithmatex">\(T(t)=10\cos(\pi(t-6)/6)+20\)</span>。</p>
+<p><a id="fix-3-06"></a></p>
+<p><strong>分开写四个判断。</strong> 在 F 到 G 的开区间 <span class="arithmatex">\(0&lt;t&lt;3\)</span>，温度为正且递增，图像上凹，升温速率递增。温度低于中线 20°C，不代表温度为负。对照 <a href="https://apcentral.collegeboard.org/media/pdf/ap25-frq-precalculus.pdf">2025 Q3</a>，琴弦位移为负且递减时，变化率仍可递增。</p>
+<hr />
+<h2 id="topic-38-the-tangent-function">🔹 TOPIC 3.8 — The Tangent Function<a class="headerlink" href="#topic-38-the-tangent-function" title="Permanent link">&para;</a></h2>
+<h3 id="381">3.8.1 定义<a class="headerlink" href="#381" title="Permanent link">&para;</a></h3>
+<p>正切函数 <span class="arithmatex">\(f(\theta) = \tan\theta\)</span> 表示终边的斜率：</p>
+<div class="arithmatex">\[
+\tan\theta = \frac{\sin\theta}{\cos\theta}, \quad \cos\theta \neq 0
+\]</div>
+<h3 id="382">3.8.2 关键特征<a class="headerlink" href="#382" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>周期：</strong> <span class="arithmatex">\(\pi\)</span>（因为斜率每半圈重复一次）</li>
+<li><strong>垂直渐近线：</strong> <span class="arithmatex">\(\cos\theta = 0\)</span>，即 <span class="arithmatex">\(\theta = \frac{\pi}{2} + k\pi,\; k\in\mathbb{Z}\)</span></li>
+<li>在相邻渐近线之间：<span class="arithmatex">\(\tan\)</span> 从 <span class="arithmatex">\(-\infty\)</span> 递增到 <span class="arithmatex">\(+\infty\)</span>，图像从下凹（concave down）变为上凹（concave up）</li>
+<li><strong>定义域：</strong> <span class="arithmatex">\(\theta \neq \frac{\pi}{2} + k\pi,\; k\in\mathbb{Z}\)</span></li>
+</ul>
+<h3 id="383">3.8.3 变换形式<a class="headerlink" href="#383" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+f(\theta) = a\tan(b\theta - c) + d
+\]</div>
+<p><a id="fix-3-07"></a></p>
+<ul>
+<li>设 <span class="arithmatex">\(ab\ne0\)</span>。垂直伸缩因子为 <span class="arithmatex">\(\lvert a\rvert\)</span>，<span class="arithmatex">\(a&lt;0\)</span> 时图像关于横轴反射。当 <span class="arithmatex">\(b&lt;0\)</span> 时，内角随输入增加而减小。再考虑外层乘数 <span class="arithmatex">\(a\)</span>，每个连续分支在 <span class="arithmatex">\(ab&gt;0\)</span> 时递增、<span class="arithmatex">\(ab&lt;0\)</span> 时递减。</li>
+<li><strong>周期</strong> <span class="arithmatex">\(= \dfrac{\pi}{|b|}\)</span></li>
+<li><strong>相位移动</strong> <span class="arithmatex">\(= \dfrac{c}{b}\)</span></li>
+<li>垂直平移 <span class="arithmatex">\(d\)</span>（拐点所在直线 <span class="arithmatex">\(y = d\)</span>）</li>
+</ul>
+<p><strong>自检</strong>　<span class="arithmatex">\(-\tan(-\theta)=\tan\theta\)</span>。两次反射抵消，因此各连续分支递增。令 <span class="arithmatex">\(b\theta-c=\pi/2+k\pi\)</span> 可找出分隔各支的渐近线。</p>
+<hr />
+<h2 id="topic-39-inverse-trigonometric-functions">🔹 TOPIC 3.9 — Inverse Trigonometric Functions<a class="headerlink" href="#topic-39-inverse-trigonometric-functions" title="Permanent link">&para;</a></h2>
+<h3 id="391">3.9.1 定义<a class="headerlink" href="#391" title="Permanent link">&para;</a></h3>
+<p>反三角函数的输入和输出与相应三角函数互换：
+- <strong>输入：</strong> 一个数值（原函数值域中的值）
+- <strong>输出：</strong> 一个角度</p>
+<h3 id="392">3.9.2 常用记法<a class="headerlink" href="#392" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\arcsin x = \sin^{-1} x,\quad \arccos x = \cos^{-1} x,\quad \arctan x = \tan^{-1} x
+\]</div>
+<h3 id="393">3.9.3 定义域限制<a class="headerlink" href="#393" title="Permanent link">&para;</a></h3>
+<p>由于三角函数是周期性的，必须限制定义域才能得到一一对应：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">函数</th>
+<th style="text-align: center;">输入定义域</th>
+<th style="text-align: center;">输出值域</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(\sin^{-1} x\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\([-1, 1]\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\left[-\dfrac{\pi}{2},\; \dfrac{\pi}{2}\right]\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(\cos^{-1} x\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\([-1, 1]\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\([0,\; \pi]\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(\tan^{-1} x\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\mathbb{R}\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\left(-\dfrac{\pi}{2},\; \dfrac{\pi}{2}\right)\)</span></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>注意：</strong> <span class="arithmatex">\(\arctan x\)</span> 的图像有<strong>水平渐近线</strong> <span class="arithmatex">\(y = \dfrac{\pi}{2}\)</span> 和 <span class="arithmatex">\(y = -\dfrac{\pi}{2}\)</span>，表示当 <span class="arithmatex">\(x \to +\infty\)</span> 时 <span class="arithmatex">\(\arctan x \to \dfrac{\pi}{2}\)</span>，<span class="arithmatex">\(x \to -\infty\)</span> 时 <span class="arithmatex">\(\arctan x \to -\dfrac{\pi}{2}\)</span>。</p>
+</blockquote>
+<h3 id="394">3.9.4 示例<a class="headerlink" href="#394" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>例 6：</strong> 求 <span class="arithmatex">\(\sin^{-1}\left(\frac{1}{2}\right)\)</span>。</p>
+</blockquote>
+<p>因为 <span class="arithmatex">\(\sin\frac{\pi}{6} = \frac{1}{2}\)</span> 且 <span class="arithmatex">\(\frac{\pi}{6} \in \left[-\frac{\pi}{2}, \frac{\pi}{2}\right]\)</span>：</p>
+<div class="arithmatex">\[
+\sin^{-1}\left(\frac{1}{2}\right) = \frac{\pi}{6}
+\]</div>
+<p><a id="fix-3-08"></a></p>
+<h3 id="395">3.9.5 画出反正弦图像<a class="headerlink" href="#395" title="Permanent link">&para;</a></h3>
+<ol>
+<li>只保留正弦图像的 <span class="arithmatex">\([-\pi/2,\pi/2]\)</span> 部分。图像在这段严格递增，每个输出只对应一个输入。</li>
+<li>将点 <span class="arithmatex">\((0,0)\)</span>、<span class="arithmatex">\((\pi/6,1/2)\)</span>、<span class="arithmatex">\((\pi/2,1)\)</span> 的横纵坐标互换，得到 <span class="arithmatex">\((0,0)\)</span>、<span class="arithmatex">\((1/2,\pi/6)\)</span>、<span class="arithmatex">\((1,\pi/2)\)</span>。</li>
+<li>把整段曲线关于 <span class="arithmatex">\(y=x\)</span> 反射，得到 <span class="arithmatex">\(y=\arcsin x\)</span>。</li>
+</ol>
+<p><img alt="限制后的正弦与其关于 y=x 的反射，标出互换坐标的一对点" src="../figures/inverse-sine.svg" /></p>
+<p>例如 <span class="arithmatex">\(\sin(5\pi/6)=1/2\)</span>，但 <span class="arithmatex">\(\arcsin(\sin(5\pi/6))=\pi/6\)</span>。只有 <span class="arithmatex">\(\pi/6\)</span> 落在反正弦的主值范围。</p>
+<hr />
+<h2 id="topic-310-trigonometric-equations-and-inequalities">🔹 TOPIC 3.10 — Trigonometric Equations and Inequalities<a class="headerlink" href="#topic-310-trigonometric-equations-and-inequalities" title="Permanent link">&para;</a></h2>
+<h3 id="3101">3.10.1 求解三角方程<a class="headerlink" href="#3101" title="Permanent link">&para;</a></h3>
+<ol>
+<li>使用反三角函数找到<strong>基本解</strong>（主值）</li>
+<li>由于三角函数是<strong>周期性的</strong>，通常有<strong>无穷多解</strong></li>
+<li>若问题有定义域限制（如 <span class="arithmatex">\([0, 2\pi)\)</span>），需在范围内筛选所有解</li>
+<li>注意反函数只给出<strong>一个主值</strong>，需根据象限自行补充其他解</li>
+</ol>
+<blockquote>
+<p><strong>例 7a：</strong> 在 <span class="arithmatex">\([0, 2\pi)\)</span> 上解 <span class="arithmatex">\(\sin\theta = \frac{\sqrt{2}}{2}\)</span>。</p>
+</blockquote>
+<p>基本解：<span class="arithmatex">\(\theta = \frac{\pi}{4}\)</span>。因 <span class="arithmatex">\(\sin\)</span> 在第二象限也为正，另一解为 <span class="arithmatex">\(\pi - \frac{\pi}{4} = \frac{3\pi}{4}\)</span>。</p>
+<div class="arithmatex">\[
+\theta = \frac{\pi}{4},\; \frac{3\pi}{4}
+\]</div>
+<blockquote>
+<p><strong>例 7b：</strong> 解 <span class="arithmatex">\(\cos\theta = -\frac{1}{2}\)</span>，<span class="arithmatex">\(\theta \in [0, 2\pi)\)</span>。</p>
+</blockquote>
+<p>基本解（主值）：<span class="arithmatex">\(\cos^{-1}\left(-\frac{1}{2}\right) = \frac{2\pi}{3}\)</span>。因 <span class="arithmatex">\(\cos\)</span> 在第三象限也为负，另一解为 <span class="arithmatex">\(2\pi - \frac{2\pi}{3} = \frac{4\pi}{3}\)</span>。</p>
+<div class="arithmatex">\[
+\theta = \frac{2\pi}{3},\; \frac{4\pi}{3}
+\]</div>
+<p><a id="fix-3-09"></a></p>
+<h3 id="3102">3.10.2 复角方程的区间全解<a class="headerlink" href="#3102" title="Permanent link">&para;</a></h3>
+<p>以 <a href="https://apcentral.collegeboard.org/media/pdf/ap26-frq-precalculus.pdf">2026 Q4C</a> 为例，在 <span class="arithmatex">\(0\le x\le\pi/2\)</span> 上解 <span class="arithmatex">\(\tan^2(3x)=1\)</span>。</p>
+<ol>
+<li>令 <span class="arithmatex">\(u=3x\)</span>，先把区间改为 <span class="arithmatex">\(0\le u\le3\pi/2\)</span>。</li>
+<li>解 <span class="arithmatex">\(\tan u=\pm1\)</span>。在上述范围内有 <span class="arithmatex">\(u=\pi/4,3\pi/4,5\pi/4\)</span>。<span class="arithmatex">\(u=\pi/2,3\pi/2\)</span> 处正切无定义。</li>
+<li>全部除以 3，得 <span class="arithmatex">\(x=\pi/12,\pi/4,5\pi/12\)</span>。逐一代回，平方后都得 1。左端点 0 不满足，右端点无定义。</li>
+</ol>
+<h3 id="3103">3.10.3 求解三角不等式<a class="headerlink" href="#3103" title="Permanent link">&para;</a></h3>
+<p>利用<strong>单位圆</strong>或<strong>函数图像</strong>来解不等式：</p>
+<blockquote>
+<p><strong>例 7c：</strong> 在 <span class="arithmatex">\([0, 2\pi)\)</span> 上解 <span class="arithmatex">\(\sin\theta &gt; \frac{1}{2}\)</span>。</p>
+</blockquote>
+<p><strong>步骤：</strong>
+1. 先找等号成立的点：<span class="arithmatex">\(\sin\theta = \frac{1}{2}\)</span> 的解为 <span class="arithmatex">\(\theta = \frac{\pi}{6}\)</span> 和 <span class="arithmatex">\(\frac{5\pi}{6}\)</span>。
+2. 在单位圆上，<span class="arithmatex">\(\sin\theta &gt; \frac{1}{2}\)</span> 对应 <span class="arithmatex">\(y\)</span>-坐标大于 <span class="arithmatex">\(\frac{1}{2}\)</span> 的弧段。
+3. 在 <span class="arithmatex">\([0, 2\pi)\)</span> 上，解为 <span class="arithmatex">\(\left(\frac{\pi}{6},\; \frac{5\pi}{6}\right)\)</span>。
+4. 若考虑所有实数，加上周期性：<span class="arithmatex">\(\left(\frac{\pi}{6} + 2\pi k,\; \frac{5\pi}{6} + 2\pi k\right),\; k \in \mathbb{Z}\)</span>。</p>
+<blockquote>
+<p><strong>例 7d：</strong> 在 <span class="arithmatex">\([0, 2\pi)\)</span> 上解 <span class="arithmatex">\(\cos\theta \le -\frac{1}{2}\)</span>。</p>
+</blockquote>
+<ol>
+<li>等号成立处：<span class="arithmatex">\(\theta = \frac{2\pi}{3}\)</span> 和 <span class="arithmatex">\(\frac{4\pi}{3}\)</span>。</li>
+<li>在单位圆上，<span class="arithmatex">\(\cos\theta \le -\frac{1}{2}\)</span> 对应 <span class="arithmatex">\(x\)</span>-坐标 <span class="arithmatex">\(\le -\frac{1}{2}\)</span> 的弧段。</li>
+<li>解为 <span class="arithmatex">\(\left[\frac{2\pi}{3},\; \frac{4\pi}{3}\right]\)</span>。</li>
+</ol>
+<h3 id="3104">3.10.4 重要原则<a class="headerlink" href="#3104" title="Permanent link">&para;</a></h3>
+<ul>
+<li>解不等式时，先在 <span class="arithmatex">\([0, 2\pi)\)</span> 或 <span class="arithmatex">\([0, \pi)\)</span>（对 <span class="arithmatex">\(\tan\)</span>）上找到区间，再结合周期性推广。</li>
+<li>涉及 <span class="arithmatex">\(\tan\)</span> 的不等式时，在单个周期 <span class="arithmatex">\((-\pi/2, \pi/2)\)</span> 上分析后再通过 <span class="arithmatex">\(+\pi k\)</span> 推广。</li>
+</ul>
+<p><a id="fix-3-10"></a></p>
+<p><strong>跨渐近线的例子。</strong> 在 <span class="arithmatex">\([0,\pi)\)</span> 上解 <span class="arithmatex">\(\tan x&gt;1\)</span>。在第一支，<span class="arithmatex">\(\tan(\pi/4)=1\)</span>，其后递增至渐近线。第二支函数值为负。因此解为 <span class="arithmatex">\((\pi/4,\pi/2)\)</span>。左端因严格不等号排除，右端因函数无定义排除。</p>
+<hr />
+<h2 id="topic-311-the-secant-cosecant-and-cotangent-functions">🔹 TOPIC 3.11 — The Secant, Cosecant, and Cotangent Functions<a class="headerlink" href="#topic-311-the-secant-cosecant-and-cotangent-functions" title="Permanent link">&para;</a></h2>
+<h3 id="3111">3.11.1 定义<a class="headerlink" href="#3111" title="Permanent link">&para;</a></h3>
+<p><strong>正割（Secant）：</strong></p>
+<div class="arithmatex">\[
+\sec\theta = \frac{1}{\cos\theta},\quad \cos\theta \neq 0
+\]</div>
+<p><strong>余割（Cosecant）：</strong></p>
+<div class="arithmatex">\[
+\csc\theta = \frac{1}{\sin\theta},\quad \sin\theta \neq 0
+\]</div>
+<p><strong>余切（Cotangent）：</strong></p>
+<p><a id="fix-3-11"></a></p>
+<div class="arithmatex">\[
+\cot\theta=\frac{\cos\theta}{\sin\theta},\qquad \sin\theta\ne0.
+\]</div>
+<p>只有当 <span class="arithmatex">\(\cos\theta\)</span> 也非零时，才能改写成 <span class="arithmatex">\(1/\tan\theta\)</span>。例如 <span class="arithmatex">\(\cot(\pi/2)=0\)</span>，而 <span class="arithmatex">\(\tan(\pi/2)\)</span> 无定义。</p>
+<h3 id="3112">3.11.2 关键特征<a class="headerlink" href="#3112" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">函数</th>
+<th style="text-align: center;">定义域限制</th>
+<th style="text-align: center;">垂直渐近线</th>
+<th style="text-align: center;">值域</th>
+<th style="text-align: center;">周期</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(\sec\theta\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\cos\theta \neq 0\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\theta = \frac{\pi}{2} + k\pi\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((-\infty, -1] \cup [1, \infty)\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(2\pi\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(\csc\theta\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\sin\theta \neq 0\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\theta = k\pi\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((-\infty, -1] \cup [1, \infty)\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(2\pi\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(\cot\theta\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\sin\theta \neq 0\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\theta = k\pi\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(\mathbb{R}\)</span>，相邻渐近线间<strong>递减</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(\pi\)</span></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>注意：</strong> <span class="arithmatex">\(\sec\theta\)</span> 和 <span class="arithmatex">\(\csc\theta\)</span> 的图像永远不会取到 <span class="arithmatex">\((-1, 1)\)</span> 之间的值，其图形是 <span class="arithmatex">\(\cos\)</span> 和 <span class="arithmatex">\(\sin\)</span> 图像取倒数后得到的 U 形曲线。</p>
+</blockquote>
+<hr />
+<h2 id="topic-312-equivalent-representations-of-trigonometric-functions">🔹 TOPIC 3.12 — Equivalent Representations of Trigonometric Functions<a class="headerlink" href="#topic-312-equivalent-representations-of-trigonometric-functions" title="Permanent link">&para;</a></h2>
+<h3 id="3121-pythagorean-identity">3.12.1 毕达哥拉斯恒等式（Pythagorean Identity）<a class="headerlink" href="#3121-pythagorean-identity" title="Permanent link">&para;</a></h3>
+<p>由单位圆上的勾股定理：</p>
+<div class="arithmatex">\[
+\sin^2\theta + \cos^2\theta = 1
+\]</div>
+<p><strong>常用变形：</strong></p>
+<div class="arithmatex">\[
+\tan^2\theta + 1 = \sec^2\theta \quad\Longrightarrow\quad \tan^2\theta = \sec^2\theta - 1
+\]</div>
+<div class="arithmatex">\[
+\cot^2\theta + 1 = \csc^2\theta \quad\Longrightarrow\quad \cot^2\theta = \csc^2\theta - 1
+\]</div>
+<h3 id="3122-sum-identities">3.12.2 和角公式（Sum Identities）<a class="headerlink" href="#3122-sum-identities" title="Permanent link">&para;</a></h3>
+<p><strong>正弦和角公式：</strong></p>
+<div class="arithmatex">\[
+\sin(\alpha + \beta) = \sin\alpha\cos\beta + \cos\alpha\sin\beta
+\]</div>
+<p><strong>余弦和角公式：</strong></p>
+<div class="arithmatex">\[
+\cos(\alpha + \beta) = \cos\alpha\cos\beta - \sin\alpha\sin\beta
+\]</div>
+<h3 id="3123-difference-identities">3.12.3 差角公式（Difference Identities）<a class="headerlink" href="#3123-difference-identities" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\sin(\alpha - \beta) = \sin\alpha\cos\beta - \cos\alpha\sin\beta
+\]</div>
+<div class="arithmatex">\[
+\cos(\alpha - \beta) = \cos\alpha\cos\beta + \sin\alpha\sin\beta
+\]</div>
+<h3 id="3124-double-angle-identities">3.12.4 倍角公式（Double-Angle Identities）<a class="headerlink" href="#3124-double-angle-identities" title="Permanent link">&para;</a></h3>
+<p>令 <span class="arithmatex">\(\alpha = \beta = \theta\)</span>：</p>
+<div class="arithmatex">\[
+\sin(2\theta) = 2\sin\theta\cos\theta
+\]</div>
+<div class="arithmatex">\[
+\cos(2\theta) = \cos^2\theta - \sin^2\theta = 1 - 2\sin^2\theta = 2\cos^2\theta - 1
+\]</div>
+<h3 id="3125">3.12.5 示例<a class="headerlink" href="#3125" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>例 8：</strong> 使用和角公式求 <span class="arithmatex">\(\sin\frac{7\pi}{12}\)</span>。</p>
+</blockquote>
+<div class="arithmatex">\[
+\frac{7\pi}{12} = \frac{\pi}{3} + \frac{\pi}{4}
+\]</div>
+<div class="arithmatex">\[
+\sin\frac{7\pi}{12} = \sin\left(\frac{\pi}{3} + \frac{\pi}{4}\right) = \sin\frac{\pi}{3}\cos\frac{\pi}{4} + \cos\frac{\pi}{3}\sin\frac{\pi}{4}
+\]</div>
+<div class="arithmatex">\[
+= \frac{\sqrt{3}}{2} \cdot \frac{\sqrt{2}}{2} + \frac{1}{2} \cdot \frac{\sqrt{2}}{2} = \frac{\sqrt{6} + \sqrt{2}}{4}
+\]</div>
+<p><a id="fix-3-12"></a></p>
+<h3 id="3126">3.12.6 用恒等式解方程<a class="headerlink" href="#3126" title="Permanent link">&para;</a></h3>
+<p>在 <span class="arithmatex">\([0,2\pi)\)</span> 内解 <span class="arithmatex">\(\sin(2x)=\sin x\)</span>。使用倍角公式并移项，得</p>
+<div class="arithmatex">\[
+2\sin x\cos x-\sin x=\sin x(2\cos x-1)=0.
+\]</div>
+<p><span class="arithmatex">\(\sin x=0\)</span> 给出 <span class="arithmatex">\(0,\pi\)</span>。<span class="arithmatex">\(\cos x=1/2\)</span> 给出 <span class="arithmatex">\(\pi/3,5\pi/3\)</span>。合并得到 <span class="arithmatex">\(0,\pi/3,\pi,5\pi/3\)</span>。若一开始就除以 <span class="arithmatex">\(\sin x\)</span>，会漏掉 <span class="arithmatex">\(0,\pi\)</span> 两个解，且 <span class="arithmatex">\(2\pi\)</span> 不在题给区间内。</p>
+<hr />
+<h2 id="topic-313-trigonometry-and-polar-coordinates">🔹 TOPIC 3.13 — Trigonometry and Polar Coordinates<a class="headerlink" href="#topic-313-trigonometry-and-polar-coordinates" title="Permanent link">&para;</a></h2>
+<h3 id="3131">3.13.1 极坐标系<a class="headerlink" href="#3131" title="Permanent link">&para;</a></h3>
+<p><a id="fix-3-13"></a></p>
+<p>极坐标点写成 <span class="arithmatex">\((r,\theta)\)</span>。角 <span class="arithmatex">\(\theta\)</span> 决定终边，<span class="arithmatex">\(r\)</span> 是<strong>有符号径向位移</strong>，到原点的距离为 <span class="arithmatex">\(\lvert r\rvert\)</span>。</p>
+<ul>
+<li><span class="arithmatex">\(r&gt;0\)</span> 时沿终边走 <span class="arithmatex">\(r\)</span> 个单位。<span class="arithmatex">\(r&lt;0\)</span> 时沿反向射线走 <span class="arithmatex">\(\lvert r\rvert\)</span> 个单位。<span class="arithmatex">\(r=0\)</span> 时点在原点。</li>
+<li><span class="arithmatex">\((r,\theta)\)</span> 与 <span class="arithmatex">\((-r,\theta+\pi)\)</span> 表示同一点。例如极坐标 <span class="arithmatex">\((-2,0)\)</span> 与 <span class="arithmatex">\((2,\pi)\)</span> 都对应直角坐标 <span class="arithmatex">\((-2,0)\)</span>。角还可增加任意整数倍的 <span class="arithmatex">\(2\pi\)</span>。</li>
+</ul>
+<h3 id="3132">3.13.2 极坐标 ↔ 直角坐标 转换<a class="headerlink" href="#3132" title="Permanent link">&para;</a></h3>
+<p><strong>极坐标 → 直角坐标：</strong></p>
+<div class="arithmatex">\[
+\begin{cases}
+x = r\cos\theta \\[4pt]
+y = r\sin\theta
+\end{cases}
+\]</div>
+<p><a id="fix-3-14"></a></p>
+<p><strong>直角坐标转为极坐标。</strong> 先选非负半径。原点取 <span class="arithmatex">\(r=0\)</span>，角可任取。对非原点，按下式确定一组表示。</p>
+<div class="arithmatex">\[
+\begin{cases}
+r = \sqrt{x^2 + y^2} \\[6pt]
+\theta =
+\begin{cases}
+\arctan\dfrac{y}{x}, &amp; x &gt; 0 \\[8pt]
+\arctan\dfrac{y}{x} + \pi, &amp; x &lt; 0 \\[8pt]
+\dfrac{\pi}{2}, &amp; x = 0,\; y &gt; 0 \\[8pt]
+-\dfrac{\pi}{2}\;\left(\text{或 } \dfrac{3\pi}{2}\right), &amp; x = 0,\; y &lt; 0
+\end{cases}
+\end{cases}
+\]</div>
+<blockquote>
+<p>对非原点，上式的选角与 <span class="arithmatex">\(\operatorname{atan2}(y,x)\)</span> 所给的角可相差 <span class="arithmatex">\(2\pi\)</span> 的整数倍。例如 <span class="arithmatex">\((-1,-1)\)</span> 可取 <span class="arithmatex">\(5\pi/4\)</span> 或 <span class="arithmatex">\(-3\pi/4\)</span>。</p>
+</blockquote>
+<h3 id="3133">3.13.3 复数与极坐标<a class="headerlink" href="#3133" title="Permanent link">&para;</a></h3>
+<p>非零复数 <span class="arithmatex">\(a+bi\)</span> 可以写成下列极形式。复数 0 的模为 0，没有唯一的幅角。</p>
+<div class="arithmatex">\[
+a + bi = r(\cos\theta + i\sin\theta),\quad \text{其中 } r = \sqrt{a^2 + b^2},\quad \theta = \operatorname{atan2}(b, a)
+\]</div>
+<h3 id="3134">3.13.4 示例<a class="headerlink" href="#3134" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>例 9：</strong> 将 <span class="arithmatex">\((x, y) = (1, \sqrt{3})\)</span> 转换为极坐标。</p>
+</blockquote>
+<div class="arithmatex">\[
+r = \sqrt{1^2 + (\sqrt{3})^2} = \sqrt{4} = 2
+\]</div>
+<div class="arithmatex">\[
+\theta = \arctan\frac{\sqrt{3}}{1} = \frac{\pi}{3}\quad (\text{因 } x &gt; 0)
+\]</div>
+<p>极坐标为 <span class="arithmatex">\(\left(2,\; \dfrac{\pi}{3}\right)\)</span>。</p>
+<hr />
+<h2 id="topic-314-polar-function-graphs">🔹 TOPIC 3.14 — Polar Function Graphs<a class="headerlink" href="#topic-314-polar-function-graphs" title="Permanent link">&para;</a></h2>
+<h3 id="3141-r-ftheta">3.14.1 极函数 <span class="arithmatex">\(r = f(\theta)\)</span><a class="headerlink" href="#3141-r-ftheta" title="Permanent link">&para;</a></h3>
+<p>作为函数，输入输出对写成 <span class="arithmatex">\((\theta,r)\)</span>。输入是角度，输出为有符号极径。把它画到平面上时，极坐标点按 <span class="arithmatex">\((r,\theta)\)</span> 的约定书写。</p>
+<h3 id="3142">3.14.2 图像特征<a class="headerlink" href="#3142" title="Permanent link">&para;</a></h3>
+<p><a id="fix-3-16"></a></p>
+<ul>
+<li>改变 <span class="arithmatex">\(\theta\)</span> 会转动终边。输出从 <span class="arithmatex">\(-2\)</span> 变成 2 时，极径净增 4，到原点的距离净变化却是 0。</li>
+<li>限制角域可以选取一段曲线，也可能只减少重复描绘。例如 <span class="arithmatex">\(r=1\)</span> 从 <span class="arithmatex">\([0,4\pi]\)</span> 限制到 <span class="arithmatex">\([0,2\pi]\)</span>，仍画出整个圆。</li>
+</ul>
+<h3 id="3143">3.14.3 常见极函数图形<a class="headerlink" href="#3143" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">类型</th>
+<th style="text-align: left;">形式示例</th>
+<th style="text-align: left;">图像特征</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>圆</strong></td>
+<td style="text-align: left;"><span class="arithmatex">\(r=a\)</span>，<span class="arithmatex">\(a\ne0\)</span></td>
+<td style="text-align: left;">圆心在原点，半径为 <span class="arithmatex">\(\lvert a\rvert\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>心形线</strong></td>
+<td style="text-align: left;"><span class="arithmatex">\(r=a(1\pm\sin\theta)\)</span> 或 <span class="arithmatex">\(r=a(1\pm\cos\theta)\)</span>，<span class="arithmatex">\(a\ne0\)</span></td>
+<td style="text-align: left;">观察极径为零时的尖点</td>
+</tr>
+</tbody>
+</table>
+<p><a id="fix-3-17"></a></p>
+<p><strong>选读</strong>　玫瑰线 <span class="arithmatex">\(r=a\sin(n\theta)\)</span> 或 <span class="arithmatex">\(a\cos(n\theta)\)</span> 中，若 <span class="arithmatex">\(a\ne0\)</span> 且 <span class="arithmatex">\(n\)</span> 为正整数，奇数 <span class="arithmatex">\(n\)</span> 对应 <span class="arithmatex">\(n\)</span> 瓣，偶数 <span class="arithmatex">\(n\)</span> 对应 <span class="arithmatex">\(2n\)</span> 瓣。作图仍应先找零点，再按极径正负和大小描点。</p>
+<p><a id="fix-3-18"></a></p>
+<p><strong>固定角的极坐标关系。</strong> <span class="arithmatex">\(\theta=\alpha\)</span> 允许同一个角对应多个 <span class="arithmatex">\(r\)</span>，因此不能写成单值函数 <span class="arithmatex">\(r=f(\theta)\)</span>。若 <span class="arithmatex">\(r\)</span> 可取任意实数，轨迹是过原点的直线。限制 <span class="arithmatex">\(r\ge0\)</span> 才得到射线。</p>
+<p><a id="fix-3-15"></a></p>
+<h3 id="3144">3.14.4 描出指定弧段<a class="headerlink" href="#3144" title="Permanent link">&para;</a></h3>
+<p>取 <span class="arithmatex">\(r=2\cos\theta\)</span>，限制 <span class="arithmatex">\(0\le\theta\le\pi/2\)</span>。</p>
+<table>
+<thead>
+<tr>
+<th><span class="arithmatex">\(\theta\)</span></th>
+<th style="text-align: right;"><span class="arithmatex">\(r\)</span></th>
+<th>直角坐标 <span class="arithmatex">\((x,y)\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td style="text-align: right;">2</td>
+<td><span class="arithmatex">\((2,0)\)</span></td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(\pi/4\)</span></td>
+<td style="text-align: right;"><span class="arithmatex">\(\sqrt2\)</span></td>
+<td><span class="arithmatex">\((1,1)\)</span></td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(\pi/2\)</span></td>
+<td style="text-align: right;">0</td>
+<td><span class="arithmatex">\((0,0)\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>由 <span class="arithmatex">\(r^2=2r\cos\theta\)</span> 得 <span class="arithmatex">\((x-1)^2+y^2=1\)</span>。又有 <span class="arithmatex">\(x=1+\cos(2\theta),y=\sin(2\theta)\)</span>，所以 <span class="arithmatex">\(2\theta\)</span> 从 0 走到 <span class="arithmatex">\(\pi\)</span>，按箭头从右向左经过上半圆。</p>
+<p><img alt="实线为题给角区间画出的上半圆，虚线为未选取的下半圆" src="../figures/polar-arc.svg" /></p>
+<hr />
+<h2 id="topic-315-rates-of-change-in-polar-functions">🔹 TOPIC 3.15 — Rates of Change in Polar Functions<a class="headerlink" href="#topic-315-rates-of-change-in-polar-functions" title="Permanent link">&para;</a></h2>
+<h3 id="3151">3.15.1 极径变化与到原点的距离<a class="headerlink" href="#3151" title="Permanent link">&para;</a></h3>
+<p>对于极函数 <span class="arithmatex">\(r = f(\theta)\)</span>：</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><span class="arithmatex">\(f(\theta)\)</span> 符号</th>
+<th style="text-align: center;">增减性</th>
+<th style="text-align: center;">距离原点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(&gt; 0\)</span></td>
+<td style="text-align: center;">递增</td>
+<td style="text-align: center;"><strong>增加</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(&lt; 0\)</span></td>
+<td style="text-align: center;">递减</td>
+<td style="text-align: center;"><strong>增加</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(&gt; 0\)</span></td>
+<td style="text-align: center;">递减</td>
+<td style="text-align: center;"><strong>减少</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(&lt; 0\)</span></td>
+<td style="text-align: center;">递增</td>
+<td style="text-align: center;"><strong>减少</strong></td>
+</tr>
+</tbody>
+</table>
+<p><a id="fix-3-19"></a></p>
+<p>极径 <span class="arithmatex">\(r\)</span> 由增转减或由减转增，可定位 <span class="arithmatex">\(r\)</span> 的局部极值。判断最近或最远时应比较 <span class="arithmatex">\(\lvert r\rvert\)</span>，还要检查 <span class="arithmatex">\(r=0\)</span> 的点和包含在域内的端点。例如 <span class="arithmatex">\(r=\theta\)</span> 在 <span class="arithmatex">\([-1,1]\)</span> 上一直递增，距离 <span class="arithmatex">\(\lvert\theta\rvert\)</span> 却先减后增，在 <span class="arithmatex">\(\theta=0\)</span> 时离原点最近。</p>
+<h3 id="3152">3.15.2 平均变化率<a class="headerlink" href="#3152" title="Permanent link">&para;</a></h3>
+<p><span class="arithmatex">\(r\)</span> 关于 <span class="arithmatex">\(\theta\)</span> 在区间 <span class="arithmatex">\([\theta_1, \theta_2]\)</span> 上的<strong>平均变化率</strong>为：</p>
+<div class="arithmatex">\[
+\frac{\Delta r}{\Delta \theta} = \frac{f(\theta_2) - f(\theta_1)}{\theta_2 - \theta_1}
+\]</div>
+<ul>
+<li>它表示每弧度有符号极径的平均变化量。距离的平均变化率则用 <span class="arithmatex">\(\Delta\lvert r\rvert/\Delta\theta\)</span>。</li>
+<li>可用于估计区间内函数的值</li>
+</ul>
+<h3 id="3153">3.15.3 示例<a class="headerlink" href="#3153" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>例 10：</strong> 对极函数 <span class="arithmatex">\(r = 2 + 3\sin\theta\)</span>，求 <span class="arithmatex">\(\theta\)</span> 从 <span class="arithmatex">\(0\)</span> 到 <span class="arithmatex">\(\dfrac{\pi}{2}\)</span> 的平均变化率。</p>
+</blockquote>
+<div class="arithmatex">\[
+f(0) = 2 + 3\sin(0) = 2,\quad f\left(\frac{\pi}{2}\right) = 2 + 3\sin\left(\frac{\pi}{2}\right) = 2 + 3 = 5
+\]</div>
+<div class="arithmatex">\[
+\text{平均变化率} = \frac{5 - 2}{\frac{\pi}{2} - 0} = \frac{3}{\frac{\pi}{2}} = \frac{6}{\pi} \approx 1.91
+\]</div>
+<p>在此区间内，极径每弧度平均增加约 <span class="arithmatex">\(1.91\)</span> 个单位。</p>
+<p><a id="fix-3-20"></a></p>
+<p><strong>利用平均率估值。</strong> 从 <span class="arithmatex">\(\theta=0\)</span> 出发，用割线估算 <span class="arithmatex">\(\theta=\pi/4\)</span> 时的极径。</p>
+<div class="arithmatex">\[
+\widehat r=2+\frac6\pi\cdot\frac\pi4=3.5.
+\]</div>
+<p>代回原式得 <span class="arithmatex">\(r=2+3\sqrt2/2\approx4.121\)</span>。在这个区间内 <span class="arithmatex">\(r\)</span> 关于 <span class="arithmatex">\(\theta\)</span> 的图像下凹，故割线给出低估。</p>
+<hr />
+<h2 id="unit-3">📊 Unit 3 核心公式速览<a class="headerlink" href="#unit-3" title="Permanent link">&para;</a></h2>
+<h3 id="_1">基本定义<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\sin\theta = y,\quad \cos\theta = x,\quad \tan\theta = \frac{y}{x} = \frac{\sin\theta}{\cos\theta}
+\]</div>
+<h3 id="_2">正弦型函数一般形式<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+f(\theta) = a\sin(b\theta - c) + d \quad\text{或}\quad f(\theta) = a\cos(b\theta - c) + d
+\]</div>
+<div class="arithmatex">\[
+\text{振幅} = |a|,\quad \text{周期} = \frac{2\pi}{|b|},\quad \text{相位移动} = \frac{c}{b},\quad \text{中线 } y = d
+\]</div>
+<h3 id="_3">正切函数<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\tan\theta = \frac{\sin\theta}{\cos\theta},\quad \text{周期} = \pi
+\]</div>
+<div class="arithmatex">\[
+f(\theta) = a\tan(b\theta - c) + d,\quad \text{周期} = \frac{\pi}{|b|}
+\]</div>
+<h3 id="_4">倒数三角函数<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\sec\theta = \frac{1}{\cos\theta},\quad \csc\theta = \frac{1}{\sin\theta},\quad \cot\theta = \frac{\cos\theta}{\sin\theta}
+\]</div>
+<h3 id="_5">毕达哥拉斯恒等式<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\sin^2\theta + \cos^2\theta = 1,\quad \tan^2\theta + 1 = \sec^2\theta,\quad \cot^2\theta + 1 = \csc^2\theta
+\]</div>
+<h3 id="_6">和/差/倍角公式<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\sin(\alpha \pm \beta) = \sin\alpha\cos\beta \pm \cos\alpha\sin\beta
+\]</div>
+<div class="arithmatex">\[
+\cos(\alpha \pm \beta) = \cos\alpha\cos\beta \mp \sin\alpha\sin\beta
+\]</div>
+<div class="arithmatex">\[
+\sin(2\theta) = 2\sin\theta\cos\theta,\quad \cos(2\theta) = \cos^2\theta - \sin^2\theta
+\]</div>
+<h3 id="_7">极坐标与直角坐标<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h3>
+<p>右侧反算式针对非原点并选取非负极径。原点取 <span class="arithmatex">\(r=0\)</span>，角任意。</p>
+<div class="arithmatex">\[
+\begin{cases}
+x = r\cos\theta \\[2pt]
+y = r\sin\theta
+\end{cases}
+\qquad
+\begin{cases}
+r = \sqrt{x^2 + y^2} \\[2pt]
+\theta = \operatorname{atan2}(y, x)
+\end{cases}
+\]</div>
+<h3 id="_8">平均变化率（极函数）<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\frac{\Delta r}{\Delta \theta} = \frac{f(\theta_2) - f(\theta_1)}{\theta_2 - \theta_1}
+\]</div>
+<hr />
+<p><a id="fix-3-21"></a></p>
+<blockquote>
+<p><strong>复习范围</strong>　Unit 3 占 AP Precalculus 选择题的 30%–35%。自由作答部分，Q3 考周期建模，Q4 可能结合 Unit 2 和 Unit 3 的符号运算。两题均禁用计算器。</p>
+<p><strong>总结：</strong> Unit 3 从<strong>周期现象</strong>出发，通过<strong>单位圆</strong>引入三角函数，深入探讨<strong>正弦型函数</strong>的变换与建模，再拓展到<strong>正切函数</strong>、<strong>倒数三角函数</strong>、<strong>三角恒等式</strong>、<strong>反三角函数</strong>与<strong>三角方程（含不等式）</strong>，最后走进<strong>极坐标系</strong>。</p>
+</blockquote>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="页脚" >
+        
+          
+          <a href="../unit02/" class="md-footer__link md-footer__link--prev" aria-label="上一页: 第 2 单元：指数与对数函数">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                上一页
+              </span>
+              <div class="md-ellipsis">
+                第 2 单元：指数与对数函数
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../unit04/" class="md-footer__link md-footer__link--next" aria-label="下一页: 第 4 单元：参数、向量与矩阵（校选）">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                下一页
+              </span>
+              <div class="md-ellipsis">
+                第 4 单元：参数、向量与矩阵（校选）
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © 2026 Leo Yang · Licensed under CC BY-NC-SA 4.0
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "navigation.indexes", "search.suggest", "search.highlight", "content.code.copy", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/config.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
