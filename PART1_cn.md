@@ -1,8 +1,8 @@
-# 📐 UNIT 1: Polynomial and Rational Functions
+# UNIT 1: Polynomial and Rational Functions
 
-- 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
+- 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 Star，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
-- This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
+- This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a Star on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 
 > **选择题权重**　30%–40%  
 > **建议课时**　30–40 课时，涵盖 1.1–1.14  
@@ -12,7 +12,7 @@
 
 <a id="fix-1-01"></a>
 
-## 🔹 TOPIC 1.1 — Change in Tandem
+## TOPIC 1.1 — Change in Tandem
 
 ### 1.1.1 什么是函数？
 
@@ -101,7 +101,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 1.2 — Rates of Change
+## TOPIC 1.2 — Rates of Change
 
 ### 1.2.1 平均变化率 (Average Rate of Change)
 
@@ -161,7 +161,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 1.3 — Rates of Change in Linear and Quadratic Functions
+## TOPIC 1.3 — Rates of Change in Linear and Quadratic Functions
 
 ### 1.3.1 线性函数的变化率
 
@@ -217,7 +217,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 1.4 — Polynomial Functions and Rates of Change
+## TOPIC 1.4 — Polynomial Functions and Rates of Change
 
 ### 1.4.1 多项式的定义
 
@@ -279,7 +279,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 1.5 — Polynomial Functions and Complex Zeros
+## TOPIC 1.5 — Polynomial Functions and Complex Zeros
 
 ### 1.5.1 零点与因式
 
@@ -382,7 +382,7 @@ $p(x) = a_n x^n$ 中，若 $n$ 为奇数，则为奇函数。
 
 ---
 
-## 🔹 TOPIC 1.6 — Polynomial Functions and End Behavior
+## TOPIC 1.6 — Polynomial Functions and End Behavior
 
 ### 1.6.1 端行为的极限语言
 
@@ -429,7 +429,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 1.7 — Rational Functions and End Behavior
+## TOPIC 1.7 — Rational Functions and End Behavior
 
 ### 1.7.1 有理函数的定义
 
@@ -507,7 +507,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 1.8 — Rational Functions and Zeros
+## TOPIC 1.8 — Rational Functions and Zeros
 
 ### 1.8.1 有理函数的零点
 
@@ -541,7 +541,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 1.9 — Rational Functions and Vertical Asymptotes
+## TOPIC 1.9 — Rational Functions and Vertical Asymptotes
 
 ### 1.9.1 垂直渐近线的判定
 
@@ -579,7 +579,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 1.10 — Rational Functions and Holes
+## TOPIC 1.10 — Rational Functions and Holes
 
 ### 1.10.1 空洞 (Holes) 的判定
 
@@ -625,7 +625,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 1.11 — Equivalent Representations of Polynomial and Rational Expressions
+## TOPIC 1.11 — Equivalent Representations of Polynomial and Rational Expressions
 
 ### 1.11.1 不同形式的用途
 
@@ -673,7 +673,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 1.12 — Transformations of Functions
+## TOPIC 1.12 — Transformations of Functions
 
 ### 1.12.1 加性变换 — 平移
 
@@ -745,7 +745,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 1.13 — Function Model Selection and Assumption Articulation
+## TOPIC 1.13 — Function Model Selection and Assumption Articulation
 
 ### 1.13.1 不同函数类型的选择
 
@@ -787,7 +787,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 1.14 — Function Model Construction and Application
+## TOPIC 1.14 — Function Model Construction and Application
 
 ### 1.14.1 构建函数模型的方法
 
@@ -844,7 +844,7 @@ $t=1$ 只归首段。第二段减去已付费的第一小时，故 $C(1.5)=6$。
 
 ---
 
-## 📊 Unit 1 核心公式速览
+## Unit 1 核心公式速览
 
 <a id="fix-1-23"></a>
 
@@ -867,15 +867,15 @@ $t=1$ 只归首段。第二段减去已付费的第一小时，故 $C(1.5)=6$。
 
 ---
 
-## ⚠️ Unit 1 常见错误提醒（自学避坑指南）
+## Unit 1 常见错误提醒（自学避坑指南）
 
 ---
 
-### 🚫 陷阱一：空洞 (Hole) vs 垂直渐近线 (Vertical Asymptote) 混淆
+### 陷阱一：空洞 (Hole) vs 垂直渐近线 (Vertical Asymptote) 混淆
 
 这是有理函数中最经典、最容易搞混的问题。
 
-#### ✅ 正确的判断规则
+#### 正确的判断规则
 
 关键在于看分子和分母的**公因式是否完全约掉**：
 
@@ -885,11 +885,11 @@ $t=1$ 只归首段。第二段减去已付费的第一小时，故 $C(1.5)=6$。
 | 分子和分母**都有**零点 $a$，且**分子重数 $\ge$ 分母重数** | 空洞 (hole) 在 $x = a$ | 公因式可约去，约完后分母不再为零 |
 | 分子和分母都有零点 $a$，但**分子重数 $<$ 分母重数** | 垂直渐近线 $x = a$ | 约掉一部分后分母仍有零点 |
 
-#### 📌 一句话记忆法
+#### 一句话记忆法
 
 > **"能约干净 → 空洞；约不干净 → 渐近线"**
 
-#### 💥 对比示例
+#### 对比示例
 
 **例 A（空洞）：**
 
@@ -923,11 +923,11 @@ $$
 
 ---
 
-### 🚫 陷阱二：多项式端行为 vs 有理函数端行为搞混
+### 陷阱二：多项式端行为 vs 有理函数端行为搞混
 
 两者都用首项判断远端趋势。多项式可写成 $p(x)/1$。一般有理函数要同时保留分子与分母的首项。
 
-#### ✅ 多项式端行为：只看**首项**
+#### 多项式端行为：只看**首项**
 
 $$
 p(x) = a_n x^n + a_{n-1} x^{n-1} + \cdots + a_0 \;\approx\; a_n x^n \quad \text{当 } |x| \to \infty
@@ -940,7 +940,7 @@ $$
 | **偶** | 两头都 $\to +\infty$ | 两头都 $\to -\infty$ |
 | **奇** | 左 $\to -\infty$，右 $\to +\infty$ | 左 $\to +\infty$，右 $\to -\infty$ |
 
-#### ✅ 有理函数端行为：比较**分子 vs 分母的次数**
+#### 有理函数端行为：比较**分子 vs 分母的次数**
 
 $$
 r(x) = \frac{p(x)}{q(x)}
@@ -960,16 +960,16 @@ $$
 
 | 函数 | 类型 | 分析 |
 |:----:|:----:|:----:|
-| $f(x) = -3x^4 + 2x^2$ | ✅ 多项式 | $n=4$ 偶，$a_n=-3<0$ → 两头都 $\to -\infty$ |
-| $f(x) = \dfrac{-3x^4 + 2x^2}{x^2 + 1}$ | ✅ 有理函数 | $m=4, n=2, m > n$ → **没有**水平渐近线，端行为 $-3x^2$ 的形式 |
-| $f(x) = \dfrac{-3x^4 + 2x^2}{2x^4 - 5}$ | ✅ 有理函数 | $m=n=4$ → 水平渐近线 $y = \dfrac{-3}{2}$ |
-| $f(x) = \dfrac{2x}{x^2+1}$ | ✅ 有理函数 | $m=1 < n=2$ → 水平渐近线 $y = 0$ |
+| $f(x) = -3x^4 + 2x^2$ | 多项式 | $n=4$ 偶，$a_n=-3<0$ → 两头都 $\to -\infty$ |
+| $f(x) = \dfrac{-3x^4 + 2x^2}{x^2 + 1}$ | 有理函数 | $m=4, n=2, m > n$ → **没有**水平渐近线，端行为 $-3x^2$ 的形式 |
+| $f(x) = \dfrac{-3x^4 + 2x^2}{2x^4 - 5}$ | 有理函数 | $m=n=4$ → 水平渐近线 $y = \dfrac{-3}{2}$ |
+| $f(x) = \dfrac{2x}{x^2+1}$ | 有理函数 | $m=1 < n=2$ → 水平渐近线 $y = 0$ |
 
 ---
 
-### 🚫 陷阱三：奇函数 / 偶函数判断错误
+### 陷阱三：奇函数 / 偶函数判断错误
 
-#### ✅ 验算方法
+#### 验算方法
 
 **定义验证（最可靠的方法）：**
 
@@ -978,7 +978,7 @@ $$
 | **偶函数** | $f(-x) = f(x)$ | 关于 $y$ 轴对称 |
 | **奇函数** | $f(-x) = -f(x)$ | 关于原点对称 |
 
-#### 💥 常见误区
+#### 常见误区
 
 **误区 1：只看最高次项的次数**
 
@@ -1000,7 +1000,7 @@ $$
 
 反例：$f(x) = x^2$，$f(0)=0$，但它是**偶函数**！
 
-> ✅ **正确规则：** 奇函数**必须**满足 $f(0)=0$（如果 $0$ 在定义域内），但 $f(0)=0$ 并不能反推是奇函数。
+> **正确规则：** 奇函数**必须**满足 $f(0)=0$（如果 $0$ 在定义域内），但 $f(0)=0$ 并不能反推是奇函数。
 
 <a id="fix-1-08"></a>
 
@@ -1008,20 +1008,20 @@ $$
 
 例如 $x^4+0x^3+2x^2+0x+1$ 中，所有系数非零的项次数为 $4,2,0$，所以是偶函数。反之，$x^3+1$ 中常数项系数非零，不能忽略，因此既非奇也非偶。
 
-#### 📌 快速判断表
+#### 快速判断表
 
 | 函数 | 代入 $-x$ | $f(-x)=f(x)$? | $f(-x)=-f(x)$? | 结论 |
 |:----:|:---------:|:-------------:|:--------------:|:----:|
-| $f(x)=x^2$ | $(-x)^2=x^2$ | ✅ | ❌ | **偶** |
-| $f(x)=x^3$ | $(-x)^3=-x^3$ | ❌ | ✅ | **奇** |
-| $f(x)=x^3+x$ | $(-x)^3+(-x) = -x^3-x = -(x^3+x)$ | ❌ | ✅ | **奇** |
-| $f(x)=x^2+x$ | $(-x)^2+(-x)=x^2-x$ | ❌ | ❌ | **都不是** |
-| $f(x)=5$（常数） | $5$ | ✅ | ❌ | **偶**（$n=0$ 是偶次） |
-| $f(x)=0$ | $0$ | ✅ | ✅ | **既是奇也是偶** |
+| $f(x)=x^2$ | $(-x)^2=x^2$ | 是 | 否 | **偶** |
+| $f(x)=x^3$ | $(-x)^3=-x^3$ | 否 | 是 | **奇** |
+| $f(x)=x^3+x$ | $(-x)^3+(-x) = -x^3-x = -(x^3+x)$ | 否 | 是 | **奇** |
+| $f(x)=x^2+x$ | $(-x)^2+(-x)=x^2-x$ | 否 | | **都不是** |
+| $f(x)=5$（常数） | $5$ | 是 | 否 | **偶**（$n=0$ 是偶次） |
+| $f(x)=0$ | $0$ | 是 | | **既是奇也是偶** |
 
 ---
 
-### 📝 三个陷阱终极速查表
+### 三个陷阱终极速查表
 
 | # | 陷阱 | 一句话避坑 |
 |:---:|:----:|:----------:|

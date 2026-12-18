@@ -1,8 +1,8 @@
-# 📐 UNIT 3: Trigonometric and Polar Functions
+# UNIT 3: Trigonometric and Polar Functions
 
-- 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
+- 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 Star，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
-- This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
+- This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a Star on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 
 > **Multiple-choice weighting**　30%–35%  
 > **Suggested class periods**　35–50  
@@ -10,7 +10,7 @@
 
 ---
 
-## 🔹 TOPIC 3.1 — Periodic Phenomena
+## TOPIC 3.1 — Periodic Phenomena
 
 ### 3.1.1 Core Concept
 
@@ -39,7 +39,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 3.2 — Sine, Cosine, and Tangent
+## TOPIC 3.2 — Sine, Cosine, and Tangent
 
 ### 3.2.1 Unit Circle Definition
 
@@ -86,7 +86,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 3.3 — Sine and Cosine Function Values
+## TOPIC 3.3 — Sine and Cosine Function Values
 
 ### 3.3.1 Coordinates on a Circle
 
@@ -122,7 +122,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 3.4 — Sine and Cosine Function Graphs
+## TOPIC 3.4 — Sine and Cosine Function Graphs
 
 ### 3.4.1 Sine function $f(\theta) = \sin\theta$
 
@@ -161,7 +161,7 @@ Connect the five points smoothly for each curve and repeat by translating $2\pi$
 
 ---
 
-## 🔹 TOPIC 3.5 — Sinusoidal Functions
+## TOPIC 3.5 — Sinusoidal Functions
 
 ### 3.5.1 Definition
 
@@ -201,7 +201,7 @@ For $y = \sin\theta$ and $y = \cos\theta$, midline is $y = 0$.
 
 ---
 
-## 🔹 TOPIC 3.6 — Sinusoidal Function Transformations
+## TOPIC 3.6 — Sinusoidal Function Transformations
 
 ### 3.6.1 General Form (Standard Notation)
 
@@ -250,7 +250,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 3.7 — Sinusoidal Function Context and Data Modeling
+## TOPIC 3.7 — Sinusoidal Function Context and Data Modeling
 
 ### 3.7.1 Modeling Steps
 
@@ -296,7 +296,7 @@ The July maximum gives the equivalent form $T(t)=10\cos(\pi(t-6)/6)+20$.
 
 ---
 
-## 🔹 TOPIC 3.8 — The Tangent Function
+## TOPIC 3.8 — The Tangent Function
 
 ### 3.8.1 Definition
 
@@ -330,7 +330,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 3.9 — Inverse Trigonometric Functions
+## TOPIC 3.9 — Inverse Trigonometric Functions
 
 ### 3.9.1 Definition
 
@@ -378,7 +378,7 @@ Although $\sin(5\pi/6)=1/2$, $\arcsin(\sin(5\pi/6))=\pi/6$. Only $\pi/6$ lies in
 
 ---
 
-## 🔹 TOPIC 3.10 — Trigonometric Equations and Inequalities
+## TOPIC 3.10 — Trigonometric Equations and Inequalities
 
 ### 3.10.1 Solving Trigonometric Equations
 
@@ -442,7 +442,7 @@ Use the **unit circle** or **function graphs**.
 
 ---
 
-## 🔹 TOPIC 3.11 — The Secant, Cosecant, and Cotangent Functions
+## TOPIC 3.11 — The Secant, Cosecant, and Cotangent Functions
 
 ### 3.11.1 Definitions
 
@@ -480,7 +480,7 @@ The alternative $1/\tan\theta$ also requires $\cos\theta\ne0$. For example, $\co
 
 ---
 
-## 🔹 TOPIC 3.12 — Equivalent Representations of Trigonometric Functions
+## TOPIC 3.12 — Equivalent Representations of Trigonometric Functions
 
 ### 3.12.1 Pythagorean Identities
 
@@ -566,7 +566,7 @@ The first factor gives $0,\pi$. The second gives $\pi/3,5\pi/3$. Together the so
 
 ---
 
-## 🔹 TOPIC 3.13 — Trigonometry and Polar Coordinates
+## TOPIC 3.13 — Trigonometry and Polar Coordinates
 
 ### 3.13.1 Polar Coordinate System
 
@@ -631,7 +631,7 @@ Polar coordinates: $\left(2,\; \dfrac{\pi}{3}\right)$.
 
 ---
 
-## 🔹 TOPIC 3.14 — Polar Function Graphs
+## TOPIC 3.14 — Polar Function Graphs
 
 ### 3.14.1 Polar Function $r = f(\theta)$
 
@@ -677,7 +677,7 @@ From $r^2=2r\cos\theta$ we get $(x-1)^2+y^2=1$. Since $x=1+\cos(2\theta),y=\sin(
 
 ---
 
-## 🔹 TOPIC 3.15 — Rates of Change in Polar Functions
+## TOPIC 3.15 — Rates of Change in Polar Functions
 
 ### 3.15.1 Analyzing Radius Change and Distance from the Origin
 
@@ -731,7 +731,7 @@ The actual value is $r=2+3\sqrt2/2\approx4.121$. The graph of $r$ against $\thet
 
 ---
 
-## 📊 Unit 3 Quick Reference
+## Unit 3 Quick Reference
 
 ### Basic Definitions
 

@@ -1,10 +1,10 @@
-# 📊 AP Precalculus — 全部 TOPIC 汇总
-- 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
+# AP Precalculus — 全部 TOPIC 汇总
+- 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 Star，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
-- This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
+- This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a Star on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
-## 🧩 UNIT 1: Polynomial and Rational Functions
+## UNIT 1: Polynomial and Rational Functions
 > **Exam Weighting:** $30$–$40\%$
 
 | # | TOPIC | 中文简述 |
@@ -26,7 +26,7 @@
 
 ---
 
-## 🧩 UNIT 2: Exponential and Logarithmic Functions
+## UNIT 2: Exponential and Logarithmic Functions
 > **Exam Weighting:** $25$–$40\%$
 
 | # | TOPIC | 中文简述 |
@@ -49,7 +49,7 @@
 
 ---
 
-## 🧩 UNIT 3: Trigonometric and Polar Functions
+## UNIT 3: Trigonometric and Polar Functions
 > **Exam Weighting:** $30$–$35\%$
 
 | # | TOPIC | 中文简述 |
@@ -72,8 +72,8 @@
 
 ---
 
-## 🧩 UNIT 4: Functions Involving Parameters, Vectors, and Matrices
-> **⚠️ Not assessed on the AP Exam**（选修/拓展内容）
+## UNIT 4: Functions Involving Parameters, Vectors, and Matrices
+> **Not assessed on the AP Exam**（选修/拓展内容）
 
 | # | TOPIC | 中文简述 |
 |---|-------|---------|
@@ -94,14 +94,14 @@
 
 ---
 
-## 📐 快速概览
+## 快速概览
 
 | Unit | 名称 | 考试占比 | 话题数 |
 |:----:|------|:--------:|:------:|
 | **1** | Polynomial & Rational Functions | $30$–$40\%$ | $14$ |
 | **2** | Exponential & Logarithmic Functions | $25$–$40\%$ | $15$ |
 | **3** | Trigonometric & Polar Functions | $30$–$35\%$ | $15$ |
-| **4** | Parameters, Vectors & Matrices | ❌ 不考 | $14$ |
+| **4** | Parameters, Vectors & Matrices | 不考 | $14$ |
 | | **总计** | | **$58$ 个 TOPIC** |
 
 > **核心（AP Exam 考纲）**：Unit 1–3，共 $44$ 个 TOPIC  

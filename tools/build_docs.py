@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 FIGURES = ROOT / "figures"
 
-# "# 📐 UNIT 1: Polynomial and Rational Functions" / "# 📦 UNIT 4: ..."
+# "# UNIT 1: Polynomial and Rational Functions" / "# UNIT 4: ..."
 UNIT_RE = re.compile(r"^#\s+.*?UNIT\s+(?P<number>\d+)\s*[:：]\s*(?P<title>.+?)\s*$")
 HEADING_RE = re.compile(r"^(?P<hashes>#{1,6})\s+(?P<text>.*)$")
 SOURCE_RE = re.compile(r"^PART(?P<number>\d+)_(?P<language>cn|en)\.md$")

@@ -1,14 +1,14 @@
-# 📦 UNIT 4: Functions Involving Parameters, Vectors, and Matrices
+# UNIT 4: Functions Involving Parameters, Vectors, and Matrices
 
-- 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
+- 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 Star，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
-- This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
+- This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a Star on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 
-> **⚠️ Important Note**: Unit 4 consists of **Additional Topics Available to Schools**, and is **NOT assessed on the AP Exam**. Schools may decide whether to teach it based on local requirements.
+> **Important Note**: Unit 4 consists of **Additional Topics Available to Schools**, and is **NOT assessed on the AP Exam**. Schools may decide whether to teach it based on local requirements.
 
 ---
 
-## 🔹 TOPIC 4.1 — Parametric Functions
+## TOPIC 4.1 — Parametric Functions
 
 ### 4.1.1 Core Concept
 
@@ -41,7 +41,7 @@ $$
 - The domain is often restricted, resulting in start and end points on the graph
 - The graph of a parametric function **may fail the vertical line test**, yet it is still a function (because each $t$ uniquely determines an $(x,y)$ pair)
 
-### 4.1.4 📌 Example
+### 4.1.4 Example
 
 > **Example**: Given $f(t) = (t^2,\; t+1)$, $t \in [0, 3]$
 >
@@ -56,7 +56,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 4.2 — Parametric Functions Modeling Planar Motion
+## TOPIC 4.2 — Parametric Functions Modeling Planar Motion
 
 ### 4.2.1 Core Concept
 
@@ -78,7 +78,7 @@ $$
 | $x$-intercept(s) | Solve $y(t)=0$ for $t$, then substitute into $x(t)$ to get the $x$-coordinate |
 | $y$-intercept(s) | Solve $x(t)=0$ for $t$, then substitute into $y(t)$ to get the $y$-coordinate |
 
-### 4.2.3 📌 Example
+### 4.2.3 Example
 
 <a id="fix-4-02"></a>
 
@@ -91,7 +91,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 4.3 — Parametric Functions and Rates of Change
+## TOPIC 4.3 — Parametric Functions and Rates of Change
 
 ### 4.3.1 Direction of Motion Analysis
 
@@ -134,7 +134,7 @@ The same planar curve can be traversed in different directions and at different 
 
 Even a single parametrization can visit the same point twice in opposite directions. For $(x(t),y(t))=(t^2,0)$, times $-1$ and 1 both give $(1,0)$. Near $-1$ the horizontal coordinate decreases as time increases, so the particle moves left. Near 1 it moves right.
 
-### 4.3.4 📌 Example
+### 4.3.4 Example
 
 > **Example**: $f(t) = (t,\; t^2)$, $t \in [0, 2]$
 >
@@ -146,7 +146,7 @@ Even a single parametrization can visit the same point twice in opposite directi
 
 ---
 
-## 🔹 TOPIC 4.4 — Parametrically Defined Circles and Lines
+## TOPIC 4.4 — Parametrically Defined Circles and Lines
 
 ### 4.4.1 Unit Circle (Counterclockwise)
 
@@ -186,7 +186,7 @@ $$
 
 where $v_x$ and $v_y$ are the rates of change of $x$ and $y$ with respect to $t$.
 
-### 4.4.4 📌 Example
+### 4.4.4 Example
 
 > **Example**: Write the parametric equation of a circle centered at $(2, -1)$ with radius $3$.
 >
@@ -202,7 +202,7 @@ where $v_x$ and $v_y$ are the rates of change of $x$ and $y$ with respect to $t$
 
 ---
 
-## 🔹 TOPIC 4.5 — Implicitly Defined Functions
+## TOPIC 4.5 — Implicitly Defined Functions
 
 ### 4.5.1 Core Concept
 
@@ -234,7 +234,7 @@ Choose two distinct points on the same branch. If $\Delta x\ne0$, the ratio $\De
 
 **Counterexample.** On $y=x^2$, the points $(-h,h^2)$ and $(h,h^2)$ have equal heights for any $h>0$, however small. The secant is horizontal, but the intervening point $(0,0)$ lies below it. Exchange the coordinates for a vertical secant example.
 
-### 4.5.4 📌 Example
+### 4.5.4 Example
 
 > **Example**: $x^2 + y^2 = 25$
 >
@@ -246,7 +246,7 @@ Choose two distinct points on the same branch. If $\Delta x\ne0$, the ratio $\De
 
 ---
 
-## 🔹 TOPIC 4.6 — Conic Sections
+## TOPIC 4.6 — Conic Sections
 
 ### 4.6.1 Parabola
 
@@ -309,7 +309,7 @@ $$
 
 *Asymptotes*: $y - k = \pm\frac{a}{b}(x - h)$
 
-### 4.6.4 📌 Example
+### 4.6.4 Example
 
 > **Example**: Identify the graph of $\frac{(x-1)^2}{4} + \frac{(y+2)^2}{9} = 1$.
 >
@@ -321,7 +321,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 4.7 — Parametrization of Implicitly Defined Functions
+## TOPIC 4.7 — Parametrization of Implicitly Defined Functions
 
 ### 4.7.1 Core Idea
 
@@ -355,7 +355,7 @@ $$
 (x(t), y(t)) = (h + a\sec t,\; k + b\tan t), \quad 0 \leq t \leq 2\pi,\; t \neq \frac{\pi}{2}, \frac{3\pi}{2}
 $$
 
-> ⚠️ Note: $\sec t$ and $\tan t$ are undefined at $t = \frac{\pi}{2}$ and $t = \frac{3\pi}{2}$; these points must be excluded.
+> Note: $\sec t$ and $\tan t$ are undefined at $t = \frac{\pi}{2}$ and $t = \frac{3\pi}{2}$; these points must be excluded.
 
 **Hyperbola** (opening up and down, center $(h,k)$, $a>0, b>0$):
 
@@ -369,7 +369,7 @@ $$
 
 Substitution gives $\frac{(y-k)^2}{a^2}-\frac{(x-h)^2}{b^2}=\sec^2t-\tan^2t=1$. For $a=2,b=3$, the times $t=0,\pi$ yield the vertices $(h,k+2)$ and $(h,k-2)$, respectively.
 
-### 4.7.4 📌 Example
+### 4.7.4 Example
 
 > **Example**: Parametrize $y = x^2$, $x \in [-2, 2]$
 >
@@ -385,7 +385,7 @@ Substitution gives $\frac{(y-k)^2}{a^2}-\frac{(x-h)^2}{b^2}=\sec^2t-\tan^2t=1$. 
 
 ---
 
-## 🔹 TOPIC 4.8 — Vectors
+## TOPIC 4.8 — Vectors
 
 ### 4.8.1 Vector Definition
 
@@ -466,7 +466,7 @@ where $\hat{i} = \langle 1, 0 \rangle$, $\hat{j} = \langle 0, 1 \rangle$.
 
 Triangles formed by vector addition can be solved using the **Law of Sines** and the **Law of Cosines**.
 
-### 4.8.9 📌 Example
+### 4.8.9 Example
 
 <a id="fix-4-10"></a>
 
@@ -492,9 +492,9 @@ Triangles formed by vector addition can be solved using the **Law of Sines** and
 
 ---
 
-## 🔹 TOPIC 4.9 — Vector-Valued Functions
+## TOPIC 4.9 — Vector-Valued Functions
 
-> 💡 This section involves the concept of rates of change. The rigorous definition of the **velocity vector** requires derivatives from calculus; here we introduce its meaning intuitively.
+> This section involves the concept of rates of change. The rigorous definition of the **velocity vector** requires derivatives from calculus; here we introduce its meaning intuitively.
 
 ### 4.9.1 Position Vector
 
@@ -529,7 +529,7 @@ $$
 \text{speed} = |\vec{v}(t)| = \sqrt{(\text{horizontal rate of change})^2 + (\text{vertical rate of change})^2}
 $$
 
-### 4.9.3 📌 Example
+### 4.9.3 Example
 
 <a id="fix-4-11"></a>
 
@@ -543,7 +543,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 4.10 — Matrices
+## TOPIC 4.10 — Matrices
 
 ### 4.10.1 Matrix Definition
 
@@ -565,7 +565,7 @@ $$
 
 That is, $c_{ij}$ is the dot product of the $i$-th row of $A$ and the $j$-th column of $B$.
 
-### 4.10.3 📌 Example
+### 4.10.3 Example
 
 > **Example**: $A = \begin{bmatrix} 1 & 2 \\ 3 & 4 \end{bmatrix}$, $B = \begin{bmatrix} 5 & 6 \\ 7 & 8 \end{bmatrix}$
 >
@@ -579,7 +579,7 @@ That is, $c_{ij}$ is the dot product of the $i$-th row of $A$ and the $j$-th col
 
 ---
 
-## 🔹 TOPIC 4.11 — The Inverse and Determinant of a Matrix
+## TOPIC 4.11 — The Inverse and Determinant of a Matrix
 
 ### 4.11.1 Identity Matrix
 
@@ -633,7 +633,7 @@ $$
 A \text{ is invertible} \iff \det(A) \neq 0
 $$
 
-### 4.11.7 📌 Example
+### 4.11.7 Example
 
 > **Example**: $A = \begin{bmatrix} 2 & 3 \\ 1 & 4 \end{bmatrix}$
 >
@@ -645,7 +645,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 4.12 — Linear Transformations and Matrices
+## TOPIC 4.12 — Linear Transformations and Matrices
 
 ### 4.12.1 Definition of a Linear Transformation
 
@@ -675,7 +675,7 @@ Conversely, every $2 \times 2$ matrix $A$ defines a linear transformation.
 
 If $A$ is a $2 \times 2$ transformation matrix and $V$ is a $2 \times n$ matrix of input vectors (i.e., $n$ input vectors arranged in $2$ rows), then $AV$ is a $2 \times n$ matrix of output vectors.
 
-### 4.12.5 📌 Example
+### 4.12.5 Example
 
 > **Example**: $A = \begin{bmatrix} 2 & 0 \\ 0 & 3 \end{bmatrix}$, $\vec{v} = \begin{bmatrix} 1 \\ 2 \end{bmatrix}$
 >
@@ -687,7 +687,7 @@ If $A$ is a $2 \times 2$ transformation matrix and $V$ is a $2 \times n$ matrix 
 
 ---
 
-## 🔹 TOPIC 4.13 — Matrices as Functions
+## TOPIC 4.13 — Matrices as Functions
 
 ### 4.13.1 Association Between Transformations and Matrices
 
@@ -739,7 +739,7 @@ $$
 
 satisfying $L^{-1}(L(\vec{v})) = \vec{v}$.
 
-### 4.13.7 📌 Example
+### 4.13.7 Example
 
 > **Example**: The rotation matrix for $90^\circ$:
 >
@@ -757,7 +757,7 @@ satisfying $L^{-1}(L(\vec{v})) = \vec{v}$.
 
 ---
 
-## 🔹 TOPIC 4.14 — Matrices Modeling Contexts
+## TOPIC 4.14 — Matrices Modeling Contexts
 
 ### 4.14.1 State Transition Model
 
@@ -803,7 +803,7 @@ $$
 \vec{s}_{-n} = M^{-n}\vec{s}_0
 $$
 
-### 4.14.5 📌 Example
+### 4.14.5 Example
 
 <a id="fix-4-18"></a>
 
@@ -854,7 +854,7 @@ $$
 
 ---
 
-## 📊 Unit 4 Quick Reference
+## Unit 4 Quick Reference
 
 | Topic | Name | Core Concept | Periods |
 |:-----:|------|:------------:|:-------:|
@@ -876,4 +876,4 @@ $$
 
 ---
 
-> 🎯 Although **Unit 4** is not assessed on the AP Exam, it serves as a crucial bridge to **college-level linear algebra** and **multivariable calculus**! Mastering the foundations of parametrization, vectors, and matrices will lay a solid groundwork for future studies.
+> Although **Unit 4** is not assessed on the AP Exam, it serves as a crucial bridge to **college-level linear algebra** and **multivariable calculus**! Mastering the foundations of parametrization, vectors, and matrices will lay a solid groundwork for future studies.

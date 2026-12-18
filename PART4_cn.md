@@ -1,14 +1,14 @@
-# 📦 UNIT 4: Functions Involving Parameters, Vectors, and Matrices
+# UNIT 4: Functions Involving Parameters, Vectors, and Matrices
 
-- 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
+- 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 Star，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
-- This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
+- This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a Star on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 
-> **⚠️ 重要提示**：Unit 4 为**拓展内容**（Additional Topics Available to Schools），**不纳入 AP 考试范围**，由学校根据当地要求自行决定是否教授。
+> **重要提示**：Unit 4 为**拓展内容**（Additional Topics Available to Schools），**不纳入 AP 考试范围**，由学校根据当地要求自行决定是否教授。
 
 ---
 
-## 🔹 TOPIC 4.1 — Parametric Functions
+## TOPIC 4.1 — Parametric Functions
 
 ### 4.1.1 核心概念
 
@@ -41,7 +41,7 @@ $$
 - 定义域常被限制，导致图像有起点和终点
 - 参数函数的图像**可能不通过垂线检验**（vertical line test），但它仍然是一个函数（因为每个 $t$ 唯一确定一个 $(x,y)$）
 
-### 4.1.4 📌 示例
+### 4.1.4 示例
 
 > **例**：给定 $f(t) = (t^2,\; t+1)$，$t \in [0, 3]$
 >
@@ -56,7 +56,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 4.2 — Parametric Functions Modeling Planar Motion
+## TOPIC 4.2 — Parametric Functions Modeling Planar Motion
 
 ### 4.2.1 核心概念
 
@@ -78,7 +78,7 @@ $$
 | $x$ 截距 | 解 $y(t)=0$ 得 $t$，再代入 $x(t)$ 得 $x$ 坐标 |
 | $y$ 截距 | 解 $x(t)=0$ 得 $t$，再代入 $y(t)$ 得 $y$ 坐标 |
 
-### 4.2.3 📌 示例
+### 4.2.3 示例
 
 <a id="fix-4-02"></a>
 
@@ -91,7 +91,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 4.3 — Parametric Functions and Rates of Change
+## TOPIC 4.3 — Parametric Functions and Rates of Change
 
 ### 4.3.1 运动方向分析
 
@@ -134,7 +134,7 @@ $$
 
 即使参数式不变，粒子也可能经过同一点两次且方向不同。取 $(x(t),y(t))=(t^2,0)$。在 $t=-1$ 和 $t=1$，位置均为 $(1,0)$。在 $-1$ 附近，$t$ 增大时 $x$ 减小，粒子向左。在 1 附近，$x$ 增大，粒子向右。
 
-### 4.3.4 📌 示例
+### 4.3.4 示例
 
 > **例**：$f(t) = (t,\; t^2)$，$t \in [0, 2]$
 >
@@ -146,7 +146,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 4.4 — Parametrically Defined Circles and Lines
+## TOPIC 4.4 — Parametrically Defined Circles and Lines
 
 ### 4.4.1 单位圆（逆时针）
 
@@ -186,7 +186,7 @@ $$
 
 其中 $v_x$ 和 $v_y$ 是 $x$ 和 $y$ 关于 $t$ 的变化率。
 
-### 4.4.4 📌 示例
+### 4.4.4 示例
 
 > **例**：写出圆心在 $(2, -1)$、半径为 $3$ 的圆的参数方程。
 >
@@ -202,7 +202,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 4.5 — Implicitly Defined Functions
+## TOPIC 4.5 — Implicitly Defined Functions
 
 ### 4.5.1 核心概念
 
@@ -234,7 +234,7 @@ $$
 
 **反例**　$y=x^2$ 上的 $(-h,h^2)$ 与 $(h,h^2)$ 等高，$h>0$ 可任意小。割线水平，但中间的 $(0,0)$ 更低。交换两坐标可得到竖直割线的反例。
 
-### 4.5.4 📌 示例
+### 4.5.4 示例
 
 > **例**：$x^2 + y^2 = 25$
 >
@@ -246,7 +246,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 4.6 — Conic Sections
+## TOPIC 4.6 — Conic Sections
 
 ### 4.6.1 抛物线（Parabola）
 
@@ -309,7 +309,7 @@ $$
 
 *渐近线*：$y - k = \pm\frac{a}{b}(x - h)$
 
-### 4.6.4 📌 示例
+### 4.6.4 示例
 
 > **例**：判断 $\frac{(x-1)^2}{4} + \frac{(y+2)^2}{9} = 1$ 的图形。
 >
@@ -321,7 +321,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 4.7 — Parametrization of Implicitly Defined Functions
+## TOPIC 4.7 — Parametrization of Implicitly Defined Functions
 
 ### 4.7.1 核心思想
 
@@ -355,7 +355,7 @@ $$
 (x(t), y(t)) = (h + a\sec t,\; k + b\tan t), \quad 0 \leq t \leq 2\pi,\; t \neq \frac{\pi}{2}, \frac{3\pi}{2}
 $$
 
-> ⚠️ 注意：$\sec t$ 和 $\tan t$ 在 $t = \frac{\pi}{2}$ 和 $t = \frac{3\pi}{2}$ 处无定义，需排除这些点。
+> 注意：$\sec t$ 和 $\tan t$ 在 $t = \frac{\pi}{2}$ 和 $t = \frac{3\pi}{2}$ 处无定义，需排除这些点。
 
 **双曲线**（上下开口，中心 $(h,k)$，$a>0, b>0$）：
 
@@ -369,7 +369,7 @@ $$
 
 代回原方程，$\frac{(y-k)^2}{a^2}-\frac{(x-h)^2}{b^2}=\sec^2t-\tan^2t=1$。再取 $a=2,b=3$，在 $t=0,\pi$ 分别得到 $(h,k+2)$ 与 $(h,k-2)$，正好是上下两个顶点。
 
-### 4.7.4 📌 示例
+### 4.7.4 示例
 
 > **例**：参数化 $y = x^2$，$x \in [-2, 2]$
 >
@@ -385,7 +385,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 4.8 — Vectors
+## TOPIC 4.8 — Vectors
 
 ### 4.8.1 向量定义
 
@@ -466,7 +466,7 @@ $$
 
 向量加法形成的三角形可用**正弦定理**和**余弦定理**求解。
 
-### 4.8.9 📌 示例
+### 4.8.9 示例
 
 <a id="fix-4-10"></a>
 
@@ -492,9 +492,9 @@ $$
 
 ---
 
-## 🔹 TOPIC 4.9 — Vector-Valued Functions
+## TOPIC 4.9 — Vector-Valued Functions
 
-> 💡 本部分涉及变化率的概念。**速度向量**的严格定义需要微积分中的导数；此处以直观方式介绍其含义。
+> 本部分涉及变化率的概念。**速度向量**的严格定义需要微积分中的导数；此处以直观方式介绍其含义。
 
 ### 4.9.1 位置向量
 
@@ -529,7 +529,7 @@ $$
 \text{speed} = |\vec{v}(t)| = \sqrt{\text{(水平变化率)}^2 + \text{(垂直变化率)}^2}
 $$
 
-### 4.9.3 📌 示例
+### 4.9.3 示例
 
 <a id="fix-4-11"></a>
 
@@ -543,7 +543,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 4.10 — Matrices
+## TOPIC 4.10 — Matrices
 
 ### 4.10.1 矩阵定义
 
@@ -565,7 +565,7 @@ $$
 
 即 $c_{ij}$ 是 $A$ 的第 $i$ 行与 $B$ 的第 $j$ 列的点积。
 
-### 4.10.3 📌 示例
+### 4.10.3 示例
 
 > **例**：$A = \begin{bmatrix} 1 & 2 \\ 3 & 4 \end{bmatrix}$，$B = \begin{bmatrix} 5 & 6 \\ 7 & 8 \end{bmatrix}$
 >
@@ -579,7 +579,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 4.11 — The Inverse and Determinant of a Matrix
+## TOPIC 4.11 — The Inverse and Determinant of a Matrix
 
 ### 4.11.1 单位矩阵（Identity Matrix）
 
@@ -633,7 +633,7 @@ $$
 A \text{ 可逆} \iff \det(A) \neq 0
 $$
 
-### 4.11.7 📌 示例
+### 4.11.7 示例
 
 > **例**：$A = \begin{bmatrix} 2 & 3 \\ 1 & 4 \end{bmatrix}$
 >
@@ -645,7 +645,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 4.12 — Linear Transformations and Matrices
+## TOPIC 4.12 — Linear Transformations and Matrices
 
 ### 4.12.1 线性变换的定义
 
@@ -675,7 +675,7 @@ $$
 
 若 $A$ 是 $2 \times 2$ 变换矩阵，$V$ 是 $2 \times n$ 输入向量矩阵（即 $n$ 个输入向量排成 $2$ 行），则 $AV$ 是 $2 \times n$ 输出向量矩阵。
 
-### 4.12.5 📌 示例
+### 4.12.5 示例
 
 > **例**：$A = \begin{bmatrix} 2 & 0 \\ 0 & 3 \end{bmatrix}$，$\vec{v} = \begin{bmatrix} 1 \\ 2 \end{bmatrix}$
 >
@@ -687,7 +687,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 4.13 — Matrices as Functions
+## TOPIC 4.13 — Matrices as Functions
 
 ### 4.13.1 变换与矩阵的关联
 
@@ -739,7 +739,7 @@ $$
 
 满足 $L^{-1}(L(\vec{v})) = \vec{v}$。
 
-### 4.13.7 📌 示例
+### 4.13.7 示例
 
 > **例**：旋转 $90^\circ$ 的矩阵：
 >
@@ -757,7 +757,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 4.14 — Matrices Modeling Contexts
+## TOPIC 4.14 — Matrices Modeling Contexts
 
 ### 4.14.1 状态转移模型
 
@@ -803,7 +803,7 @@ $$
 \vec{s}_{-n} = M^{-n}\vec{s}_0
 $$
 
-### 4.14.5 📌 示例
+### 4.14.5 示例
 
 <a id="fix-4-18"></a>
 
@@ -854,7 +854,7 @@ $$
 
 ---
 
-## 📊 Unit 4 核心公式速览
+## Unit 4 核心公式速览
 
 | Topic | 名称 | 核心概念 | 课时 |
 |:-----:|------|---------|:----:|
@@ -874,4 +874,4 @@ $$
 | **4.14** | 矩阵建模情境 | 转移矩阵、稳态 | 3 |
 | | **总计** | | **30 课时** |
 
-> 🎯 **Unit 4** 虽然不纳入 AP 考试，但它是衔接**大学线性代数**和**多元微积分**的重要桥梁！掌握好参数化、向量和矩阵的基础，将为后续学习打下坚实基础。
+> **Unit 4** 虽然不纳入 AP 考试，但它是衔接**大学线性代数**和**多元微积分**的重要桥梁！掌握好参数化、向量和矩阵的基础，将为后续学习打下坚实基础。

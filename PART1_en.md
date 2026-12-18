@@ -1,8 +1,8 @@
-# 📐 UNIT 1: Polynomial and Rational Functions
+# UNIT 1: Polynomial and Rational Functions
 
-- 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
+- 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 Star，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
-- This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
+- This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a Star on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 
 > **Multiple-choice weighting**　30%–40%  
 > **Suggested class periods**　30–40, Topics 1.1–1.14  
@@ -12,7 +12,7 @@
 
 <a id="fix-1-01"></a>
 
-## 🔹 TOPIC 1.1 — Change in Tandem
+## TOPIC 1.1 — Change in Tandem
 
 ### 1.1.1 What Is a Function?
 
@@ -99,7 +99,7 @@ First mark $(0,2),(3,8),(5,8),(8,0)$. For constant-rate filling, draw a line seg
 
 ---
 
-## 🔹 TOPIC 1.2 — Rates of Change
+## TOPIC 1.2 — Rates of Change
 
 ### 1.2.1 Average Rate of Change
 
@@ -159,7 +159,7 @@ If only the **average** rate of change over the entire interval is known, its si
 
 ---
 
-## 🔹 TOPIC 1.3 — Rates of Change in Linear and Quadratic Functions
+## TOPIC 1.3 — Rates of Change in Linear and Quadratic Functions
 
 ### 1.3.1 Rates of Change of Linear Functions
 
@@ -215,7 +215,7 @@ The average rate of change on the closed interval $[a, b]$ equals the slope of t
 
 ---
 
-## 🔹 TOPIC 1.4 — Polynomial Functions and Rates of Change
+## TOPIC 1.4 — Polynomial Functions and Rates of Change
 
 ### 1.4.1 Definition of a Polynomial
 
@@ -277,7 +277,7 @@ For example, $y=x^3$ changes from concave down to concave up across the origin, 
 
 ---
 
-## 🔹 TOPIC 1.5 — Polynomial Functions and Complex Zeros
+## TOPIC 1.5 — Polynomial Functions and Complex Zeros
 
 ### 1.5.1 Zeros and Factors
 
@@ -380,7 +380,7 @@ For $p(x) = a_n x^n$, if $n$ is odd, the function is odd.
 
 ---
 
-## 🔹 TOPIC 1.6 — Polynomial Functions and End Behavior
+## TOPIC 1.6 — Polynomial Functions and End Behavior
 
 ### 1.6.1 Limit Language for End Behavior
 
@@ -427,7 +427,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 1.7 — Rational Functions and End Behavior
+## TOPIC 1.7 — Rational Functions and End Behavior
 
 ### 1.7.1 Definition of a Rational Function
 
@@ -505,7 +505,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 1.8 — Rational Functions and Zeros
+## TOPIC 1.8 — Rational Functions and Zeros
 
 ### 1.8.1 Zeros of a Rational Function
 
@@ -539,7 +539,7 @@ Procedure: find all points where $r(x) = 0$ or $r(x)$ is undefined (the denomina
 
 ---
 
-## 🔹 TOPIC 1.9 — Rational Functions and Vertical Asymptotes
+## TOPIC 1.9 — Rational Functions and Vertical Asymptotes
 
 ### 1.9.1 Identifying Vertical Asymptotes
 
@@ -577,7 +577,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 1.10 — Rational Functions and Holes
+## TOPIC 1.10 — Rational Functions and Holes
 
 ### 1.10.1 Identifying Holes
 
@@ -623,7 +623,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 1.11 — Equivalent Representations of Polynomial and Rational Expressions
+## TOPIC 1.11 — Equivalent Representations of Polynomial and Rational Expressions
 
 ### 1.11.1 Uses of Different Forms
 
@@ -671,7 +671,7 @@ The remainder 7 has degree less than that of the divisor, so the division ends. 
 
 ---
 
-## 🔹 TOPIC 1.12 — Transformations of Functions
+## TOPIC 1.12 — Transformations of Functions
 
 ### 1.12.1 Additive Transformations — Translations
 
@@ -743,7 +743,7 @@ Use this to transform the domain and the range separately. If $f(x)=\sqrt x$, th
 
 ---
 
-## 🔹 TOPIC 1.13 — Function Model Selection and Assumption Articulation
+## TOPIC 1.13 — Function Model Selection and Assumption Articulation
 
 ### 1.13.1 Choosing Among Function Types
 
@@ -785,7 +785,7 @@ When constructing a function model, consider:
 
 ---
 
-## 🔹 TOPIC 1.14 — Function Model Construction and Application
+## TOPIC 1.14 — Function Model Construction and Application
 
 ### 1.14.1 Methods for Constructing a Function Model
 
@@ -842,7 +842,7 @@ A completed model can be used to:
 
 ---
 
-## 📊 Unit 1 Quick Reference
+## Unit 1 Quick Reference
 
 <a id="fix-1-23"></a>
 
@@ -865,15 +865,15 @@ A completed model can be used to:
 
 ---
 
-## ⚠️ Unit 1 Common Mistakes (Self-Study Pitfalls)
+## Unit 1 Common Mistakes (Self-Study Pitfalls)
 
 ---
 
-### 🚫 Pitfall 1: Confusing Holes with Vertical Asymptotes
+### Pitfall 1: Confusing Holes with Vertical Asymptotes
 
 This is the classic source of confusion with rational functions.
 
-#### ✅ Correct Rule
+#### Correct Rule
 
 The key is whether the common factor between the numerator and denominator **cancels completely**.
 
@@ -883,11 +883,11 @@ The key is whether the common factor between the numerator and denominator **can
 | Both numerator and denominator have a zero at $a$, and **multiplicity in numerator $\ge$ multiplicity in denominator** | Hole at $x = a$ | Common factor cancels; denominator no longer zero |
 | Both have a zero at $a$, but **multiplicity in numerator $<$ multiplicity in denominator** | Vertical asymptote $x = a$ | After cancellation, denominator still has a zero |
 
-#### 📌 One-sentence reminder
+#### One-sentence reminder
 
 > **"Cancel completely → hole; cannot cancel completely → asymptote"**
 
-#### 💥 Comparative Examples
+#### Comparative Examples
 
 **Example A (Hole):**
 
@@ -921,11 +921,11 @@ One $(x-1)$ cancels but denominator still has a zero → $x = 1$ is still a **ve
 
 ---
 
-### 🚫 Pitfall 2: Mixing Up End Behavior of Polynomials vs Rational Functions
+### Pitfall 2: Mixing Up End Behavior of Polynomials vs Rational Functions
 
 Both use leading terms to determine end behavior. A polynomial is the special case $p(x)/1$. For a general rational function, keep the leading terms of both the numerator and the denominator.
 
-#### ✅ Polynomial End Behavior: Look Only at the Leading Term
+#### Polynomial End Behavior: Look Only at the Leading Term
 
 $$
 p(x) = a_n x^n + a_{n-1} x^{n-1} + \cdots + a_0 \;\approx\; a_n x^n \quad \text{as } |x| \to \infty
@@ -938,7 +938,7 @@ Use the table for nonconstant polynomials of degree $n\ge1$ on the real line. A 
 | **Even** | both ends $\to +\infty$ | both ends $\to -\infty$ |
 | **Odd** | left $\to -\infty$, right $\to +\infty$ | left $\to +\infty$, right $\to -\infty$ |
 
-#### ✅ Rational Function End Behavior: Compare Degrees of Numerator and Denominator
+#### Rational Function End Behavior: Compare Degrees of Numerator and Denominator
 
 $$
 r(x) = \frac{p(x)}{q(x)}, \quad \deg(p)=m,\; \deg(q)=n
@@ -956,16 +956,16 @@ $$
 
 | Function | Type | Analysis |
 |:--------:|:----:|:---------:|
-| $f(x) = -3x^4 + 2x^2$ | ✅ Polynomial | $n=4$ even, $a_n=-3<0$ → both ends $\to -\infty$ |
-| $f(x) = \dfrac{-3x^4 + 2x^2}{x^2 + 1}$ | ✅ Rational | $m=4, n=2, m>n$ → no horizontal asymptote; end behavior like $-3x^2$ |
-| $f(x) = \dfrac{-3x^4 + 2x^2}{2x^4 - 5}$ | ✅ Rational | $m=n=4$ → horizontal asymptote $y = \dfrac{-3}{2}$ |
-| $f(x) = \dfrac{2x}{x^2+1}$ | ✅ Rational | $m=1 < n=2$ → horizontal asymptote $y = 0$ |
+| $f(x) = -3x^4 + 2x^2$ | Polynomial | $n=4$ even, $a_n=-3<0$ → both ends $\to -\infty$ |
+| $f(x) = \dfrac{-3x^4 + 2x^2}{x^2 + 1}$ | Rational | $m=4, n=2, m>n$ → no horizontal asymptote; end behavior like $-3x^2$ |
+| $f(x) = \dfrac{-3x^4 + 2x^2}{2x^4 - 5}$ | Rational | $m=n=4$ → horizontal asymptote $y = \dfrac{-3}{2}$ |
+| $f(x) = \dfrac{2x}{x^2+1}$ | Rational | $m=1 < n=2$ → horizontal asymptote $y = 0$ |
 
 ---
 
-### 🚫 Pitfall 3: Incorrectly Identifying Even / Odd Functions
+### Pitfall 3: Incorrectly Identifying Even / Odd Functions
 
-#### ✅ The Reliable Method
+#### The Reliable Method
 
 Use the definitions directly (most reliable):
 
@@ -974,7 +974,7 @@ Use the definitions directly (most reliable):
 | **Even** | $f(-x) = f(x)$ | Symmetric about the $y$-axis |
 | **Odd** | $f(-x) = -f(x)$ | Symmetric about the origin |
 
-#### 💥 Common Misconceptions
+#### Common Misconceptions
 
 **Misconception 1: Look only at the highest-degree term.**
 
@@ -995,7 +995,7 @@ This is neither $p(x)$ nor $-p(x)=-x^3-x^2$ → **neither even nor odd**.
 
 Counterexample: $f(x) = x^2$, $f(0)=0$ but it is **even**!
 
-> ✅ **Correct rule:** An odd function **must** satisfy $f(0)=0$ (if $0$ is in the domain), but $f(0)=0$ does **not** guarantee oddness.
+> **Correct rule:** An odd function **must** satisfy $f(0)=0$ (if $0$ is in the domain), but $f(0)=0$ does **not** guarantee oddness.
 
 <a id="fix-1-08"></a>
 
@@ -1003,20 +1003,20 @@ Counterexample: $f(x) = x^2$, $f(0)=0$ but it is **even**!
 
 In $x^4+0x^3+2x^2+0x+1$, the terms with nonzero coefficients have degrees $4,2,0$, so the polynomial is even. In $x^3+1$, the constant term has a nonzero coefficient. Its degree is zero, so the polynomial is neither odd nor even.
 
-#### 📌 Quick Reference Table
+#### Quick Reference Table
 
 | Function | Substitute $-x$ | $f(-x)=f(x)$? | $f(-x)=-f(x)$? | Conclusion |
 |:--------:|:---------------:|:-------------:|:--------------:|:----------:|
-| $f(x)=x^2$ | $(-x)^2=x^2$ | ✅ | ❌ | **Even** |
-| $f(x)=x^3$ | $(-x)^3=-x^3$ | ❌ | ✅ | **Odd** |
-| $f(x)=x^3+x$ | $(-x)^3+(-x) = -x^3-x = -(x^3+x)$ | ❌ | ✅ | **Odd** |
-| $f(x)=x^2+x$ | $(-x)^2+(-x)=x^2-x$ | ❌ | ❌ | **Neither** |
-| $f(x)=5$ (constant) | $5$ | ✅ | ❌ | **Even** (degree 0 is even) |
-| $f(x)=0$ | $0$ | ✅ | ✅ | **Both even and odd** |
+| $f(x)=x^2$ | $(-x)^2=x^2$ | Yes | No | **Even** |
+| $f(x)=x^3$ | $(-x)^3=-x^3$ | No | Yes | **Odd** |
+| $f(x)=x^3+x$ | $(-x)^3+(-x) = -x^3-x = -(x^3+x)$ | No | Yes | **Odd** |
+| $f(x)=x^2+x$ | $(-x)^2+(-x)=x^2-x$ | No | | **Neither** |
+| $f(x)=5$ (constant) | $5$ | Yes | No | **Even** (degree 0 is even) |
+| $f(x)=0$ | $0$ | Yes | | **Both even and odd** |
 
 ---
 
-### 📝 Ultimate One-Line Summary of the Three Pitfalls
+### Ultimate One-Line Summary of the Three Pitfalls
 
 | # | Pitfall | One-Sentence Reminder |
 |:---:|:-------:|:---------------------:|

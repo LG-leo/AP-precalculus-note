@@ -131,5 +131,5 @@ AP Precalculus 的内容跨度很大：从函数变化率、多项式与有理�
 
 ---
 
-*如果这套笔记帮到了你，欢迎在 [GitHub](https://github.com/LG-leo/AP-precalculus-note) 上点一个 ⭐ ——
+*如果这套笔记帮到了你，欢迎在 [GitHub](https://github.com/LG-leo/AP-precalculus-note) 上点一个 Star ——
 这是让更多 AP Precalculus 学生找到它的最直接方式。*

@@ -1,8 +1,8 @@
-# 📐 UNIT 3: Trigonometric and Polar Functions
+# UNIT 3: Trigonometric and Polar Functions
 
-- 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
+- 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 Star，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
-- This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
+- This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a Star on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 
 > **选择题权重**　30%–35%  
 > **建议课时**　35–50 课时  
@@ -10,7 +10,7 @@
 
 ---
 
-## 🔹 TOPIC 3.1 — Periodic Phenomena
+## TOPIC 3.1 — Periodic Phenomena
 
 ### 3.1.1 核心概念
 
@@ -39,7 +39,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 3.2 — Sine, Cosine, and Tangent
+## TOPIC 3.2 — Sine, Cosine, and Tangent
 
 ### 3.2.1 单位圆定义
 
@@ -86,7 +86,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 3.3 — Sine and Cosine Function Values
+## TOPIC 3.3 — Sine and Cosine Function Values
 
 ### 3.3.1 圆上的坐标
 
@@ -122,7 +122,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 3.4 — Sine and Cosine Function Graphs
+## TOPIC 3.4 — Sine and Cosine Function Graphs
 
 ### 3.4.1 正弦函数 $f(\theta) = \sin\theta$
 
@@ -161,7 +161,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 3.5 — Sinusoidal Functions
+## TOPIC 3.5 — Sinusoidal Functions
 
 ### 3.5.1 定义
 
@@ -201,7 +201,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 3.6 — Sinusoidal Function Transformations
+## TOPIC 3.6 — Sinusoidal Function Transformations
 
 ### 3.6.1 一般形式（标准写法）
 
@@ -250,7 +250,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 3.7 — Sinusoidal Function Context and Data Modeling
+## TOPIC 3.7 — Sinusoidal Function Context and Data Modeling
 
 ### 3.7.1 建模步骤
 
@@ -294,7 +294,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 3.8 — The Tangent Function
+## TOPIC 3.8 — The Tangent Function
 
 ### 3.8.1 定义
 
@@ -328,7 +328,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 3.9 — Inverse Trigonometric Functions
+## TOPIC 3.9 — Inverse Trigonometric Functions
 
 ### 3.9.1 定义
 
@@ -378,7 +378,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 3.10 — Trigonometric Equations and Inequalities
+## TOPIC 3.10 — Trigonometric Equations and Inequalities
 
 ### 3.10.1 求解三角方程
 
@@ -442,7 +442,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 3.11 — The Secant, Cosecant, and Cotangent Functions
+## TOPIC 3.11 — The Secant, Cosecant, and Cotangent Functions
 
 ### 3.11.1 定义
 
@@ -480,7 +480,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 3.12 — Equivalent Representations of Trigonometric Functions
+## TOPIC 3.12 — Equivalent Representations of Trigonometric Functions
 
 ### 3.12.1 毕达哥拉斯恒等式（Pythagorean Identity）
 
@@ -566,7 +566,7 @@ $\sin x=0$ 给出 $0,\pi$。$\cos x=1/2$ 给出 $\pi/3,5\pi/3$。合并得到 $0
 
 ---
 
-## 🔹 TOPIC 3.13 — Trigonometry and Polar Coordinates
+## TOPIC 3.13 — Trigonometry and Polar Coordinates
 
 ### 3.13.1 极坐标系
 
@@ -631,7 +631,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 3.14 — Polar Function Graphs
+## TOPIC 3.14 — Polar Function Graphs
 
 ### 3.14.1 极函数 $r = f(\theta)$
 
@@ -677,7 +677,7 @@ $$
 
 ---
 
-## 🔹 TOPIC 3.15 — Rates of Change in Polar Functions
+## TOPIC 3.15 — Rates of Change in Polar Functions
 
 ### 3.15.1 极径变化与到原点的距离
 
@@ -731,7 +731,7 @@ $$
 
 ---
 
-## 📊 Unit 3 核心公式速览
+## Unit 3 核心公式速览
 
 ### 基本定义
 

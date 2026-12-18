@@ -1,10 +1,10 @@
-# 📊 AP Precalculus — Complete Topic Summary
-- 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
+# AP Precalculus — Complete Topic Summary
+- 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 Star，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
-- This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
+- This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a Star on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 ---
 
-## 🧩 UNIT 1: Polynomial and Rational Functions
+## UNIT 1: Polynomial and Rational Functions
 > **Exam Weighting:** $30$–$40\%$
 
 | # | TOPIC | Brief Description |
@@ -26,7 +26,7 @@
 
 ---
 
-## 🧩 UNIT 2: Exponential and Logarithmic Functions
+## UNIT 2: Exponential and Logarithmic Functions
 > **Exam Weighting:** $25$–$40\%$
 
 | # | TOPIC | Brief Description |
@@ -49,7 +49,7 @@
 
 ---
 
-## 🧩 UNIT 3: Trigonometric and Polar Functions
+## UNIT 3: Trigonometric and Polar Functions
 > **Exam Weighting:** $30$–$35\%$
 
 | # | TOPIC | Brief Description |
@@ -72,8 +72,8 @@
 
 ---
 
-## 🧩 UNIT 4: Functions Involving Parameters, Vectors, and Matrices
-> **⚠️ Not assessed on the AP Exam** (Optional / Enrichment)
+## UNIT 4: Functions Involving Parameters, Vectors, and Matrices
+> **Not assessed on the AP Exam** (Optional / Enrichment)
 
 | # | TOPIC | Brief Description |
 |---|-------|-------------------|
@@ -94,14 +94,14 @@
 
 ---
 
-## 📐 Quick Overview
+## Quick Overview
 
 | Unit | Name | Exam Weight | # of Topics |
 |:----:|------|:-----------:|:------------:|
 | **1** | Polynomial & Rational Functions | $30$–$40\%$ | $14$ |
 | **2** | Exponential & Logarithmic Functions | $25$–$40\%$ | $15$ |
 | **3** | Trigonometric & Polar Functions | $30$–$35\%$ | $15$ |
-| **4** | Parameters, Vectors & Matrices | ❌ Not tested | $14$ |
+| **4** | Parameters, Vectors & Matrices | Not tested | $14$ |
 | | **Total** | | **$58$ topics** |
 
 > **Core (AP Exam coverage):** Units 1–3, totaling $44$ topics  

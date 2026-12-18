@@ -1,8 +1,8 @@
-# 📐 UNIT 2: Exponential and Logarithmic Functions
+# UNIT 2: Exponential and Logarithmic Functions
 
-- 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 ⭐，这能帮助我持续产出更多免费的学习资源。
+- 这份笔记由 LG-leo 整理和维护。如果你觉得这份笔记对你有帮助，欢迎在 GitHub 上关注我或给我一个 Star，这能帮助我持续产出更多免费的学习资源。
 - 我的其他课程笔记：https://github.com/LG-leo?tab=repositories
-- This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a ⭐ on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
+- This note is maintained by LG-leo. If you find it helpful, feel free to follow me or leave a Star on GitHub. It helps me keep producing more free study resources. Check out my other notes: https://github.com/LG-leo?tab=repositories
 
 <a id="fix-2-01"></a>
 
@@ -12,9 +12,9 @@
 
 ---
 
-## 🔹 TOPIC 2.1 — Change in Arithmetic and Geometric Sequences
+## TOPIC 2.1 — Change in Arithmetic and Geometric Sequences
 
-### 2.1.1 📌 Core Concept
+### 2.1.1 Core Concept
 
 A **sequence** is a function from the natural numbers (usually starting at $0$ or $1$) to the real numbers, so its graph consists of **discrete points**, not a continuous curve.
 
@@ -22,7 +22,7 @@ A **sequence** is a function from the natural numbers (usually starting at $0$ o
 
 ---
 
-### 2.1.2 ➕ Arithmetic Sequence
+### 2.1.2 Arithmetic Sequence
 
 **Definition:** The difference between consecutive terms is constant (the **common difference** $d$). This represents a **constant rate of change**.
 
@@ -49,7 +49,7 @@ $$
 
 ---
 
-### 2.1.3 ✖️ Geometric Sequence
+### 2.1.3 Geometric Sequence
 
 **Definition:** The ratio between consecutive terms is constant (the **common ratio** $r$). This represents a **constant proportional change**.
 
@@ -76,7 +76,7 @@ $$
 
 ---
 
-### 2.1.4 📊 Key Comparison
+### 2.1.4 Key Comparison
 
 | Feature | Arithmetic Sequence | Geometric Sequence |
 |:-------:|:-------------------:|:-------------------:|
@@ -90,9 +90,9 @@ $$
 
 ---
 
-## 🔹 TOPIC 2.2 — Change in Linear and Exponential Functions
+## TOPIC 2.2 — Change in Linear and Exponential Functions
 
-### 2.2.1 📌 Core Concept
+### 2.2.1 Core Concept
 
 <a id="fix-2-03"></a>
 
@@ -100,7 +100,7 @@ An arithmetic sequence extends to a linear function. To use the same geometric f
 
 ---
 
-### 2.2.2 📏 Linear Function ← Arithmetic Sequence
+### 2.2.2 Linear Function ← Arithmetic Sequence
 
 Extend $a_n = a_0 + d \cdot n$ to all real $x$:
 
@@ -118,7 +118,7 @@ Here $m$ (slope) corresponds to the common difference $d$, and $b$ (intercept) c
 
 ---
 
-### 2.2.3 📈 Exponential Function ← Geometric Sequence
+### 2.2.3 Exponential Function ← Geometric Sequence
 
 For $r>0,\ r\ne1,\ g_0\ne0$, the sequence $g_n=g_0r^n$ extends to a nonconstant exponential function. Set $a=g_0$ and $b=r$ to get
 
@@ -136,7 +136,7 @@ Here $b$ (base) corresponds to the common ratio $r$, and $a$ (initial value) cor
 
 ---
 
-### 2.2.4 🔄 Linear vs. Exponential: Key Difference
+### 2.2.4 Linear vs. Exponential: Key Difference
 
 **Linear function:** Over equal-length input intervals, the output changes by a **constant amount** (addition).
 
@@ -155,9 +155,9 @@ Here $b$ (base) corresponds to the common ratio $r$, and $a$ (initial value) cor
 
 ---
 
-## 🔹 TOPIC 2.3 — Exponential Functions
+## TOPIC 2.3 — Exponential Functions
 
-### 2.3.1 📌 General Form
+### 2.3.1 General Form
 
 $$
 f(x) = a \cdot b^x
@@ -176,7 +176,7 @@ where:
 
 ---
 
-### 2.3.2 🌱 Exponential Growth vs. Decay (when $a > 0$)
+### 2.3.2 Exponential Growth vs. Decay (when $a > 0$)
 
 | Condition | Type | Graph features |
 |:---------:|:----:|:--------------:|
@@ -185,7 +185,7 @@ where:
 
 ---
 
-### 2.3.3 📊 Key Features
+### 2.3.3 Key Features
 
 1. **Constant factor property:** Over equal-length input intervals, outputs change by a constant factor.
 2. **Monotonicity:** An exponential function is either always increasing or always decreasing (when $a>0$).
@@ -218,11 +218,11 @@ Check the adjusted outputs $y-3$. They are $1,2,4,8$, with common ratio 2. The m
 
 ---
 
-## 🔹 TOPIC 2.4 — Exponential Function Manipulation
+## TOPIC 2.4 — Exponential Function Manipulation
 
-### 2.4.1 📌 Properties of Exponents
+### 2.4.1 Properties of Exponents
 
-#### 1️⃣ Product Property
+#### 1. Product Property
 
 $$
 b^m \cdot b^n = b^{m+n}
@@ -236,7 +236,7 @@ $$
 
 So $f(x) = b^{x+k}$ and $f(x) = (b^k) \cdot b^x$ are the same function.
 
-#### 2️⃣ Power Property
+#### 2. Power Property
 
 $$
 (b^m)^n = b^{mn}
@@ -250,13 +250,13 @@ $$
 
 Thus $f(x) = b^{cx}$ is the same as an exponential function with base $b^c$.
 
-#### 3️⃣ Negative Exponent Property
+#### 3. Negative Exponent Property
 
 $$
 b^{-n} = \frac{1}{b^n}
 $$
 
-#### 4️⃣ Fractional Exponent Property
+#### 4. Fractional Exponent Property
 
 $$
 b^{1/k} = \sqrt[k]{b}
@@ -282,9 +282,9 @@ So $b = 9$.
 
 ---
 
-## 🔹 TOPIC 2.5 — Exponential Function Context and Data Modeling
+## TOPIC 2.5 — Exponential Function Context and Data Modeling
 
-### 2.5.1 📌 Modeling with Exponentials
+### 2.5.1 Modeling with Exponentials
 
 Use an exponential model when a phenomenon changes by a **constant factor** over equal time intervals.
 
@@ -294,7 +294,7 @@ $$
 
 ---
 
-### 2.5.2 🔑 How to Build an Exponential Model
+### 2.5.2 How to Build an Exponential Model
 
 1. **From initial value and growth factor:** given $a$ and $b$
 2. **From two points:** solve a system of equations
@@ -314,7 +314,7 @@ Use the data in [2026 FRQ 2](https://apcentral.collegeboard.org/media/pdf/ap26-f
 
 ---
 
-### 2.5.4 🌐 The Natural Base $e$
+### 2.5.4 The Natural Base $e$
 
 $$
 e \approx 2.71828\ldots
@@ -330,7 +330,7 @@ For a positive initial value, the continuous rate $k>0$ gives growth and $k<0$ g
 
 ---
 
-### 2.5.5 📖 Percentage Change and Growth Factor
+### 2.5.5 Percentage Change and Growth Factor
 
 For $f(x) = a \cdot b^x$, the base $b$ is called the **growth factor**:
 
@@ -350,7 +350,7 @@ If it decays by $5\%$ per year → $r = -0.05$, $b = 0.95$, model: $P(t) = P_0 \
 
 ---
 
-### 2.5.6 🔄 Equivalent Forms in Context
+### 2.5.6 Equivalent Forms in Context
 
 If $d$ represents days, $f(d) = 2^d$ means **doubling every day**. An equivalent form:
 
@@ -362,9 +362,9 @@ shows that the output is multiplied by 128 each week.
 
 ---
 
-## 🔹 TOPIC 2.6 — Competing Function Model Validation
+## TOPIC 2.6 — Competing Function Model Validation
 
-### 2.6.1 📌 Comparing and Validating Models
+### 2.6.1 Comparing and Validating Models
 
 Fit competing models to the same observations. Compare the residual plots and check whether each model makes sense in context.
 
@@ -374,7 +374,7 @@ Fit competing models to the same observations. Compare the residual plots and ch
 
 ---
 
-### 2.6.2 📉 Residual Analysis
+### 2.6.2 Residual Analysis
 
 <a id="fix-2-08"></a>
 
@@ -384,7 +384,7 @@ If sales were 12 units and the forecast was 15, the residual is $-3$, an overest
 
 ---
 
-### 2.6.3 📋 Quick Decision Guide
+### 2.6.3 Quick Decision Guide
 
 - **Linear:** Output changes by a constant amount over equal input intervals.
 - **Exponential:** Output changes by a constant factor over equal input intervals.
@@ -409,9 +409,9 @@ The positive residuals at the ends and negative residuals in the middle reveal c
 
 ---
 
-## 🔹 TOPIC 2.7 — Composition of Functions
+## TOPIC 2.7 — Composition of Functions
 
-### 2.7.1 📌 Definition of Composition
+### 2.7.1 Definition of Composition
 
 If $f$ and $g$ are functions, the composition $f \circ g$ is defined by:
 
@@ -425,7 +425,7 @@ First apply $g$ to $x$, then apply $f$ to the result.
 
 ---
 
-### 2.7.2 ⚠️ Important Properties
+### 2.7.2 Important Properties
 
 **Composition is not commutative:**
 
@@ -441,7 +441,7 @@ $$
 
 ---
 
-### 2.7.3 🔄 Algebraic Composition
+### 2.7.3 Algebraic Composition
 
 If $f$ and $g$ have formulas, substitute $g(x)$ into every $x$ in $f$:
 
@@ -473,7 +473,7 @@ With a graph, locate the input on the horizontal axis, read its vertical coordin
 
 ---
 
-### 2.7.5 ✂️ Decomposing a Function
+### 2.7.5 Decomposing a Function
 
 A complex function can be written as a composition of simpler functions.
 
@@ -485,16 +485,16 @@ Then $h(x) = f(g(k(x)))$.
 
 ---
 
-### 2.7.6 📐 Transformations as Compositions
+### 2.7.6 Transformations as Compositions
 
 - Horizontal/vertical shifts: compose with $g(x) = x + k$
 - Horizontal/vertical dilations: compose with $g(x) = kx$
 
 ---
 
-## 🔹 TOPIC 2.8 — Inverse Functions
+## TOPIC 2.8 — Inverse Functions
 
-### 2.8.1 📌 Definition of Inverse
+### 2.8.1 Definition of Inverse
 
 A function $f$ is **invertible** on a given domain if each output corresponds to exactly one input (i.e., it is one-to-one; passes the horizontal line test).
 
@@ -513,7 +513,7 @@ The inverse function $f^{-1}$ maps outputs back to inputs. If $f$ contains the o
 
 ---
 
-### 2.8.2 🔑 Key Properties
+### 2.8.2 Key Properties
 
 **Composition property:** A function and its inverse compose to the identity:
 
@@ -530,7 +530,7 @@ For example, $f(x)=2^x$ accepts $x=-1$, while its inverse $f^{-1}(y)=\log_2y$ ca
 
 ---
 
-### 2.8.3 📊 Three Ways to Find an Inverse
+### 2.8.3 Three Ways to Find an Inverse
 
 | Method | Operation |
 |:------:|:---------:|
@@ -549,7 +549,7 @@ Check: $f(f^{-1}(x)) = 2\left(\frac{x-3}{2}\right) + 3 = x - 3 + 3 = x$ ✓
 
 ---
 
-### 2.8.4 ⚠️ Notes
+### 2.8.4 Notes
 
 <a id="fix-2-12"></a>
 
@@ -558,9 +558,9 @@ Check: $f(f^{-1}(x)) = 2\left(\frac{x-3}{2}\right) + 3 = x - 3 + 3 = x$ ✓
 
 ---
 
-## 🔹 TOPIC 2.9 — Logarithmic Expressions
+## TOPIC 2.9 — Logarithmic Expressions
 
-### 2.9.1 📌 Definition of Logarithm
+### 2.9.1 Definition of Logarithm
 
 $$
 \log_b c = a \quad \iff \quad b^a = c
@@ -577,14 +577,14 @@ Here:
 
 ---
 
-### 2.9.2 📋 Common Logarithms
+### 2.9.2 Common Logarithms
 
 - The common logarithm $\log x=\log_{10}x$ uses base 10.
 - The natural logarithm $\ln x=\log_e x$ uses base $e$.
 
 ---
 
-### 2.9.3 📊 Logarithmic Scale
+### 2.9.3 Logarithmic Scale
 
 On a logarithmic scale, each unit represents a **multiplicative change** in the base.
 
@@ -604,9 +604,9 @@ i.e., $1, 10, 100, 1000, \dots$
 
 ---
 
-## 🔹 TOPIC 2.10 — Inverses of Exponential Functions
+## TOPIC 2.10 — Inverses of Exponential Functions
 
-### 2.10.1 📌 Logarithmic Function = Inverse of Exponential
+### 2.10.1 Logarithmic Function = Inverse of Exponential
 
 The exponential function $f(x) = b^x$ and the logarithmic function $g(x) = \log_b x$ are inverses of each other:
 
@@ -620,7 +620,7 @@ $$
 
 ---
 
-### 2.10.2 📐 General Form of a Logarithmic Function
+### 2.10.2 General Form of a Logarithmic Function
 
 $$
 f(x) = a \cdot \log_b x
@@ -630,7 +630,7 @@ where $b > 0$, $b \neq 1$, $a \neq 0$.
 
 ---
 
-### 2.10.3 🔄 Inverse Relationship in Changes
+### 2.10.3 Inverse Relationship in Changes
 
 <a id="fix-2-14"></a>
 
@@ -641,7 +641,7 @@ where $b > 0$, $b \neq 1$, $a \neq 0$.
 
 ---
 
-### 2.10.4 📊 Graphical Relationship
+### 2.10.4 Graphical Relationship
 
 The graphs of $g(x) = b^x$ and $f(x) = \log_b x$ are symmetric about the line $y = x$:
 
@@ -649,9 +649,9 @@ The graphs of $g(x) = b^x$ and $f(x) = \log_b x$ are symmetric about the line $y
 
 ---
 
-## 🔹 TOPIC 2.11 — Logarithmic Functions
+## TOPIC 2.11 — Logarithmic Functions
 
-### 2.11.1 📌 Key Features
+### 2.11.1 Key Features
 
 $$
 f(x) = a \cdot \log_b x
@@ -671,7 +671,7 @@ $$
 
 ---
 
-### 2.11.2 📐 End Behavior and Asymptotes (when $a > 0$)
+### 2.11.2 End Behavior and Asymptotes (when $a > 0$)
 
 Logarithmic functions have a **vertical asymptote** at $x = 0$:
 
@@ -685,23 +685,23 @@ $$
 
 ---
 
-### 2.11.3 🔄 How to Recognize a Logarithmic Function
+### 2.11.3 How to Recognize a Logarithmic Function
 
 If the additive transformation $g(x) = f(x + k)$ causes the input to change proportionally over equal output intervals, then $f$ is logarithmic.
 
 ---
 
-## 🔹 TOPIC 2.12 — Logarithmic Function Manipulation
+## TOPIC 2.12 — Logarithmic Function Manipulation
 
 <a id="fix-2-15"></a>
 
-### 2.12.1 📌 Three Core Properties of Logarithms
+### 2.12.1 Three Core Properties of Logarithms
 
 Use $b>0,b\ne1$. Splitting a product or quotient into separate logarithms requires both arguments to be positive. Check the domain before bringing down an exponent.
 
 **Keeping both roots.** For $x\ne0$, $\log_b(x^2)=2\log_b\lvert x\rvert$. For example, $\log_2(x^2)=4$ gives $x^2=16$, so $x=\pm4$. Replacing the left side by $2\log_2 x$ would lose the negative root.
 
-#### 1️⃣ Product Property (Product becomes Sum)
+#### 1. Product Property (Product becomes Sum)
 
 $$
 \log_b(xy) = \log_b x + \log_b y
@@ -713,7 +713,7 @@ $$
 \log_b(kx) = \log_b k + \log_b x = a + \log_b x \quad \text{where } a = \log_b k
 $$
 
-#### 2️⃣ Power Property (Exponent becomes Factor)
+#### 2. Power Property (Exponent becomes Factor)
 
 $$
 \log_b(x^n) = n \cdot \log_b x
@@ -725,7 +725,7 @@ $$
 \log_b(x^k) = k \cdot \log_b x
 $$
 
-#### 3️⃣ Change of Base Formula
+#### 3. Change of Base Formula
 
 $$
 \log_b x = \frac{\log_a x}{\log_a b}
@@ -737,7 +737,7 @@ where $a > 0$, $a \neq 1$.
 
 ---
 
-### 2.12.2 🌐 Natural Logarithm
+### 2.12.2 Natural Logarithm
 
 $$
 \ln x = \log_e x
@@ -759,9 +759,9 @@ Check: $9^4 = 6561$, $\log_3 6561 = 8$ (because $3^8 = 6561$) ✓
 
 ---
 
-## 🔹 TOPIC 2.13 — Exponential and Logarithmic Equations and Inequalities
+## TOPIC 2.13 — Exponential and Logarithmic Equations and Inequalities
 
-### 2.13.1 📌 Strategy for Solving Equations
+### 2.13.1 Strategy for Solving Equations
 
 Use properties of exponents, logarithms, and the **inverse relationship** between exponentials and logs:
 
@@ -771,7 +771,7 @@ $$
 
 ---
 
-### 2.13.2 🔑 Common Methods
+### 2.13.2 Common Methods
 
 **Method 1: Take a logarithm** — for exponential equations
 
@@ -787,7 +787,7 @@ $$
 
 ---
 
-### 2.13.3 ⚠️ Check for Extraneous Solutions
+### 2.13.3 Check for Extraneous Solutions
 
 After solving, always check that the solution satisfies the domain restrictions of the original equation (argument $>0$, base $>0$ and $\neq 1$).
 
@@ -825,11 +825,11 @@ Since $u = e^x > 0$, discard $u = -3$; then $e^x = 4$, so the only real solution
 
 ---
 
-### 2.13.4 📐 Solving Inequalities
+### 2.13.4 Solving Inequalities
 
 The key is to use the **monotonicity** of exponential and logarithmic functions, while respecting domain restrictions.
 
-#### 🔹 Exponential Inequalities
+#### Exponential Inequalities
 
 **Steps:**
 1. Express both sides with the same base, or take a logarithm.
@@ -857,7 +857,7 @@ $$
 
 Compute $\log_{0.5} 8 = \frac{\ln 8}{\ln 0.5} = \frac{\ln 8}{-\ln 2} = -3$, so $x \leq -3$.
 
-#### 🔹 Logarithmic Inequalities
+#### Logarithmic Inequalities
 
 <a id="fix-2-16"></a>
 
@@ -891,7 +891,7 @@ Intersect with domain $x > -2$: $-2 < x \leq 0$.
 
 ---
 
-### 2.13.5 📐 Inverse of Transformed Forms
+### 2.13.5 Inverse of Transformed Forms
 
 Inverse of a transformed exponential:
 
@@ -909,9 +909,9 @@ For $g(x)=a\log_b(x-h)+k$ the original domain is $x>h$. Its inverse $g^{-1}(x)=h
 
 ---
 
-## 🔹 TOPIC 2.14 — Logarithmic Function Context and Data Modeling
+## TOPIC 2.14 — Logarithmic Function Context and Data Modeling
 
-### 2.14.1 📌 Applications of Logarithmic Models
+### 2.14.1 Applications of Logarithmic Models
 
 As inverses of exponential functions, logarithms model situations where the **input changes proportionally** and the **output changes by equal amounts**.
 
@@ -923,7 +923,7 @@ As inverses of exponential functions, logarithms model situations where the **in
 
 ---
 
-### 2.14.2 📊 How to Build a Logarithmic Model
+### 2.14.2 How to Build a Logarithmic Model
 
 1. **From proportionality and zero point**
 2. **From two points:** solve a system of equations
@@ -932,7 +932,7 @@ As inverses of exponential functions, logarithms model situations where the **in
 
 ---
 
-### 2.14.3 🔑 Importance of Natural Logarithms in Modeling
+### 2.14.3 Importance of Natural Logarithms in Modeling
 
 $$
 \ln x = \log_e x
@@ -952,9 +952,9 @@ Using $(1,3)$ and $(4,7)$ in $y=a+b\log_2x$ with $x>0$ gives $3=a+b\log_21$ and 
 
 ---
 
-## 🔹 TOPIC 2.15 — Semi-log Plots
+## TOPIC 2.15 — Semi-log Plots
 
-### 2.15.1 📌 What is a Semi-log Plot?
+### 2.15.1 What is a Semi-log Plot?
 
 <a id="fix-2-19"></a>
 
@@ -964,7 +964,7 @@ In this course the horizontal axis stays linear and the **vertical axis** has a 
 
 ---
 
-### 2.15.2 🎯 Using Semi-log Plots to Identify Exponential Models
+### 2.15.2 Using Semi-log Plots to Identify Exponential Models
 
 <a id="fix-2-20"></a>
 
@@ -974,7 +974,7 @@ For $y=2^x+3$, $\log_n y=x\log_n2+\log_n(1+3/2^x)$. The final term approaches ze
 
 ---
 
-### 2.15.3 🔄 Linearization
+### 2.15.3 Linearization
 
 For $y=ab^x$, use $a>0,b>0,b\ne1$ and a vertical scale of base $n>1$.
 
@@ -1021,7 +1021,7 @@ The final coefficients are rounded. Use the exact expression when recovering the
 
 ---
 
-## 📊 Unit 2 Quick Reference
+## Unit 2 Quick Reference
 
 | Category | Formula |
 |:--------:|:-------:|
