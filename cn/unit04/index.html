@@ -1,0 +1,3620 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="一个参数函数将一个输入（参数 ）映射到一个输出有序对：">
+      
+      
+        <meta name="author" content="Leo Yang (LG-leo)">
+      
+      
+        <link rel="canonical" href="https://lg-leo.github.io/AP-precalculus-note/cn/unit04/">
+      
+      
+        <link rel="prev" href="../unit03/">
+      
+      
+        <link rel="next" href="../../en/unit01/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>第 4 单元：参数、向量与矩阵 - AP Precalculus Notes</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+  <meta name="keywords" content="AP Precalculus, AP Precalculus notes, AP Precalculus 笔记, AP 预备微积分, precalculus notes, unit 1 polynomial functions, unit 2 exponential logarithmic, unit 3 trigonometric polar, unit 4 parametric vectors matrices, free AP notes, College Board AP Precalculus">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AP Precalculus Notes">
+  <meta property="og:title" content="第 4 单元：参数、向量与矩阵（校选） · AP Precalculus Notes">
+  <meta property="og:description" content="一个参数函数将一个输入（参数 ）映射到一个输出有序对：">
+  <meta property="og:url" content="https://lg-leo.github.io/AP-precalculus-note/cn/unit04/">
+  <meta name="twitter:card" content="summary">
+  
+
+  <link rel="alternate" hreflang="zh-Hans" href="https://lg-leo.github.io/AP-precalculus-note/cn/unit04/">
+<link rel="alternate" hreflang="en" href="https://lg-leo.github.io/AP-precalculus-note/en/unit04/">
+<link rel="alternate" hreflang="x-default" href="https://lg-leo.github.io/AP-precalculus-note/en/unit04/">
+</head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#4-functions-involving-parameters-vectors-and-matrices" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="AP Precalculus Notes" class="md-header__button md-logo" aria-label="AP Precalculus Notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AP Precalculus Notes
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              第 4 单元：参数、向量与矩阵
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/LG-leo/AP-precalculus-note" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    LG-leo/AP-precalculus-note
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页 / Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../unit01/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  中文笔记 (Chinese)
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../en/unit01/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  English Notes
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="AP Precalculus Notes" class="md-nav__button md-logo" aria-label="AP Precalculus Notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    AP Precalculus Notes
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/LG-leo/AP-precalculus-note" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    LG-leo/AP-precalculus-note
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页 / Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    中文笔记 (Chinese)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    中文笔记 (Chinese)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unit01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 1 单元：多项式与有理函数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unit02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 2 单元：指数与对数函数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unit03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 3 单元：三角函数与极坐标
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 4 单元：参数、向量与矩阵（校选）
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 4 单元：参数、向量与矩阵（校选）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#topic-41-parametric-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.1 — Parametric Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.1 — Parametric Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#411" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.1 核心概念
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#412" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.2 数值表生成
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#413" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.3 定义域与图像
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#414" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.4 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-42-parametric-functions-modeling-planar-motion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.2 — Parametric Functions Modeling Planar Motion
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.2 — Parametric Functions Modeling Planar Motion">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#421" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2.1 核心概念
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#422" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2.2 关键特征
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#423" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2.3 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-43-parametric-functions-and-rates-of-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.3 — Parametric Functions and Rates of Change
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.3 — Parametric Functions and Rates of Change">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#431" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3.1 运动方向分析
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#432" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3.2 平均变化率
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#433" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3.3 同一曲线的不同参数化
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#434" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3.4 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-44-parametrically-defined-circles-and-lines" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.4 — Parametrically Defined Circles and Lines
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.4 — Parametrically Defined Circles and Lines">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#441" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4.1 单位圆（逆时针）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#442" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4.2 任意圆/椭圆（变换后）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#443" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4.3 线段的参数化
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#444" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4.4 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-45-implicitly-defined-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.5 — Implicitly Defined Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.5 — Implicitly Defined Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#451" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5.1 核心概念
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#452" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5.2 求解显式形式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#453" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5.3 协变分析
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#454" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5.4 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-46-conic-sections" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.6 — Conic Sections
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.6 — Conic Sections">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#461-parabola" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6.1 抛物线（Parabola）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#462-ellipse" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6.2 椭圆（Ellipse）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#463-hyperbola" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6.3 双曲线（Hyperbola）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#464" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6.4 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-47-parametrization-of-implicitly-defined-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.7 — Parametrization of Implicitly Defined Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.7 — Parametrization of Implicitly Defined Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#471" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.7.1 核心思想
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#472" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.7.2 显式函数的参数化
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#473" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.7.3 圆锥曲线的参数化
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#474" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.7.4 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-48-vectors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.8 — Vectors
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.8 — Vectors">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#481" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.1 向量定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#482-magnitude" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.2 模长（Magnitude）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#483" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.3 标量乘法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#484" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.4 向量加法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#485-dot-product" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.5 点积（Dot Product）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#486" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.6 单位向量
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#487" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.7 基向量表示
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#488" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.8 正弦与余弦定理
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#489" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.9 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-49-vector-valued-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.9 — Vector-Valued Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.9 — Vector-Valued Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#491" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.9.1 位置向量
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#492" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.9.2 速度向量
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#493" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.9.3 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-410-matrices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.10 — Matrices
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.10 — Matrices">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4101" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.10.1 矩阵定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4102" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.10.2 矩阵乘法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4103" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.10.3 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-411-the-inverse-and-determinant-of-a-matrix" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.11 — The Inverse and Determinant of a Matrix
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.11 — The Inverse and Determinant of a Matrix">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4111-identity-matrix" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.1 单位矩阵（Identity Matrix）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4112" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.2 逆矩阵
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4113-2-times-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.3 \(2 \times 2\) 矩阵的逆
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4114-determinant" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.4 行列式（Determinant）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4115" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.5 行列式的几何意义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4116" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.6 可逆条件
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4117" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.7 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-412-linear-transformations-and-matrices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.12 — Linear Transformations and Matrices
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.12 — Linear Transformations and Matrices">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4121" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.12.1 线性变换的定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4122" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.12.2 零向量性质
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4123" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.12.3 线性变换与矩阵的对应
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4124" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.12.4 批量变换
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4125" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.12.5 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-413-matrices-as-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.13 — Matrices as Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.13 — Matrices as Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4131" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.1 变换与矩阵的关联
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4132" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.2 旋转矩阵
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4133" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.3 单位向量的映射
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4134" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.4 行列式与区域伸缩
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4135" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.5 复合变换
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4136" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.6 逆变换
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4137" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.7 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-414-matrices-modeling-contexts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.14 — Matrices Modeling Contexts
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.14 — Matrices Modeling Contexts">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4141" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.14.1 状态转移模型
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4142" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.14.2 预测未来状态
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4143-steady-state" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.14.3 稳态（Steady State）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4144" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.14.4 预测过去状态
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4145" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.14.5 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unit-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Unit 4 核心公式速览
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    English Notes
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    English Notes
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../en/unit01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 1: Polynomial and Rational Functions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../en/unit02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 2: Exponential and Logarithmic Functions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../en/unit03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 3: Trigonometric and Polar Functions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../en/unit04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 4: Functions Involving Parameters, Vectors, and Matrices
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#topic-41-parametric-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.1 — Parametric Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.1 — Parametric Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#411" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.1 核心概念
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#412" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.2 数值表生成
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#413" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.3 定义域与图像
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#414" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1.4 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-42-parametric-functions-modeling-planar-motion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.2 — Parametric Functions Modeling Planar Motion
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.2 — Parametric Functions Modeling Planar Motion">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#421" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2.1 核心概念
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#422" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2.2 关键特征
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#423" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2.3 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-43-parametric-functions-and-rates-of-change" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.3 — Parametric Functions and Rates of Change
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.3 — Parametric Functions and Rates of Change">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#431" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3.1 运动方向分析
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#432" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3.2 平均变化率
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#433" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3.3 同一曲线的不同参数化
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#434" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3.4 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-44-parametrically-defined-circles-and-lines" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.4 — Parametrically Defined Circles and Lines
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.4 — Parametrically Defined Circles and Lines">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#441" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4.1 单位圆（逆时针）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#442" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4.2 任意圆/椭圆（变换后）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#443" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4.3 线段的参数化
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#444" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4.4 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-45-implicitly-defined-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.5 — Implicitly Defined Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.5 — Implicitly Defined Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#451" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5.1 核心概念
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#452" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5.2 求解显式形式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#453" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5.3 协变分析
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#454" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.5.4 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-46-conic-sections" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.6 — Conic Sections
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.6 — Conic Sections">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#461-parabola" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6.1 抛物线（Parabola）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#462-ellipse" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6.2 椭圆（Ellipse）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#463-hyperbola" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6.3 双曲线（Hyperbola）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#464" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.6.4 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-47-parametrization-of-implicitly-defined-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.7 — Parametrization of Implicitly Defined Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.7 — Parametrization of Implicitly Defined Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#471" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.7.1 核心思想
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#472" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.7.2 显式函数的参数化
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#473" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.7.3 圆锥曲线的参数化
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#474" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.7.4 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-48-vectors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.8 — Vectors
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.8 — Vectors">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#481" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.1 向量定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#482-magnitude" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.2 模长（Magnitude）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#483" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.3 标量乘法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#484" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.4 向量加法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#485-dot-product" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.5 点积（Dot Product）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#486" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.6 单位向量
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#487" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.7 基向量表示
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#488" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.8 正弦与余弦定理
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#489" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.8.9 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-49-vector-valued-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.9 — Vector-Valued Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.9 — Vector-Valued Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#491" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.9.1 位置向量
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#492" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.9.2 速度向量
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#493" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.9.3 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-410-matrices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.10 — Matrices
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.10 — Matrices">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4101" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.10.1 矩阵定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4102" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.10.2 矩阵乘法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4103" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.10.3 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-411-the-inverse-and-determinant-of-a-matrix" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.11 — The Inverse and Determinant of a Matrix
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.11 — The Inverse and Determinant of a Matrix">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4111-identity-matrix" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.1 单位矩阵（Identity Matrix）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4112" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.2 逆矩阵
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4113-2-times-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.3 \(2 \times 2\) 矩阵的逆
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4114-determinant" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.4 行列式（Determinant）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4115" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.5 行列式的几何意义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4116" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.6 可逆条件
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4117" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.11.7 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-412-linear-transformations-and-matrices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.12 — Linear Transformations and Matrices
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.12 — Linear Transformations and Matrices">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4121" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.12.1 线性变换的定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4122" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.12.2 零向量性质
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4123" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.12.3 线性变换与矩阵的对应
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4124" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.12.4 批量变换
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4125" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.12.5 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-413-matrices-as-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.13 — Matrices as Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.13 — Matrices as Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4131" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.1 变换与矩阵的关联
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4132" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.2 旋转矩阵
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4133" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.3 单位向量的映射
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4134" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.4 行列式与区域伸缩
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4135" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.5 复合变换
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4136" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.6 逆变换
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4137" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.13.7 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-414-matrices-modeling-contexts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 4.14 — Matrices Modeling Contexts
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 4.14 — Matrices Modeling Contexts">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#4141" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.14.1 状态转移模型
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4142" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.14.2 预测未来状态
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4143-steady-state" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.14.3 稳态（Steady State）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4144" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.14.4 预测过去状态
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4145" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.14.5 示例
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unit-4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Unit 4 核心公式速览
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="4-functions-involving-parameters-vectors-and-matrices">第 4 单元：参数、向量与矩阵（Functions Involving Parameters, Vectors, and Matrices）<a class="headerlink" href="#4-functions-involving-parameters-vectors-and-matrices" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>重要提示</strong>：Unit 4 为<strong>拓展内容</strong>（Additional Topics Available to Schools），<strong>不纳入 AP 考试范围</strong>，由学校根据当地要求自行决定是否教授。</p>
+</blockquote>
+<hr />
+<h2 id="topic-41-parametric-functions">TOPIC 4.1 — Parametric Functions<a class="headerlink" href="#topic-41-parametric-functions" title="Permanent link">&para;</a></h2>
+<h3 id="411">4.1.1 核心概念<a class="headerlink" href="#411" title="Permanent link">&para;</a></h3>
+<p>一个<strong>参数函数</strong>将一个输入（参数 <span class="arithmatex">\(t\)</span>）映射到一个输出有序对：</p>
+<div class="arithmatex">\[
+f(t) = (x(t),\; y(t))
+\]</div>
+<p><a id="fix-4-01"></a></p>
+<ul>
+<li><span class="arithmatex">\(x(t)\)</span> 和 <span class="arithmatex">\(y(t)\)</span> 是同一个参数 <span class="arithmatex">\(t\)</span> 的两个分量函数。<span class="arithmatex">\(t\)</span> 常表示时间。</li>
+<li>两个分量可以有关联。例如 <span class="arithmatex">\(x=t,\ y=2t\)</span> 始终满足 <span class="arithmatex">\(y=2x\)</span>。</li>
+<li>按 <span class="arithmatex">\(t\)</span> 增大的顺序描点并标方向。给出几个采样点时，点间的轨迹由参数式决定。</li>
+</ul>
+<h3 id="412">4.1.2 数值表生成<a class="headerlink" href="#412" title="Permanent link">&para;</a></h3>
+<p>给定参数值 <span class="arithmatex">\(t_i\)</span> 在定义域内，可生成数值表：</p>
+<div class="arithmatex">\[
+(x_i, y_i) = (x(t_i),\; y(t_i))
+\]</div>
+<h3 id="413">4.1.3 定义域与图像<a class="headerlink" href="#413" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\text{domain}(f) = \{t \in \mathbb{R} \mid t \text{ 有意义}\}
+\]</div>
+<ul>
+<li>定义域常被限制，导致图像有起点和终点</li>
+<li>参数函数的图像<strong>可能不通过垂线检验</strong>（vertical line test），但它仍然是一个函数（因为每个 <span class="arithmatex">\(t\)</span> 唯一确定一个 <span class="arithmatex">\((x,y)\)</span>）</li>
+</ul>
+<h3 id="414">4.1.4 示例<a class="headerlink" href="#414" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>例</strong>：给定 <span class="arithmatex">\(f(t) = (t^2,\; t+1)\)</span>，<span class="arithmatex">\(t \in [0, 3]\)</span></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><span class="arithmatex">\(t\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\((x(t), y(t))\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(0\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((0, 1)\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(1\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((1, 2)\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(2\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((4, 3)\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(3\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\((9, 4)\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>这些点按 <span class="arithmatex">\(t\)</span> 递增顺序描绘出一条抛物线弧。</p>
+</blockquote>
+<hr />
+<h2 id="topic-42-parametric-functions-modeling-planar-motion">TOPIC 4.2 — Parametric Functions Modeling Planar Motion<a class="headerlink" href="#topic-42-parametric-functions-modeling-planar-motion" title="Permanent link">&para;</a></h2>
+<h3 id="421">4.2.1 核心概念<a class="headerlink" href="#421" title="Permanent link">&para;</a></h3>
+<p>参数函数可用于建模<strong>粒子在平面上的运动</strong>：</p>
+<div class="arithmatex">\[
+f(t) = (x(t),\; y(t))
+\]</div>
+<ul>
+<li>图像表示粒子在时刻 <span class="arithmatex">\(t\)</span> 的<strong>位置</strong></li>
+<li><span class="arithmatex">\(x(t)\)</span>：水平位置分量；<span class="arithmatex">\(y(t)\)</span>：垂直位置分量</li>
+</ul>
+<h3 id="422">4.2.2 关键特征<a class="headerlink" href="#422" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>特征</th>
+<th>方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>水平极值</td>
+<td><span class="arithmatex">\(x(t)\)</span> 的最大/最小值</td>
+</tr>
+<tr>
+<td>垂直极值</td>
+<td><span class="arithmatex">\(y(t)\)</span> 的最大/最小值</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(x\)</span> 截距</td>
+<td>解 <span class="arithmatex">\(y(t)=0\)</span> 得 <span class="arithmatex">\(t\)</span>，再代入 <span class="arithmatex">\(x(t)\)</span> 得 <span class="arithmatex">\(x\)</span> 坐标</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(y\)</span> 截距</td>
+<td>解 <span class="arithmatex">\(x(t)=0\)</span> 得 <span class="arithmatex">\(t\)</span>，再代入 <span class="arithmatex">\(y(t)\)</span> 得 <span class="arithmatex">\(y\)</span> 坐标</td>
+</tr>
+</tbody>
+</table>
+<h3 id="423">4.2.3 示例<a class="headerlink" href="#423" title="Permanent link">&para;</a></h3>
+<p><a id="fix-4-02"></a></p>
+<blockquote>
+<p><strong>例</strong>：<span class="arithmatex">\(f(t) = (\cos t,\; \sin t)\)</span>，<span class="arithmatex">\(t \in [0, 2\pi]\)</span></p>
+<ul>
+<li><span class="arithmatex">\(x(t)\)</span> 在 <span class="arithmatex">\(t=0\)</span> 和 <span class="arithmatex">\(t=2\pi\)</span> 都取最大值 1，在 <span class="arithmatex">\(t=\pi\)</span> 取最小值 <span class="arithmatex">\(-1\)</span>。轨迹两次经过同一个最右点 <span class="arithmatex">\((1,0)\)</span>。</li>
+<li><span class="arithmatex">\(y(t)\)</span> 最大值 <span class="arithmatex">\(= 1\)</span>（<span class="arithmatex">\(t=\frac{\pi}{2}\)</span>），最小值 <span class="arithmatex">\(= -1\)</span>（<span class="arithmatex">\(t=\frac{3\pi}{2}\)</span>）</li>
+<li><span class="arithmatex">\(x\)</span> 截距：<span class="arithmatex">\(y(t)=0 \Rightarrow \sin t = 0 \Rightarrow t=0,\pi,2\pi\)</span>，代入得点 <span class="arithmatex">\((1,0)\)</span> 和 <span class="arithmatex">\((-1,0)\)</span></li>
+<li><span class="arithmatex">\(y\)</span> 截距：<span class="arithmatex">\(x(t)=0 \Rightarrow \cos t = 0 \Rightarrow t=\frac{\pi}{2},\frac{3\pi}{2}\)</span>，代入得点 <span class="arithmatex">\((0,1)\)</span> 和 <span class="arithmatex">\((0,-1)\)</span></li>
+</ul>
+</blockquote>
+<hr />
+<h2 id="topic-43-parametric-functions-and-rates-of-change">TOPIC 4.3 — Parametric Functions and Rates of Change<a class="headerlink" href="#topic-43-parametric-functions-and-rates-of-change" title="Permanent link">&para;</a></h2>
+<h3 id="431">4.3.1 运动方向分析<a class="headerlink" href="#431" title="Permanent link">&para;</a></h3>
+<p>随着参数 <span class="arithmatex">\(t\)</span> 增加，粒子的运动方向由 <span class="arithmatex">\(x(t)\)</span> 和 <span class="arithmatex">\(y(t)\)</span> 的单调性决定：</p>
+<div class="arithmatex">\[
+\begin{aligned}
+x(t) \text{ 随 } t \text{ 增大而增大} &amp;\Rightarrow \text{向右移动} \\
+x(t) \text{ 随 } t \text{ 增大而减小} &amp;\Rightarrow \text{向左移动} \\
+y(t) \text{ 随 } t \text{ 增大而增大} &amp;\Rightarrow \text{向上移动} \\
+y(t) \text{ 随 } t \text{ 增大而减小} &amp;\Rightarrow \text{向下移动}
+\end{aligned}
+\]</div>
+<h3 id="432">4.3.2 平均变化率<a class="headerlink" href="#432" title="Permanent link">&para;</a></h3>
+<p>在区间 <span class="arithmatex">\([t_1, t_2]\)</span> 上：</p>
+<div class="arithmatex">\[
+\text{AROC}_x = \frac{x(t_2) - x(t_1)}{t_2 - t_1}
+\]</div>
+<div class="arithmatex">\[
+\text{AROC}_y = \frac{y(t_2) - y(t_1)}{t_2 - t_1}
+\]</div>
+<p><a id="fix-4-03"></a></p>
+<p>当 <span class="arithmatex">\(\text{AROC}_x\ne0\)</span> 时，连接两个端点的<strong>割线斜率</strong>等于竖直平均变化率除以水平平均变化率。</p>
+<div class="arithmatex">\[
+\text{slope} = \frac{y(t_2) - y(t_1)}{x(t_2) - x(t_1)} = \frac{\text{AROC}_y}{\text{AROC}_x}
+\]</div>
+<h3 id="433">4.3.3 同一曲线的不同参数化<a class="headerlink" href="#433" title="Permanent link">&para;</a></h3>
+<p>同一条平面曲线可以用不同的参数函数以不同方向、不同速度遍历。</p>
+<p><a id="fix-4-04"></a></p>
+<p>即使参数式不变，粒子也可能经过同一点两次且方向不同。取 <span class="arithmatex">\((x(t),y(t))=(t^2,0)\)</span>。在 <span class="arithmatex">\(t=-1\)</span> 和 <span class="arithmatex">\(t=1\)</span>，位置均为 <span class="arithmatex">\((1,0)\)</span>。在 <span class="arithmatex">\(-1\)</span> 附近，<span class="arithmatex">\(t\)</span> 增大时 <span class="arithmatex">\(x\)</span> 减小，粒子向左。在 1 附近，<span class="arithmatex">\(x\)</span> 增大，粒子向右。</p>
+<h3 id="434">4.3.4 示例<a class="headerlink" href="#434" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>例</strong>：<span class="arithmatex">\(f(t) = (t,\; t^2)\)</span>，<span class="arithmatex">\(t \in [0, 2]\)</span></p>
+<p>在 <span class="arithmatex">\([0, 2]\)</span> 上：<span class="arithmatex">\(x(t)\)</span> 从 <span class="arithmatex">\(0\)</span> 增大到 <span class="arithmatex">\(2\)</span>（向右），<span class="arithmatex">\(y(t)\)</span> 从 <span class="arithmatex">\(0\)</span> 增大到 <span class="arithmatex">\(4\)</span>（向上），所以粒子向右上方运动。</p>
+<p>平均变化率：<span class="arithmatex">\(\text{AROC}_x = \frac{2-0}{2-0}=1\)</span>，<span class="arithmatex">\(\text{AROC}_y = \frac{4-0}{2-0}=2\)</span></p>
+<p>整段端点间的割线斜率为 <span class="arithmatex">\(2/1=2\)</span>。分别看 <span class="arithmatex">\([0,1]\)</span> 与 <span class="arithmatex">\([1,2]\)</span>，割线斜率为 1 和 3，因此不能把 2 当成沿途每一点的斜率。</p>
+</blockquote>
+<hr />
+<h2 id="topic-44-parametrically-defined-circles-and-lines">TOPIC 4.4 — Parametrically Defined Circles and Lines<a class="headerlink" href="#topic-44-parametrically-defined-circles-and-lines" title="Permanent link">&para;</a></h2>
+<h3 id="441">4.4.1 单位圆（逆时针）<a class="headerlink" href="#441" title="Permanent link">&para;</a></h3>
+<p>从点 <span class="arithmatex">\((1,0)\)</span> 开始，绕原点逆时针一周：</p>
+<div class="arithmatex">\[
+(x(t),\; y(t)) = (\cos t,\; \sin t), \quad 0 \leq t \leq 2\pi
+\]</div>
+<h3 id="442">4.4.2 任意圆/椭圆（变换后）<a class="headerlink" href="#442" title="Permanent link">&para;</a></h3>
+<p>通过变换可得到任意圆心、半径的圆或椭圆：</p>
+<div class="arithmatex">\[
+(x(t),\; y(t)) = (h + a\cos t,\; k + b\sin t)
+\]</div>
+<ul>
+<li><span class="arithmatex">\((h, k)\)</span>：中心</li>
+<li><span class="arithmatex">\(a &gt; 0\)</span>：水平方向半轴长度；<span class="arithmatex">\(b &gt; 0\)</span>：垂直方向半轴长度</li>
+<li>若 <span class="arithmatex">\(a = b\)</span> 则为圆；若 <span class="arithmatex">\(a \neq b\)</span> 则为椭圆</li>
+</ul>
+<h3 id="443">4.4.3 线段的参数化<a class="headerlink" href="#443" title="Permanent link">&para;</a></h3>
+<p>从点 <span class="arithmatex">\((x_1, y_1)\)</span> 到点 <span class="arithmatex">\((x_2, y_2)\)</span> 的线段：</p>
+<div class="arithmatex">\[
+(x(t),\; y(t)) = (x_1 + \Delta x \cdot t,\; y_1 + \Delta y \cdot t), \quad t \in [0,1]
+\]</div>
+<p>其中 <span class="arithmatex">\(\Delta x = x_2 - x_1\)</span>，<span class="arithmatex">\(\Delta y = y_2 - y_1\)</span>。</p>
+<p>更一般地：</p>
+<div class="arithmatex">\[
+(x(t),\; y(t)) = (x_1 + v_x t,\; y_1 + v_y t)
+\]</div>
+<p>其中 <span class="arithmatex">\(v_x\)</span> 和 <span class="arithmatex">\(v_y\)</span> 是 <span class="arithmatex">\(x\)</span> 和 <span class="arithmatex">\(y\)</span> 关于 <span class="arithmatex">\(t\)</span> 的变化率。</p>
+<h3 id="444">4.4.4 示例<a class="headerlink" href="#444" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>例</strong>：写出圆心在 <span class="arithmatex">\((2, -1)\)</span>、半径为 <span class="arithmatex">\(3\)</span> 的圆的参数方程。</p>
+<div class="arithmatex">\[
+(x(t), y(t)) = (2 + 3\cos t,\; -1 + 3\sin t), \quad 0 \leq t \leq 2\pi
+\]</div>
+<p><strong>例</strong>：从 <span class="arithmatex">\((1,2)\)</span> 到 <span class="arithmatex">\((5,6)\)</span> 的线段参数化。</p>
+<div class="arithmatex">\[
+(x(t), y(t)) = (1 + 4t,\; 2 + 4t), \quad 0 \leq t \leq 1
+\]</div>
+</blockquote>
+<hr />
+<h2 id="topic-45-implicitly-defined-functions">TOPIC 4.5 — Implicitly Defined Functions<a class="headerlink" href="#topic-45-implicitly-defined-functions" title="Permanent link">&para;</a></h2>
+<h3 id="451">4.5.1 核心概念<a class="headerlink" href="#451" title="Permanent link">&para;</a></h3>
+<p>一个涉及两个变量的方程可以隐式地定义一个或多个函数：</p>
+<div class="arithmatex">\[
+F(x, y) = 0
+\]</div>
+<h3 id="452">4.5.2 求解显式形式<a class="headerlink" href="#452" title="Permanent link">&para;</a></h3>
+<p>将方程解出其中一个变量，可以得到显式函数：</p>
+<div class="arithmatex">\[
+y = f(x) \quad \text{或} \quad x = g(y)
+\]</div>
+<p>解出的函数图像是原方程图像的一部分或全部。</p>
+<h3 id="453">4.5.3 协变分析<a class="headerlink" href="#453" title="Permanent link">&para;</a></h3>
+<p><a id="fix-4-05"></a></p>
+<p>在同一分支上选两个不同的点。若 <span class="arithmatex">\(\Delta x\ne0\)</span>，则 <span class="arithmatex">\(\Delta y/\Delta x\)</span> 是<strong>连接这两点的割线的斜率</strong>。</p>
+<ul>
+<li>在这两点之间，差商为正时两坐标同向变化，差商为负时两坐标反向变化。</li>
+<li>若 <span class="arithmatex">\(\Delta y=0,\ \Delta x\ne0\)</span>，割线水平。要断言整段图像水平，须验证这一段的 <span class="arithmatex">\(y\)</span> 恒定。</li>
+<li>若 <span class="arithmatex">\(\Delta x=0,\ \Delta y\ne0\)</span>，割线竖直，此时 <span class="arithmatex">\(\Delta y/\Delta x\)</span> 无定义。要断言整段图像竖直，须验证这一段的 <span class="arithmatex">\(x\)</span> 恒定。</li>
+</ul>
+<p><strong>反例</strong>　<span class="arithmatex">\(y=x^2\)</span> 上的 <span class="arithmatex">\((-h,h^2)\)</span> 与 <span class="arithmatex">\((h,h^2)\)</span> 等高，<span class="arithmatex">\(h&gt;0\)</span> 可任意小。割线水平，但中间的 <span class="arithmatex">\((0,0)\)</span> 更低。交换两坐标可得到竖直割线的反例。</p>
+<h3 id="454">4.5.4 示例<a class="headerlink" href="#454" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>例</strong>：<span class="arithmatex">\(x^2 + y^2 = 25\)</span></p>
+<p>解出 <span class="arithmatex">\(y\)</span>：<span class="arithmatex">\(y = \pm\sqrt{25 - x^2}\)</span>，定义域 <span class="arithmatex">\(x \in [-5, 5]\)</span></p>
+<p>这定义了<strong>两个</strong>函数（上半圆和下半圆）。</p>
+<p>在点 <span class="arithmatex">\((3,4)\)</span> 附近：<span class="arithmatex">\(x\)</span> 增加时 <span class="arithmatex">\(y\)</span> 减小（<span class="arithmatex">\(\frac{\Delta y}{\Delta x} &lt; 0\)</span>）。</p>
+</blockquote>
+<hr />
+<h2 id="topic-46-conic-sections">TOPIC 4.6 — Conic Sections<a class="headerlink" href="#topic-46-conic-sections" title="Permanent link">&para;</a></h2>
+<h3 id="461-parabola">4.6.1 抛物线（Parabola）<a class="headerlink" href="#461-parabola" title="Permanent link">&para;</a></h3>
+<p>顶点在 <span class="arithmatex">\((h, k)\)</span>，<span class="arithmatex">\(a \neq 0\)</span>：</p>
+<p><strong>开口向上/下</strong>：</p>
+<div class="arithmatex">\[
+y - k = a(x - h)^2
+\]</div>
+<ul>
+<li><span class="arithmatex">\(a &gt; 0\)</span>：开口向上</li>
+<li><span class="arithmatex">\(a &lt; 0\)</span>：开口向下</li>
+</ul>
+<p><strong>开口向左/右</strong>：</p>
+<div class="arithmatex">\[
+x - h = a(y - k)^2
+\]</div>
+<ul>
+<li><span class="arithmatex">\(a &gt; 0\)</span>：开口向右</li>
+<li><span class="arithmatex">\(a &lt; 0\)</span>：开口向左</li>
+</ul>
+<h3 id="462-ellipse">4.6.2 椭圆（Ellipse）<a class="headerlink" href="#462-ellipse" title="Permanent link">&para;</a></h3>
+<p>中心在 <span class="arithmatex">\((h, k)\)</span>，水平半径 <span class="arithmatex">\(a &gt; 0\)</span>，垂直半径 <span class="arithmatex">\(b &gt; 0\)</span>：</p>
+<div class="arithmatex">\[
+\frac{(x - h)^2}{a^2} + \frac{(y - k)^2}{b^2} = 1
+\]</div>
+<p><a id="fix-4-06"></a></p>
+<ul>
+<li>当 <span class="arithmatex">\(a=b&gt;0\)</span> 时得到圆。圆是两条半轴等长的椭圆特例。</li>
+<li><span class="arithmatex">\(a\)</span>：水平方向半轴长；<span class="arithmatex">\(b\)</span>：垂直方向半轴长</li>
+</ul>
+<h3 id="463-hyperbola">4.6.3 双曲线（Hyperbola）<a class="headerlink" href="#463-hyperbola" title="Permanent link">&para;</a></h3>
+<p>中心在 <span class="arithmatex">\((h, k)\)</span>，<span class="arithmatex">\(a &gt; 0\)</span>，<span class="arithmatex">\(b &gt; 0\)</span>：</p>
+<p><strong>左右开口</strong>：</p>
+<div class="arithmatex">\[
+\frac{(x - h)^2}{a^2} - \frac{(y - k)^2}{b^2} = 1
+\]</div>
+<ul>
+<li><span class="arithmatex">\(a\)</span>：实半轴长（从中心到顶点的距离）</li>
+<li><span class="arithmatex">\(b\)</span>：虚半轴长</li>
+</ul>
+<p><em>渐近线</em>：<span class="arithmatex">\(y - k = \pm\frac{b}{a}(x - h)\)</span></p>
+<p><strong>上下开口</strong>：</p>
+<div class="arithmatex">\[
+\frac{(y - k)^2}{a^2} - \frac{(x - h)^2}{b^2} = 1
+\]</div>
+<ul>
+<li><span class="arithmatex">\(a\)</span>：实半轴长（从中心到顶点的距离）</li>
+<li><span class="arithmatex">\(b\)</span>：虚半轴长</li>
+</ul>
+<p><em>渐近线</em>：<span class="arithmatex">\(y - k = \pm\frac{a}{b}(x - h)\)</span></p>
+<h3 id="464">4.6.4 示例<a class="headerlink" href="#464" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>例</strong>：判断 <span class="arithmatex">\(\frac{(x-1)^2}{4} + \frac{(y+2)^2}{9} = 1\)</span> 的图形。</p>
+<p>这是椭圆，中心 <span class="arithmatex">\((1,-2)\)</span>，<span class="arithmatex">\(a=2\)</span>（水平半径），<span class="arithmatex">\(b=3\)</span>（垂直半径）。</p>
+<p><strong>例</strong>：<span class="arithmatex">\(y - 3 = 2(x + 1)^2\)</span> 是什么？</p>
+<p>这是抛物线，顶点 <span class="arithmatex">\((-1, 3)\)</span>，开口向上。</p>
+</blockquote>
+<hr />
+<h2 id="topic-47-parametrization-of-implicitly-defined-functions">TOPIC 4.7 — Parametrization of Implicitly Defined Functions<a class="headerlink" href="#topic-47-parametrization-of-implicitly-defined-functions" title="Permanent link">&para;</a></h2>
+<h3 id="471">4.7.1 核心思想<a class="headerlink" href="#471" title="Permanent link">&para;</a></h3>
+<p>参数化 <span class="arithmatex">\((x(t), y(t))\)</span> 满足隐式方程：代入后方程对定义域内所有 <span class="arithmatex">\(t\)</span> 成立。</p>
+<h3 id="472">4.7.2 显式函数的参数化<a class="headerlink" href="#472" title="Permanent link">&para;</a></h3>
+<p>如果 <span class="arithmatex">\(y = f(x)\)</span>，可参数化为：</p>
+<div class="arithmatex">\[
+(x(t), y(t)) = (t,\; f(t))
+\]</div>
+<p>如果 <span class="arithmatex">\(f\)</span> 可逆，其反函数可参数化为：</p>
+<div class="arithmatex">\[
+(x(t), y(t)) = (f(t),\; t)
+\]</div>
+<h3 id="473">4.7.3 圆锥曲线的参数化<a class="headerlink" href="#473" title="Permanent link">&para;</a></h3>
+<p><strong>椭圆</strong>（中心 <span class="arithmatex">\((h,k)\)</span>，半径 <span class="arithmatex">\(a&gt;0, b&gt;0\)</span>）：</p>
+<div class="arithmatex">\[
+(x(t), y(t)) = (h + a\cos t,\; k + b\sin t), \quad 0 \leq t \leq 2\pi
+\]</div>
+<p><strong>双曲线</strong>（左右开口，中心 <span class="arithmatex">\((h,k)\)</span>，<span class="arithmatex">\(a&gt;0, b&gt;0\)</span>）：</p>
+<div class="arithmatex">\[
+(x(t), y(t)) = (h + a\sec t,\; k + b\tan t), \quad 0 \leq t \leq 2\pi,\; t \neq \frac{\pi}{2}, \frac{3\pi}{2}
+\]</div>
+<blockquote>
+<p>注意：<span class="arithmatex">\(\sec t\)</span> 和 <span class="arithmatex">\(\tan t\)</span> 在 <span class="arithmatex">\(t = \frac{\pi}{2}\)</span> 和 <span class="arithmatex">\(t = \frac{3\pi}{2}\)</span> 处无定义，需排除这些点。</p>
+</blockquote>
+<p><strong>双曲线</strong>（上下开口，中心 <span class="arithmatex">\((h,k)\)</span>，<span class="arithmatex">\(a&gt;0, b&gt;0\)</span>）：</p>
+<p><a id="fix-4-07"></a></p>
+<p>沿用 4.6 的记号，纵向实半轴长为 <span class="arithmatex">\(a\)</span>，横向虚半轴长为 <span class="arithmatex">\(b\)</span>。</p>
+<div class="arithmatex">\[
+(x(t),y(t))=(h+b\tan t,\ k+a\sec t),\quad 0\le t\le2\pi,\quad t\ne\pi/2,3\pi/2.
+\]</div>
+<p>代回原方程，<span class="arithmatex">\(\frac{(y-k)^2}{a^2}-\frac{(x-h)^2}{b^2}=\sec^2t-\tan^2t=1\)</span>。再取 <span class="arithmatex">\(a=2,b=3\)</span>，在 <span class="arithmatex">\(t=0,\pi\)</span> 分别得到 <span class="arithmatex">\((h,k+2)\)</span> 与 <span class="arithmatex">\((h,k-2)\)</span>，正好是上下两个顶点。</p>
+<h3 id="474">4.7.4 示例<a class="headerlink" href="#474" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>例</strong>：参数化 <span class="arithmatex">\(y = x^2\)</span>，<span class="arithmatex">\(x \in [-2, 2]\)</span></p>
+<div class="arithmatex">\[
+(x(t), y(t)) = (t,\; t^2), \quad -2 \leq t \leq 2
+\]</div>
+<p><strong>例</strong>：参数化 <span class="arithmatex">\(\frac{x^2}{9} + \frac{y^2}{4} = 1\)</span></p>
+<div class="arithmatex">\[
+(x(t), y(t)) = (3\cos t,\; 2\sin t), \quad 0 \leq t \leq 2\pi
+\]</div>
+</blockquote>
+<hr />
+<h2 id="topic-48-vectors">TOPIC 4.8 — Vectors<a class="headerlink" href="#topic-48-vectors" title="Permanent link">&para;</a></h2>
+<h3 id="481">4.8.1 向量定义<a class="headerlink" href="#481" title="Permanent link">&para;</a></h3>
+<p>向量是<strong>有向线段</strong>。在平面中：</p>
+<div class="arithmatex">\[
+\overrightarrow{P_1P_2} = \langle a, b \rangle
+\]</div>
+<p>其中 <span class="arithmatex">\(a = x_2 - x_1\)</span>，<span class="arithmatex">\(b = y_2 - y_1\)</span>。</p>
+<p><a id="fix-4-08"></a></p>
+<p><strong>从大小和方向求分量。</strong> 从正横轴逆时针量得方向角 <span class="arithmatex">\(\theta\)</span>。若长度为 <span class="arithmatex">\(L&gt;0\)</span>，向量为 <span class="arithmatex">\(\langle L\cos\theta,L\sin\theta\rangle\)</span>。例如长度为 6、方向角为 <span class="arithmatex">\(150^\circ\)</span> 的向量是 <span class="arithmatex">\(\langle-3\sqrt3,3\rangle\)</span>。它指向左上方，且 <span class="arithmatex">\(\sqrt{27+9}=6\)</span>。</p>
+<ul>
+<li><strong>起点</strong>（tail）：<span class="arithmatex">\(P_1\)</span>；<strong>终点</strong>（head）：<span class="arithmatex">\(P_2\)</span></li>
+<li><strong>零向量</strong>：<span class="arithmatex">\(\langle 0, 0 \rangle\)</span></li>
+</ul>
+<h3 id="482-magnitude">4.8.2 模长（Magnitude）<a class="headerlink" href="#482-magnitude" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+|\vec{v}| = \sqrt{a^2 + b^2}
+\]</div>
+<h3 id="483">4.8.3 标量乘法<a class="headerlink" href="#483" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+k \cdot \langle a, b \rangle = \langle ka, kb \rangle
+\]</div>
+<p>对非零向量，<span class="arithmatex">\(k&gt;0\)</span> 保持方向，<span class="arithmatex">\(k&lt;0\)</span> 反向。若 <span class="arithmatex">\(k=0\)</span> 或原向量为零，结果为零向量，方向未定义。</p>
+<h3 id="484">4.8.4 向量加法<a class="headerlink" href="#484" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\langle a_1, b_1 \rangle + \langle a_2, b_2 \rangle = \langle a_1 + a_2, \; b_1 + b_2 \rangle
+\]</div>
+<p>图形上：三角形法则（首尾相连）。</p>
+<h3 id="485-dot-product">4.8.5 点积（Dot Product）<a class="headerlink" href="#485-dot-product" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\langle a_1, b_1 \rangle \cdot \langle a_2, b_2 \rangle = a_1a_2 + b_1b_2
+\]</div>
+<p><strong>几何意义</strong>：</p>
+<div class="arithmatex">\[
+\vec{u} \cdot \vec{v} = |\vec{u}|\,|\vec{v}|\cos\theta
+\]</div>
+<p><a id="fix-4-09"></a></p>
+<p>夹角 <span class="arithmatex">\(\theta\in[0,\pi]\)</span> 只对两个<strong>非零向量</strong>定义。任一向量为零时，点积仍为 0，但不能由此求角。</p>
+<p><strong>垂直条件</strong>：若两个非零向量的点积为零，则 <span class="arithmatex">\(\vec{u} \perp \vec{v}\)</span>。</p>
+<h3 id="486">4.8.6 单位向量<a class="headerlink" href="#486" title="Permanent link">&para;</a></h3>
+<p>单位向量的模为 1。对 <span class="arithmatex">\(\vec v\ne\vec0\)</span>，同方向的单位向量为</p>
+<div class="arithmatex">\[
+\hat v=\frac{\vec v}{\lVert\vec v\rVert}.
+\]</div>
+<p>例如 <span class="arithmatex">\(\langle3,4\rangle\)</span> 除以模长 5，得到 <span class="arithmatex">\(\langle3/5,4/5\rangle\)</span>。零向量的模为 0，不能归一化。</p>
+<h3 id="487">4.8.7 基向量表示<a class="headerlink" href="#487" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\langle a, b \rangle = a\hat{i} + b\hat{j}
+\]</div>
+<p>其中 <span class="arithmatex">\(\hat{i} = \langle 1, 0 \rangle\)</span>，<span class="arithmatex">\(\hat{j} = \langle 0, 1 \rangle\)</span>。</p>
+<h3 id="488">4.8.8 正弦与余弦定理<a class="headerlink" href="#488" title="Permanent link">&para;</a></h3>
+<p>向量加法形成的三角形可用<strong>正弦定理</strong>和<strong>余弦定理</strong>求解。</p>
+<h3 id="489">4.8.9 示例<a class="headerlink" href="#489" title="Permanent link">&para;</a></h3>
+<p><a id="fix-4-10"></a></p>
+<blockquote>
+<p><strong>例</strong>：<span class="arithmatex">\(\vec{u} = \langle 3, 4 \rangle\)</span>，<span class="arithmatex">\(\vec{v} = \langle 1, -2 \rangle\)</span></p>
+<p><span class="arithmatex">\(|\vec{u}| = \sqrt{3^2 + 4^2} = 5\)</span></p>
+<p><span class="arithmatex">\(|\vec{v}| = \sqrt{1^2 + (-2)^2} = \sqrt{5}\)</span></p>
+<p><span class="arithmatex">\(\vec{u} + \vec{v} = \langle 4, 2 \rangle\)</span></p>
+<p><span class="arithmatex">\(\vec{u} \cdot \vec{v} = 3(1) + 4(-2) = 3 - 8 = -5\)</span></p>
+<p><span class="arithmatex">\(\cos\theta = \frac{-5}{5 \cdot \sqrt{5}} = -\frac{1}{\sqrt{5}}\)</span>，所以 <span class="arithmatex">\(\theta &gt; 90^\circ\)</span></p>
+<p><strong>用夹角复核合向量。</strong> 两向量共起点时夹角为 <span class="arithmatex">\(\theta\)</span>，首尾相接的三角形内角为 <span class="arithmatex">\(\pi-\theta\)</span>。由余弦定理和 <span class="arithmatex">\(\cos(\pi-\theta)=-\cos\theta\)</span> 得</p>
+<div class="arithmatex">\[
+\lVert u+v\rVert^2=\lVert u\rVert^2+\lVert v\rVert^2+2\lVert u\rVert\lVert v\rVert\cos\theta=25+5+2(-5)=20.
+\]</div>
+<p>直接用合向量分量也得到 <span class="arithmatex">\(\sqrt{4^2+2^2}=\sqrt{20}\)</span>。</p>
+</blockquote>
+<hr />
+<h2 id="topic-49-vector-valued-functions">TOPIC 4.9 — Vector-Valued Functions<a class="headerlink" href="#topic-49-vector-valued-functions" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>本部分涉及变化率的概念。<strong>速度向量</strong>的严格定义需要微积分中的导数；此处以直观方式介绍其含义。</p>
+</blockquote>
+<h3 id="491">4.9.1 位置向量<a class="headerlink" href="#491" title="Permanent link">&para;</a></h3>
+<p>粒子的位置可表示为向量值函数：</p>
+<div class="arithmatex">\[
+\vec{p}(t) = x(t)\hat{i} + y(t)\hat{j} \quad \text{或} \quad \vec{p}(t) = \langle x(t), y(t) \rangle
+\]</div>
+<p>位置向量的模长给出粒子到原点的<strong>距离</strong>：</p>
+<div class="arithmatex">\[
+|\vec{p}(t)| = \sqrt{[x(t)]^2 + [y(t)]^2}
+\]</div>
+<h3 id="492">4.9.2 速度向量<a class="headerlink" href="#492" title="Permanent link">&para;</a></h3>
+<p>速度向量描述了位置随时间的变化情况（需要微积分中的导数概念来严格定义，此处直观理解）：</p>
+<div class="arithmatex">\[
+\vec{v}(t) \text{ 的分量反映位置变化的快慢和方向}
+\]</div>
+<ul>
+<li>若 <span class="arithmatex">\(x(t)\)</span> 随 <span class="arithmatex">\(t\)</span> 增大而增大 <span class="arithmatex">\(\Rightarrow\)</span> 向右移动</li>
+<li>若 <span class="arithmatex">\(x(t)\)</span> 随 <span class="arithmatex">\(t\)</span> 增大而减小 <span class="arithmatex">\(\Rightarrow\)</span> 向左移动</li>
+<li>若 <span class="arithmatex">\(y(t)\)</span> 随 <span class="arithmatex">\(t\)</span> 增大而增大 <span class="arithmatex">\(\Rightarrow\)</span> 向上移动</li>
+<li>若 <span class="arithmatex">\(y(t)\)</span> 随 <span class="arithmatex">\(t\)</span> 增大而减小 <span class="arithmatex">\(\Rightarrow\)</span> 向下移动</li>
+</ul>
+<p>速度向量的<strong>模长</strong>给出粒子的<strong>速率</strong>（speed）：</p>
+<div class="arithmatex">\[
+\text{speed} = |\vec{v}(t)| = \sqrt{\text{(水平变化率)}^2 + \text{(垂直变化率)}^2}
+\]</div>
+<h3 id="493">4.9.3 示例<a class="headerlink" href="#493" title="Permanent link">&para;</a></h3>
+<p><a id="fix-4-11"></a></p>
+<blockquote>
+<p><strong>例</strong>：<span class="arithmatex">\(\vec{p}(t) = \langle 3\cos t, 2\sin t \rangle\)</span></p>
+<p>在 <span class="arithmatex">\(t = \frac{\pi}{2}\)</span> 时：位置 <span class="arithmatex">\(\vec{p}(\frac{\pi}{2}) = \langle 0, 2 \rangle\)</span>，距离原点 <span class="arithmatex">\(= 2\)</span></p>
+<p>在 <span class="arithmatex">\(t=0\)</span> 时，位置为 <span class="arithmatex">\((3,0)\)</span>。若题目给出此时的速度向量 <span class="arithmatex">\(\vec v(0)=\langle0,2\rangle\)</span>，则瞬间水平速度为 0，粒子竖直向上，速率为 2。</p>
+<p>在紧接着的 <span class="arithmatex">\(0&lt;t&lt;\pi/2\)</span> 内，<span class="arithmatex">\(3\cos t\)</span> 递减，<span class="arithmatex">\(2\sin t\)</span> 递增，所以粒子向左上方运动。这个区间的运动趋势与起始瞬间的速度方向要分开描述。</p>
+</blockquote>
+<hr />
+<h2 id="topic-410-matrices">TOPIC 4.10 — Matrices<a class="headerlink" href="#topic-410-matrices" title="Permanent link">&para;</a></h2>
+<h3 id="4101">4.10.1 矩阵定义<a class="headerlink" href="#4101" title="Permanent link">&para;</a></h3>
+<p>一个 <span class="arithmatex">\(n \times m\)</span> 矩阵是有 <span class="arithmatex">\(n\)</span> 行 <span class="arithmatex">\(m\)</span> 列的数组。</p>
+<div class="arithmatex">\[
+A_{n \times m} = \begin{bmatrix} a_{11} &amp; a_{12} &amp; \cdots &amp; a_{1m} \\ a_{21} &amp; a_{22} &amp; \cdots &amp; a_{2m} \\ \vdots &amp; \vdots &amp; \ddots &amp; \vdots \\ a_{n1} &amp; a_{n2} &amp; \cdots &amp; a_{nm} \end{bmatrix}
+\]</div>
+<h3 id="4102">4.10.2 矩阵乘法<a class="headerlink" href="#4102" title="Permanent link">&para;</a></h3>
+<p><strong>条件</strong>：第一个矩阵的列数等于第二个矩阵的行数。</p>
+<p>若 <span class="arithmatex">\(A\)</span> 是 <span class="arithmatex">\(n \times p\)</span>，<span class="arithmatex">\(B\)</span> 是 <span class="arithmatex">\(p \times m\)</span>，则乘积 <span class="arithmatex">\(C = AB\)</span> 是 <span class="arithmatex">\(n \times m\)</span> 矩阵。</p>
+<div class="arithmatex">\[
+c_{ij} = \sum_{k=1}^{p} a_{ik} \cdot b_{kj}
+\]</div>
+<p>即 <span class="arithmatex">\(c_{ij}\)</span> 是 <span class="arithmatex">\(A\)</span> 的第 <span class="arithmatex">\(i\)</span> 行与 <span class="arithmatex">\(B\)</span> 的第 <span class="arithmatex">\(j\)</span> 列的点积。</p>
+<h3 id="4103">4.10.3 示例<a class="headerlink" href="#4103" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>例</strong>：<span class="arithmatex">\(A = \begin{bmatrix} 1 &amp; 2 \\ 3 &amp; 4 \end{bmatrix}\)</span>，<span class="arithmatex">\(B = \begin{bmatrix} 5 &amp; 6 \\ 7 &amp; 8 \end{bmatrix}\)</span></p>
+<div class="arithmatex">\[
+AB = \begin{bmatrix} 1(5)+2(7) &amp; 1(6)+2(8) \\ 3(5)+4(7) &amp; 3(6)+4(8) \end{bmatrix} = \begin{bmatrix} 19 &amp; 22 \\ 43 &amp; 50 \end{bmatrix}
+\]</div>
+</blockquote>
+<p><a id="fix-4-12"></a></p>
+<p><strong>交换顺序检验。</strong> 原乘积的左上角是 <span class="arithmatex">\((AB)_{11}=19\)</span>。反过来算，<span class="arithmatex">\((BA)_{11}=5(1)+6(3)=23\)</span>。只需一个对应元素不同就能证明 <span class="arithmatex">\(AB\ne BA\)</span>。</p>
+<hr />
+<h2 id="topic-411-the-inverse-and-determinant-of-a-matrix">TOPIC 4.11 — The Inverse and Determinant of a Matrix<a class="headerlink" href="#topic-411-the-inverse-and-determinant-of-a-matrix" title="Permanent link">&para;</a></h2>
+<h3 id="4111-identity-matrix">4.11.1 单位矩阵（Identity Matrix）<a class="headerlink" href="#4111-identity-matrix" title="Permanent link">&para;</a></h3>
+<p><span class="arithmatex">\(I\)</span> 是对角线为 <span class="arithmatex">\(1\)</span>、其余为 <span class="arithmatex">\(0\)</span> 的方阵：</p>
+<div class="arithmatex">\[
+I_{2\times 2} = \begin{bmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{bmatrix}
+\]</div>
+<p>性质：<span class="arithmatex">\(A \cdot I = A\)</span>，<span class="arithmatex">\(I \cdot A = A\)</span></p>
+<h3 id="4112">4.11.2 逆矩阵<a class="headerlink" href="#4112" title="Permanent link">&para;</a></h3>
+<p>若 <span class="arithmatex">\(A^{-1}\)</span> 是 <span class="arithmatex">\(A\)</span> 的逆矩阵，则：</p>
+<div class="arithmatex">\[
+A \cdot A^{-1} = A^{-1} \cdot A = I
+\]</div>
+<h3 id="4113-2-times-2">4.11.3 <span class="arithmatex">\(2 \times 2\)</span> 矩阵的逆<a class="headerlink" href="#4113-2-times-2" title="Permanent link">&para;</a></h3>
+<p>若 <span class="arithmatex">\(A = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix}\)</span>，当 <span class="arithmatex">\(\det(A) \neq 0\)</span> 时：</p>
+<div class="arithmatex">\[
+A^{-1} = \frac{1}{\det(A)} \begin{bmatrix} d &amp; -b \\ -c &amp; a \end{bmatrix}
+\]</div>
+<h3 id="4114-determinant">4.11.4 行列式（Determinant）<a class="headerlink" href="#4114-determinant" title="Permanent link">&para;</a></h3>
+<p>对于 <span class="arithmatex">\(A = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix}\)</span>：</p>
+<div class="arithmatex">\[
+\det(A) = ad - bc
+\]</div>
+<h3 id="4115">4.11.5 行列式的几何意义<a class="headerlink" href="#4115" title="Permanent link">&para;</a></h3>
+<p>若 <span class="arithmatex">\(2 \times 2\)</span> 矩阵的两列（或两行）是 <span class="arithmatex">\(\mathbb{R}^2\)</span> 中从原点出发的向量，则：</p>
+<div class="arithmatex">\[
+|\det(A)| = \text{由两向量张成的平行四边形的面积}
+\]</div>
+<p><a id="fix-4-13"></a></p>
+<p><span class="arithmatex">\(\det A=0\)</span> 等价于两列向量<strong>线性相关</strong>，即所张平行四边形面积为 0。两列均非零时，它们的方向平行或相反。若有零列，行列式仍为 0，但零向量没有方向。例如列为 <span class="arithmatex">\((1,2)\)</span> 和 <span class="arithmatex">\((0,0)\)</span> 的矩阵就不可逆。</p>
+<h3 id="4116">4.11.6 可逆条件<a class="headerlink" href="#4116" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+A \text{ 可逆} \iff \det(A) \neq 0
+\]</div>
+<h3 id="4117">4.11.7 示例<a class="headerlink" href="#4117" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>例</strong>：<span class="arithmatex">\(A = \begin{bmatrix} 2 &amp; 3 \\ 1 &amp; 4 \end{bmatrix}\)</span></p>
+<p><span class="arithmatex">\(\det(A) = 2(4) - 3(1) = 8 - 3 = 5 \neq 0\)</span>，所以可逆。</p>
+<div class="arithmatex">\[
+A^{-1} = \frac{1}{5} \begin{bmatrix} 4 &amp; -3 \\ -1 &amp; 2 \end{bmatrix} = \begin{bmatrix} \frac{4}{5} &amp; -\frac{3}{5} \\ -\frac{1}{5} &amp; \frac{2}{5} \end{bmatrix}
+\]</div>
+</blockquote>
+<hr />
+<h2 id="topic-412-linear-transformations-and-matrices">TOPIC 4.12 — Linear Transformations and Matrices<a class="headerlink" href="#topic-412-linear-transformations-and-matrices" title="Permanent link">&para;</a></h2>
+<h3 id="4121">4.12.1 线性变换的定义<a class="headerlink" href="#4121" title="Permanent link">&para;</a></h3>
+<p>线性变换 <span class="arithmatex">\(L: \mathbb{R}^2 \to \mathbb{R}^2\)</span> 将输入向量映射到输出向量，输出的每个分量是输入分量的常数倍之和：</p>
+<div class="arithmatex">\[
+L\left(\begin{bmatrix} x \\ y \end{bmatrix}\right) = \begin{bmatrix} a_{11}x + a_{12}y \\ a_{21}x + a_{22}y \end{bmatrix}
+\]</div>
+<h3 id="4122">4.12.2 零向量性质<a class="headerlink" href="#4122" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+L(\vec{0}) = \vec{0}
+\]</div>
+<h3 id="4123">4.12.3 线性变换与矩阵的对应<a class="headerlink" href="#4123" title="Permanent link">&para;</a></h3>
+<p>每个线性变换 <span class="arithmatex">\(L: \mathbb{R}^2 \to \mathbb{R}^2\)</span> 对应唯一的 <span class="arithmatex">\(2 \times 2\)</span> 矩阵 <span class="arithmatex">\(A\)</span>：</p>
+<div class="arithmatex">\[
+L(\vec{v}) = A\vec{v}
+\]</div>
+<p>反之，每个 <span class="arithmatex">\(2 \times 2\)</span> 矩阵 <span class="arithmatex">\(A\)</span> 定义了一个线性变换。</p>
+<h3 id="4124">4.12.4 批量变换<a class="headerlink" href="#4124" title="Permanent link">&para;</a></h3>
+<p>若 <span class="arithmatex">\(A\)</span> 是 <span class="arithmatex">\(2 \times 2\)</span> 变换矩阵，<span class="arithmatex">\(V\)</span> 是 <span class="arithmatex">\(2 \times n\)</span> 输入向量矩阵（即 <span class="arithmatex">\(n\)</span> 个输入向量排成 <span class="arithmatex">\(2\)</span> 行），则 <span class="arithmatex">\(AV\)</span> 是 <span class="arithmatex">\(2 \times n\)</span> 输出向量矩阵。</p>
+<h3 id="4125">4.12.5 示例<a class="headerlink" href="#4125" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>例</strong>：<span class="arithmatex">\(A = \begin{bmatrix} 2 &amp; 0 \\ 0 &amp; 3 \end{bmatrix}\)</span>，<span class="arithmatex">\(\vec{v} = \begin{bmatrix} 1 \\ 2 \end{bmatrix}\)</span></p>
+<div class="arithmatex">\[
+L(\vec{v}) = \begin{bmatrix} 2 &amp; 0 \\ 0 &amp; 3 \end{bmatrix} \begin{bmatrix} 1 \\ 2 \end{bmatrix} = \begin{bmatrix} 2 \\ 6 \end{bmatrix}
+\]</div>
+<p>这表示水平拉伸 2 倍、垂直拉伸 3 倍。</p>
+</blockquote>
+<hr />
+<h2 id="topic-413-matrices-as-functions">TOPIC 4.13 — Matrices as Functions<a class="headerlink" href="#topic-413-matrices-as-functions" title="Permanent link">&para;</a></h2>
+<h3 id="4131">4.13.1 变换与矩阵的关联<a class="headerlink" href="#4131" title="Permanent link">&para;</a></h3>
+<p>线性变换 <span class="arithmatex">\((x, y) \mapsto (a_{11}x + a_{12}y, \; a_{21}x + a_{22}y)\)</span> 关联矩阵：</p>
+<div class="arithmatex">\[
+\begin{bmatrix} a_{11} &amp; a_{12} \\ a_{21} &amp; a_{22} \end{bmatrix}
+\]</div>
+<h3 id="4132">4.13.2 旋转矩阵<a class="headerlink" href="#4132" title="Permanent link">&para;</a></h3>
+<p>将向量逆时针旋转角度 <span class="arithmatex">\(\theta\)</span> 的变换：</p>
+<div class="arithmatex">\[
+R_\theta = \begin{bmatrix} \cos\theta &amp; -\sin\theta \\ \sin\theta &amp; \cos\theta \end{bmatrix}
+\]</div>
+<h3 id="4133">4.13.3 单位向量的映射<a class="headerlink" href="#4133" title="Permanent link">&para;</a></h3>
+<p><a id="fix-4-14"></a></p>
+<p>取标准单位向量 <span class="arithmatex">\(e_1=(1,0),e_2=(0,1)\)</span>。由于 <span class="arithmatex">\(L(x,y)=xL(e_1)+yL(e_2)\)</span>，把 <span class="arithmatex">\(L(e_1)\)</span> 与 <span class="arithmatex">\(L(e_2)\)</span> 依次放在第一列、第二列，即可从变换构造矩阵。</p>
+<p>例如逆时针旋转 <span class="arithmatex">\(90^\circ\)</span> 时，<span class="arithmatex">\(e_1\)</span> 变为 <span class="arithmatex">\((0,1)\)</span>，<span class="arithmatex">\(e_2\)</span> 变为 <span class="arithmatex">\((-1,0)\)</span>。把两列并排可得 <span class="arithmatex">\(\begin{bmatrix}0&amp;-1\\1&amp;0\end{bmatrix}\)</span>，所以 <span class="arithmatex">\((x,y)\)</span> 变为 <span class="arithmatex">\((-y,x)\)</span>。</p>
+<h3 id="4134">4.13.4 行列式与区域伸缩<a class="headerlink" href="#4134" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+|\det(A)| = \text{变换对区域面积的缩放倍数}
+\]</div>
+<h3 id="4135">4.13.5 复合变换<a class="headerlink" href="#4135" title="Permanent link">&para;</a></h3>
+<p>两个线性变换的复合仍是线性变换。复合变换的矩阵是各变换矩阵的<strong>乘积</strong>：</p>
+<div class="arithmatex">\[
+L_2 \circ L_1 \quad \text{对应矩阵} \quad A_2 A_1
+\]</div>
+<h3 id="4136">4.13.6 逆变换<a class="headerlink" href="#4136" title="Permanent link">&para;</a></h3>
+<p><a id="fix-4-15"></a></p>
+<p>若 <span class="arithmatex">\(L(\vec v)=A\vec v\)</span>，先检查 <span class="arithmatex">\(\det A\ne0\)</span>。只有满足这一条件时，才能唯一还原输入。比如投影 <span class="arithmatex">\((x,y)\mapsto(x,0)\)</span> 把 <span class="arithmatex">\((1,2)\)</span> 与 <span class="arithmatex">\((1,3)\)</span> 都变为 <span class="arithmatex">\((1,0)\)</span>，无法求逆。可逆时有</p>
+<div class="arithmatex">\[
+L^{-1}(\vec{v}) = A^{-1}\vec{v}
+\]</div>
+<p>满足 <span class="arithmatex">\(L^{-1}(L(\vec{v})) = \vec{v}\)</span>。</p>
+<h3 id="4137">4.13.7 示例<a class="headerlink" href="#4137" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>例</strong>：旋转 <span class="arithmatex">\(90^\circ\)</span> 的矩阵：</p>
+<div class="arithmatex">\[
+R_{90^\circ} = \begin{bmatrix} \cos 90^\circ &amp; -\sin 90^\circ \\ \sin 90^\circ &amp; \cos 90^\circ \end{bmatrix} = \begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix}
+\]</div>
+<p>对 <span class="arithmatex">\(\vec{v} = \langle 2, 3 \rangle\)</span> 应用：</p>
+<div class="arithmatex">\[
+\begin{bmatrix} 0 &amp; -1 \\ 1 &amp; 0 \end{bmatrix} \begin{bmatrix} 2 \\ 3 \end{bmatrix} = \begin{bmatrix} -3 \\ 2 \end{bmatrix}
+\]</div>
+<p>即点 <span class="arithmatex">\((2,3)\)</span> 逆时针旋转 <span class="arithmatex">\(90^\circ\)</span> 后到达 <span class="arithmatex">\((-3,2)\)</span>。</p>
+</blockquote>
+<hr />
+<h2 id="topic-414-matrices-modeling-contexts">TOPIC 4.14 — Matrices Modeling Contexts<a class="headerlink" href="#topic-414-matrices-modeling-contexts" title="Permanent link">&para;</a></h2>
+<h3 id="4141">4.14.1 状态转移模型<a class="headerlink" href="#4141" title="Permanent link">&para;</a></h3>
+<p>情境中给出两个状态之间的转移率（百分比变化），可构建转移矩阵来建模状态在离散时间间隔中的变化。</p>
+<h3 id="4142">4.14.2 预测未来状态<a class="headerlink" href="#4142" title="Permanent link">&para;</a></h3>
+<p>设 <span class="arithmatex">\(M\)</span> 为转移矩阵，<span class="arithmatex">\(\vec{s}_0\)</span> 为初始状态向量，则：</p>
+<div class="arithmatex">\[
+\vec{s}_1 = M\vec{s}_0
+\]</div>
+<div class="arithmatex">\[
+\vec{s}_n = M^n \vec{s}_0
+\]</div>
+<h3 id="4143-steady-state">4.14.3 稳态（Steady State）<a class="headerlink" href="#4143-steady-state" title="Permanent link">&para;</a></h3>
+<p>当经过多次转移后，状态分布不再变化：</p>
+<div class="arithmatex">\[
+M\vec{s} = \vec{s}
+\]</div>
+<p>即 <span class="arithmatex">\(\vec{s}\)</span> 经过一次转移后保持不变。</p>
+<p><a id="fix-4-16"></a></p>
+<p><strong>是否一定趋向稳态？</strong> 取交换矩阵 <span class="arithmatex">\(M=\begin{bmatrix}0&amp;1\\1&amp;0\end{bmatrix}\)</span>。均分状态 <span class="arithmatex">\((1/2,1/2)^T\)</span> 满足 <span class="arithmatex">\(Ms=s\)</span>。若从 <span class="arithmatex">\((1,0)^T\)</span> 出发，则在 <span class="arithmatex">\((0,1)^T\)</span> 与 <span class="arithmatex">\((1,0)^T\)</span> 之间来回切换，永远不会趋于均分。稳态存在不能保证所有初值都收敛。</p>
+<h3 id="4144">4.14.4 预测过去状态<a class="headerlink" href="#4144" title="Permanent link">&para;</a></h3>
+<p><a id="fix-4-17"></a></p>
+<p>先检查 <span class="arithmatex">\(\det M\ne0\)</span>，再用逆矩阵回推。结果还须满足情境要求，例如人数非负、总量守恒。若 <span class="arithmatex">\(\det M=0\)</span>，通常不能仅从当前状态唯一确定上一步。</p>
+<div class="arithmatex">\[
+\vec{s}_{-1} = M^{-1}\vec{s}_0
+\]</div>
+<div class="arithmatex">\[
+\vec{s}_{-n} = M^{-n}\vec{s}_0
+\]</div>
+<h3 id="4145">4.14.5 示例<a class="headerlink" href="#4145" title="Permanent link">&para;</a></h3>
+<p><a id="fix-4-18"></a></p>
+<blockquote>
+<p><strong>例</strong>：某城市每年有 <span class="arithmatex">\(10\%\)</span> 的居民从市区搬到郊区，<span class="arithmatex">\(5\%\)</span> 的居民从郊区搬到市区。</p>
+<p>采用列状态向量，先市区、后郊区。矩阵的<strong>列表示来源，行表示去向</strong>。从市区出发的居民中，90% 留在市区，10% 转到郊区，得到第一列。从郊区出发的居民中，5% 转到市区，95% 留在郊区，得到第二列。每列之和为 1。</p>
+<div class="arithmatex">\[
+M = \begin{bmatrix} 0.90 &amp; 0.05 \\ 0.10 &amp; 0.95 \end{bmatrix}
+\]</div>
+<p>初始状态：<span class="arithmatex">\(\vec{s}_0 = \begin{bmatrix} 1000 \\ 500 \end{bmatrix}\)</span>（市区1000人，郊区500人）</p>
+<p>一年后：</p>
+<div class="arithmatex">\[
+\vec{s}_1 = \begin{bmatrix} 0.90 &amp; 0.05 \\ 0.10 &amp; 0.95 \end{bmatrix} \begin{bmatrix} 1000 \\ 500 \end{bmatrix} = \begin{bmatrix} 900 + 25 \\ 100 + 475 \end{bmatrix} = \begin{bmatrix} 925 \\ 575 \end{bmatrix}
+\]</div>
+<p><strong>验算并回推。</strong> <span class="arithmatex">\(925+575=1500\)</span>，总人数守恒。又有 <span class="arithmatex">\(\det M=0.90(0.95)-0.05(0.10)=0.85\ne0\)</span>。因此</p>
+<div class="arithmatex">\[
+M^{-1}\begin{bmatrix}925\\575\end{bmatrix}
+=\frac{1}{0.85}\begin{bmatrix}0.95&amp;-0.05\\-0.10&amp;0.90\end{bmatrix}
+\begin{bmatrix}925\\575\end{bmatrix}
+=\begin{bmatrix}1000\\500\end{bmatrix}.
+\]</div>
+<p>两个分量都是非负整数，总数仍为 1500，且与初始状态相符。</p>
+<p>稳态求解：<span class="arithmatex">\(M\vec{s} = \vec{s}\)</span></p>
+<div class="arithmatex">\[
+\begin{cases}
+0.9s_1 + 0.05s_2 = s_1 \\
+0.1s_1 + 0.95s_2 = s_2
+\end{cases}
+\Rightarrow
+\begin{cases}
+-0.1s_1 + 0.05s_2 = 0 \\
+0.1s_1 - 0.05s_2 = 0
+\end{cases}
+\]</div>
+<p>两式等价，得 <span class="arithmatex">\(s_2 = 2s_1\)</span>。即稳态比例为 <span class="arithmatex">\(s_1 : s_2 = 1 : 2\)</span>。</p>
+<p>总人口 <span class="arithmatex">\(1500\)</span>，所以稳态时：市区 <span class="arithmatex">\(500\)</span> 人，郊区 <span class="arithmatex">\(1000\)</span> 人（<span class="arithmatex">\(\frac{1}{3}\)</span> 市区 : <span class="arithmatex">\(\frac{2}{3}\)</span> 郊区）。</p>
+</blockquote>
+<hr />
+<h2 id="unit-4">Unit 4 核心公式速览<a class="headerlink" href="#unit-4" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Topic</th>
+<th>名称</th>
+<th>核心概念</th>
+<th style="text-align: center;">课时</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>4.1</strong></td>
+<td>参数函数</td>
+<td><span class="arithmatex">\(f(t) = (x(t), y(t))\)</span></td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.2</strong></td>
+<td>参数函数建模平面运动</td>
+<td>位置、极值、截距</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.3</strong></td>
+<td>参数函数与变化率</td>
+<td>方向分析、平均变化率、斜率</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.4</strong></td>
+<td>参数化定义的圆与直线</td>
+<td>单位圆、任意圆、线段参数化</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.5</strong></td>
+<td>隐式定义函数</td>
+<td><span class="arithmatex">\(F(x,y)=0\)</span>、协变分析</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.6</strong></td>
+<td>圆锥曲线</td>
+<td>抛物线、椭圆、双曲线方程</td>
+<td style="text-align: center;">3</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.7</strong></td>
+<td>隐式函数的参数化</td>
+<td>参数化圆锥曲线</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.8</strong></td>
+<td>向量</td>
+<td>模长、加法、点积、单位向量</td>
+<td style="text-align: center;">3</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.9</strong></td>
+<td>向量值函数</td>
+<td>位置向量、速度向量、速率</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.10</strong></td>
+<td>矩阵</td>
+<td>定义、矩阵乘法</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.11</strong></td>
+<td>矩阵的逆与行列式</td>
+<td><span class="arithmatex">\(\det(A)\)</span>、<span class="arithmatex">\(A^{-1}\)</span>、几何意义</td>
+<td style="text-align: center;">2</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.12</strong></td>
+<td>线性变换与矩阵</td>
+<td><span class="arithmatex">\(L(\vec{v}) = A\vec{v}\)</span></td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.13</strong></td>
+<td>矩阵作为函数</td>
+<td>旋转、复合、逆变换</td>
+<td style="text-align: center;">3</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4.14</strong></td>
+<td>矩阵建模情境</td>
+<td>转移矩阵、稳态</td>
+<td style="text-align: center;">3</td>
+</tr>
+<tr>
+<td style="text-align: center;"></td>
+<td><strong>总计</strong></td>
+<td></td>
+<td style="text-align: center;"><strong>30 课时</strong></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Unit 4</strong> 虽然不纳入 AP 考试，但它是衔接<strong>大学线性代数</strong>和<strong>多元微积分</strong>的重要桥梁！掌握好参数化、向量和矩阵的基础，将为后续学习打下坚实基础。</p>
+</blockquote>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="页脚" >
+        
+          
+          <a href="../unit03/" class="md-footer__link md-footer__link--prev" aria-label="上一页: 第 3 单元：三角函数与极坐标">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                上一页
+              </span>
+              <div class="md-ellipsis">
+                第 3 单元：三角函数与极坐标
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../en/unit01/" class="md-footer__link md-footer__link--next" aria-label="下一页: Unit 1: Polynomial and Rational Functions">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                下一页
+              </span>
+              <div class="md-ellipsis">
+                Unit 1: Polynomial and Rational Functions
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © 2026 Leo Yang · Licensed under CC BY-NC-SA 4.0
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "navigation.indexes", "search.suggest", "search.highlight", "content.code.copy", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/config.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,3647 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="数列（Sequence） 是从全体自然数（通常从 或 开始）到实数的函数，因此它的图像是离散点而非连续曲线。">
+      
+      
+        <meta name="author" content="Leo Yang (LG-leo)">
+      
+      
+        <link rel="canonical" href="https://lg-leo.github.io/AP-precalculus-note/cn/unit02/">
+      
+      
+        <link rel="prev" href="../unit01/">
+      
+      
+        <link rel="next" href="../unit03/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>第 2 单元：指数与对数函数 - AP Precalculus Notes</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+  <meta name="keywords" content="AP Precalculus, AP Precalculus notes, AP Precalculus 笔记, AP 预备微积分, precalculus notes, unit 1 polynomial functions, unit 2 exponential logarithmic, unit 3 trigonometric polar, unit 4 parametric vectors matrices, free AP notes, College Board AP Precalculus">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AP Precalculus Notes">
+  <meta property="og:title" content="第 2 单元：指数与对数函数 · AP Precalculus Notes">
+  <meta property="og:description" content="数列（Sequence） 是从全体自然数（通常从 或 开始）到实数的函数，因此它的图像是离散点而非连续曲线。">
+  <meta property="og:url" content="https://lg-leo.github.io/AP-precalculus-note/cn/unit02/">
+  <meta name="twitter:card" content="summary">
+  
+
+  <link rel="alternate" hreflang="zh-Hans" href="https://lg-leo.github.io/AP-precalculus-note/cn/unit02/">
+<link rel="alternate" hreflang="en" href="https://lg-leo.github.io/AP-precalculus-note/en/unit02/">
+<link rel="alternate" hreflang="x-default" href="https://lg-leo.github.io/AP-precalculus-note/en/unit02/">
+</head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#2-exponential-and-logarithmic-functions" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="AP Precalculus Notes" class="md-header__button md-logo" aria-label="AP Precalculus Notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AP Precalculus Notes
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              第 2 单元：指数与对数函数
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/LG-leo/AP-precalculus-note" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    LG-leo/AP-precalculus-note
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页 / Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../unit01/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  中文笔记 (Chinese)
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../en/unit01/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  English Notes
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="AP Precalculus Notes" class="md-nav__button md-logo" aria-label="AP Precalculus Notes" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    AP Precalculus Notes
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/LG-leo/AP-precalculus-note" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    LG-leo/AP-precalculus-note
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页 / Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    中文笔记 (Chinese)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    中文笔记 (Chinese)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unit01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 1 单元：多项式与有理函数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 2 单元：指数与对数函数
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 2 单元：指数与对数函数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#topic-21-change-in-arithmetic-and-geometric-sequences" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.1 — Change in Arithmetic and Geometric Sequences
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.1 — Change in Arithmetic and Geometric Sequences">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#211" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1.1 核心概念
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#212-arithmetic-sequence" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1.2 等差数列（Arithmetic Sequence）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#213-geometric-sequence" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1.3 等比数列（Geometric Sequence）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#214" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1.4 关键对比
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-22-change-in-linear-and-exponential-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.2 — Change in Linear and Exponential Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.2 — Change in Linear and Exponential Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#221" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2.1 核心概念
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#222" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2.2 线性函数 ← 等差数列
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#223" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2.3 指数函数 ← 等比数列
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#224-vs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2.4 线性 vs 指数：核心区别
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-23-exponential-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.3 — Exponential Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.3 — Exponential Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#231" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3.1 一般形式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#232-vs-a-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3.2 指数增长 vs 指数衰减（\(a &gt; 0\) 时）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#233" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3.3 关键特征
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#234" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3.4 怎样识别竖直平移后的指数模型
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-24-exponential-function-manipulation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.4 — Exponential Function Manipulation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.4 — Exponential Function Manipulation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#241" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4.1 指数运算性质
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-25-exponential-function-context-and-data-modeling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.5 — Exponential Function Context and Data Modeling
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.5 — Exponential Function Context and Data Modeling">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#251" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5.1 建模要点
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#252" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5.2 构建指数模型的方法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#253" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5.3 两次观测如何确定模型
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#254-e" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5.4 自然底数 \(e\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#255" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5.5 百分变化与增长因子
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#256" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5.6 等价形式的实际意义
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-26-competing-function-model-validation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.6 — Competing Function Model Validation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.6 — Competing Function Model Validation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#261" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.6.1 模型比较与验证
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#262" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.6.2 残差分析
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#263" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.6.3 关键判断
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#264" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.6.4 用同一组数据比较回归结果
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-27-composition-of-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.7 — Composition of Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.7 — Composition of Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#271" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.7.1 复合函数定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#272" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.7.2 重要性质
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#273" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.7.3 复合的代数表示
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#274" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.7.4 先查表，再验证外层的定义域
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#275" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.7.5 函数的分解
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#276" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.7.6 变换与复合
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-28-inverse-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.8 — Inverse Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.8 — Inverse Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#281" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.8.1 反函数定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#282" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.8.2 核心性质
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#283" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.8.3 三种求反函数的方法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#284" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.8.4 注意事项
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-29-logarithmic-expressions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.9 — Logarithmic Expressions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.9 — Logarithmic Expressions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#291" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.9.1 对数定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#292" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.9.2 常用对数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#293" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.9.3 对数标尺
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-210-inverses-of-exponential-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.10 — Inverses of Exponential Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.10 — Inverses of Exponential Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#2101" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.10.1 对数函数 = 指数函数的反函数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2102" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.10.2 对数函数的一般形式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2103" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.10.3 变化关系的逆反性
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2104" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.10.4 图像关系
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-211-logarithmic-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.11 — Logarithmic Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.11 — Logarithmic Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#2111" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.11.1 关键特征
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2112-a-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.11.2 端行为与渐近线（\(a &gt; 0\) 时）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2113" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.11.3 对数函数的判定
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-212-logarithmic-function-manipulation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.12 — Logarithmic Function Manipulation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.12 — Logarithmic Function Manipulation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#2121" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.12.1 对数运算法则（三大核心性质）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2122" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.12.2 自然对数
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-213-exponential-and-logarithmic-equations-and-inequalities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.13 — Exponential and Logarithmic Equations and Inequalities
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.13 — Exponential and Logarithmic Equations and Inequalities">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#2131" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.13.1 解方程策略
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2132" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.13.2 常见方法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2133" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.13.3 增根检查
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2134" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.13.4 解不等式的方法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2135" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.13.5 综合变换形式
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-214-logarithmic-function-context-and-data-modeling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.14 — Logarithmic Function Context and Data Modeling
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.14 — Logarithmic Function Context and Data Modeling">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#2141" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.14.1 对数模型的应用
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2142" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.14.2 构建对数模型的方法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2143" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.14.3 自然对数在建模中的重要性
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2144" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.14.4 从两点建模并反求输入
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-215-semi-log-plots" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.15 — Semi-log Plots
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.15 — Semi-log Plots">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#2151" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.15.1 半对数图的概念
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2152" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.15.2 判断指数模型的依据
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2153" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.15.3 线性化处理
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unit-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Unit 2 核心公式速览
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unit03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 3 单元：三角函数与极坐标
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unit04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第 4 单元：参数、向量与矩阵（校选）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    English Notes
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    English Notes
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../en/unit01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 1: Polynomial and Rational Functions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../en/unit02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 2: Exponential and Logarithmic Functions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../en/unit03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 3: Trigonometric and Polar Functions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../en/unit04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unit 4: Functions Involving Parameters, Vectors, and Matrices
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#topic-21-change-in-arithmetic-and-geometric-sequences" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.1 — Change in Arithmetic and Geometric Sequences
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.1 — Change in Arithmetic and Geometric Sequences">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#211" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1.1 核心概念
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#212-arithmetic-sequence" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1.2 等差数列（Arithmetic Sequence）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#213-geometric-sequence" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1.3 等比数列（Geometric Sequence）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#214" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1.4 关键对比
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-22-change-in-linear-and-exponential-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.2 — Change in Linear and Exponential Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.2 — Change in Linear and Exponential Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#221" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2.1 核心概念
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#222" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2.2 线性函数 ← 等差数列
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#223" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2.3 指数函数 ← 等比数列
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#224-vs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2.4 线性 vs 指数：核心区别
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-23-exponential-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.3 — Exponential Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.3 — Exponential Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#231" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3.1 一般形式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#232-vs-a-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3.2 指数增长 vs 指数衰减（\(a &gt; 0\) 时）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#233" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3.3 关键特征
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#234" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3.4 怎样识别竖直平移后的指数模型
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-24-exponential-function-manipulation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.4 — Exponential Function Manipulation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.4 — Exponential Function Manipulation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#241" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.4.1 指数运算性质
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-25-exponential-function-context-and-data-modeling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.5 — Exponential Function Context and Data Modeling
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.5 — Exponential Function Context and Data Modeling">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#251" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5.1 建模要点
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#252" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5.2 构建指数模型的方法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#253" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5.3 两次观测如何确定模型
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#254-e" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5.4 自然底数 \(e\)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#255" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5.5 百分变化与增长因子
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#256" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.5.6 等价形式的实际意义
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-26-competing-function-model-validation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.6 — Competing Function Model Validation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.6 — Competing Function Model Validation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#261" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.6.1 模型比较与验证
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#262" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.6.2 残差分析
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#263" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.6.3 关键判断
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#264" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.6.4 用同一组数据比较回归结果
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-27-composition-of-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.7 — Composition of Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.7 — Composition of Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#271" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.7.1 复合函数定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#272" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.7.2 重要性质
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#273" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.7.3 复合的代数表示
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#274" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.7.4 先查表，再验证外层的定义域
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#275" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.7.5 函数的分解
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#276" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.7.6 变换与复合
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-28-inverse-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.8 — Inverse Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.8 — Inverse Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#281" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.8.1 反函数定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#282" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.8.2 核心性质
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#283" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.8.3 三种求反函数的方法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#284" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.8.4 注意事项
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-29-logarithmic-expressions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.9 — Logarithmic Expressions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.9 — Logarithmic Expressions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#291" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.9.1 对数定义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#292" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.9.2 常用对数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#293" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.9.3 对数标尺
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-210-inverses-of-exponential-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.10 — Inverses of Exponential Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.10 — Inverses of Exponential Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#2101" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.10.1 对数函数 = 指数函数的反函数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2102" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.10.2 对数函数的一般形式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2103" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.10.3 变化关系的逆反性
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2104" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.10.4 图像关系
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-211-logarithmic-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.11 — Logarithmic Functions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.11 — Logarithmic Functions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#2111" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.11.1 关键特征
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2112-a-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.11.2 端行为与渐近线（\(a &gt; 0\) 时）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2113" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.11.3 对数函数的判定
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-212-logarithmic-function-manipulation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.12 — Logarithmic Function Manipulation
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.12 — Logarithmic Function Manipulation">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#2121" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.12.1 对数运算法则（三大核心性质）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2122" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.12.2 自然对数
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-213-exponential-and-logarithmic-equations-and-inequalities" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.13 — Exponential and Logarithmic Equations and Inequalities
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.13 — Exponential and Logarithmic Equations and Inequalities">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#2131" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.13.1 解方程策略
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2132" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.13.2 常见方法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2133" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.13.3 增根检查
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2134" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.13.4 解不等式的方法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2135" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.13.5 综合变换形式
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-214-logarithmic-function-context-and-data-modeling" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.14 — Logarithmic Function Context and Data Modeling
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.14 — Logarithmic Function Context and Data Modeling">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#2141" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.14.1 对数模型的应用
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2142" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.14.2 构建对数模型的方法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2143" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.14.3 自然对数在建模中的重要性
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2144" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.14.4 从两点建模并反求输入
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#topic-215-semi-log-plots" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TOPIC 2.15 — Semi-log Plots
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TOPIC 2.15 — Semi-log Plots">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#2151" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.15.1 半对数图的概念
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2152" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.15.2 判断指数模型的依据
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2153" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.15.3 线性化处理
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#unit-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Unit 2 核心公式速览
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="2-exponential-and-logarithmic-functions">第 2 单元：指数与对数函数（Exponential and Logarithmic Functions）<a class="headerlink" href="#2-exponential-and-logarithmic-functions" title="Permanent link">&para;</a></h1>
+<p><a id="fix-2-01"></a></p>
+<blockquote>
+<p><strong>选择题权重</strong>　25%–40%<br />
+<strong>建议课时</strong>　30–45 课时<br />
+<strong>核心主题</strong>　指数函数与对数函数及其逆关系、建模与应用</p>
+</blockquote>
+<hr />
+<h2 id="topic-21-change-in-arithmetic-and-geometric-sequences">TOPIC 2.1 — Change in Arithmetic and Geometric Sequences<a class="headerlink" href="#topic-21-change-in-arithmetic-and-geometric-sequences" title="Permanent link">&para;</a></h2>
+<h3 id="211">2.1.1 核心概念<a class="headerlink" href="#211" title="Permanent link">&para;</a></h3>
+<p><strong>数列（Sequence）</strong> 是从全体自然数（通常从 <span class="arithmatex">\(0\)</span> 或 <span class="arithmatex">\(1\)</span> 开始）到实数的函数，因此它的图像是<strong>离散点</strong>而非连续曲线。</p>
+<blockquote>
+<p><strong>注：</strong> 本材料使用第 <span class="arithmatex">\(0\)</span> 项作为起始项（<span class="arithmatex">\(a_0\)</span>）。若你遇到的教材使用第 <span class="arithmatex">\(1\)</span> 项作为起始，则通项公式为 <span class="arithmatex">\(a_n = a_1 + (n-1)d\)</span>（等差）或 <span class="arithmatex">\(g_n = g_1 \cdot r^{\,n-1}\)</span>（等比），两者本质相同。</p>
+</blockquote>
+<hr />
+<h3 id="212-arithmetic-sequence">2.1.2 等差数列（Arithmetic Sequence）<a class="headerlink" href="#212-arithmetic-sequence" title="Permanent link">&para;</a></h3>
+<p><strong>定义：</strong> 连续两项之差为常数（即<strong>公差</strong> <span class="arithmatex">\(d\)</span>），这是一种<strong>恒定变化率</strong>。</p>
+<p><strong>通项公式：</strong></p>
+<div class="arithmatex">\[
+a_n = a_0 + d \cdot n
+\]</div>
+<p>其中 <span class="arithmatex">\(a_0\)</span> 是初始项（第 <span class="arithmatex">\(0\)</span> 项），<span class="arithmatex">\(d\)</span> 是公差。</p>
+<p>或者用已知的第 <span class="arithmatex">\(k\)</span> 项表示：</p>
+<div class="arithmatex">\[
+a_n = a_k + d(n - k)
+\]</div>
+<p><strong>示例：</strong> 数列 <span class="arithmatex">\(3, 7, 11, 15, 19, \dots\)</span></p>
+<ul>
+<li>公差 <span class="arithmatex">\(d = 4\)</span></li>
+<li><span class="arithmatex">\(a_0 = 3\)</span></li>
+<li>通项：<span class="arithmatex">\(a_n = 3 + 4n\)</span></li>
+<li>第 <span class="arithmatex">\(10\)</span> 项：<span class="arithmatex">\(a_{10} = 3 + 4(10) = 43\)</span></li>
+</ul>
+<hr />
+<h3 id="213-geometric-sequence">2.1.3 等比数列（Geometric Sequence）<a class="headerlink" href="#213-geometric-sequence" title="Permanent link">&para;</a></h3>
+<p><strong>定义：</strong> 连续两项之比为常数（即<strong>公比</strong> <span class="arithmatex">\(r\)</span>），这是一种<strong>恒定比例变化</strong>。</p>
+<p><strong>通项公式：</strong></p>
+<div class="arithmatex">\[
+g_n = g_0 \cdot r^n
+\]</div>
+<p>其中 <span class="arithmatex">\(g_0\)</span> 是初始项，<span class="arithmatex">\(r\)</span> 是公比。</p>
+<p>或者用已知的第 <span class="arithmatex">\(k\)</span> 项表示：</p>
+<div class="arithmatex">\[
+g_n = g_k \cdot r^{\,n-k}
+\]</div>
+<p><strong>示例：</strong> 数列 <span class="arithmatex">\(2, 6, 18, 54, 162, \dots\)</span></p>
+<ul>
+<li>公比 <span class="arithmatex">\(r = 3\)</span></li>
+<li><span class="arithmatex">\(g_0 = 2\)</span></li>
+<li>通项：<span class="arithmatex">\(g_n = 2 \cdot 3^n\)</span></li>
+<li>第 <span class="arithmatex">\(5\)</span> 项：<span class="arithmatex">\(g_5 = 2 \cdot 3^5 = 2 \cdot 243 = 486\)</span></li>
+</ul>
+<hr />
+<h3 id="214">2.1.4 关键对比<a class="headerlink" href="#214" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">特性</th>
+<th style="text-align: center;">等差数列</th>
+<th style="text-align: center;">等比数列</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">变化方式</td>
+<td style="text-align: center;">加法（加 <span class="arithmatex">\(d\)</span>）</td>
+<td style="text-align: center;">乘法（乘 <span class="arithmatex">\(r\)</span>）</td>
+</tr>
+<tr>
+<td style="text-align: center;">相邻项增量</td>
+<td style="text-align: center;">恒为 <span class="arithmatex">\(d\)</span></td>
+<td style="text-align: center;">为 <span class="arithmatex">\((r-1)g_n\)</span>，取决于当前项</td>
+</tr>
+<tr>
+<td style="text-align: center;">公式结构</td>
+<td style="text-align: center;"><span class="arithmatex">\(a_0 + d \cdot n\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(g_0 \cdot r^n\)</span></td>
+</tr>
+</tbody>
+</table>
+<p><a id="fix-2-02"></a></p>
+<blockquote>
+<p><strong>正项且严格递增</strong>的等比数列，每一步的增量越来越大。例如 <span class="arithmatex">\(2,6,18\)</span> 的增量是 4 和 12。反例 <span class="arithmatex">\(-8,-4,-2,-1\)</span> 也是递增等比数列，但增量 <span class="arithmatex">\(4,2,1\)</span> 越来越小。</p>
+</blockquote>
+<hr />
+<h2 id="topic-22-change-in-linear-and-exponential-functions">TOPIC 2.2 — Change in Linear and Exponential Functions<a class="headerlink" href="#topic-22-change-in-linear-and-exponential-functions" title="Permanent link">&para;</a></h2>
+<h3 id="221">2.2.1 核心概念<a class="headerlink" href="#221" title="Permanent link">&para;</a></h3>
+<p><a id="fix-2-03"></a></p>
+<p>等差数列可以延拓为线性函数。等比数列用原式延拓到所有实数输入时，必须取正公比。例如 <span class="arithmatex">\((-2)^n\)</span> 在整数下标上有意义，而 <span class="arithmatex">\((-2)^{1/2}\)</span> 没有实数值。公比为 0 时，负指数需要除以 0。公比为 1 时，延拓得到常数函数。</p>
+<hr />
+<h3 id="222">2.2.2 线性函数 ← 等差数列<a class="headerlink" href="#222" title="Permanent link">&para;</a></h3>
+<p>等差数列 <span class="arithmatex">\(a_n = a_0 + d \cdot n\)</span> 延拓到全体实数即为线性函数：</p>
+<div class="arithmatex">\[
+f(x) = mx + b
+\]</div>
+<p>或者点斜式：</p>
+<div class="arithmatex">\[
+f(x) = y_i + m(x - x_i)
+\]</div>
+<p>其中 <span class="arithmatex">\(m\)</span>（斜率）对应公差 <span class="arithmatex">\(d\)</span>，<span class="arithmatex">\(b\)</span>（截距）对应初始值 <span class="arithmatex">\(a_0\)</span>。</p>
+<hr />
+<h3 id="223">2.2.3 指数函数 ← 等比数列<a class="headerlink" href="#223" title="Permanent link">&para;</a></h3>
+<p>当 <span class="arithmatex">\(r&gt;0,\ r\ne1,\ g_0\ne0\)</span> 时，<span class="arithmatex">\(g_n=g_0r^n\)</span> 延拓成非常数实指数函数。令 <span class="arithmatex">\(a=g_0,\ b=r\)</span>，则</p>
+<div class="arithmatex">\[
+f(x) = a \cdot b^x
+\]</div>
+<p>或者基于已知点：</p>
+<div class="arithmatex">\[
+f(x) = y_i \cdot r^{(x - x_i)}
+\]</div>
+<p>其中 <span class="arithmatex">\(b\)</span>（底数）对应公比 <span class="arithmatex">\(r\)</span>，<span class="arithmatex">\(a\)</span>（初始值）对应 <span class="arithmatex">\(g_0\)</span>。</p>
+<hr />
+<h3 id="224-vs">2.2.4 线性 vs 指数：核心区别<a class="headerlink" href="#224-vs" title="Permanent link">&para;</a></h3>
+<p><strong>线性函数：</strong> 在<strong>等长输入区间</strong>上，输出值以<strong>恒定速率</strong>变化（加法）。</p>
+<p><strong>指数函数：</strong> 在<strong>等长输入区间</strong>上，输出值以<strong>恒定比例</strong>变化（乘法）。</p>
+<blockquote>
+<p>线性函数基于<strong>加法</strong>，指数函数基于<strong>乘法</strong>。</p>
+</blockquote>
+<p><strong>示例对比：</strong></p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;"><span class="arithmatex">\(x\)</span></th>
+<th style="text-align: center;"><span class="arithmatex">\(f(x) = 3x + 2\)</span>（线性）</th>
+<th style="text-align: center;"><span class="arithmatex">\(g(x) = 2 \cdot 3^x\)</span>（指数）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(0\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(2\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(2\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(1\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(5\)</span>（<span class="arithmatex">\(+3\)</span>）</td>
+<td style="text-align: center;"><span class="arithmatex">\(6\)</span>（<span class="arithmatex">\(\times 3\)</span>）</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(2\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(8\)</span>（<span class="arithmatex">\(+3\)</span>）</td>
+<td style="text-align: center;"><span class="arithmatex">\(18\)</span>（<span class="arithmatex">\(\times 3\)</span>）</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(3\)</span></td>
+<td style="text-align: center;"><span class="arithmatex">\(11\)</span>（<span class="arithmatex">\(+3\)</span>）</td>
+<td style="text-align: center;"><span class="arithmatex">\(54\)</span>（<span class="arithmatex">\(\times 3\)</span>）</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="topic-23-exponential-functions">TOPIC 2.3 — Exponential Functions<a class="headerlink" href="#topic-23-exponential-functions" title="Permanent link">&para;</a></h2>
+<h3 id="231">2.3.1 一般形式<a class="headerlink" href="#231" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+f(x) = a \cdot b^x
+\]</div>
+<p>其中：
+- <span class="arithmatex">\(a\)</span> = 初始值（<span class="arithmatex">\(a \neq 0\)</span>）
+- <span class="arithmatex">\(b\)</span> = 底数（<span class="arithmatex">\(b &gt; 0\)</span>, <span class="arithmatex">\(b \neq 1\)</span>）
+- 定义域：全体实数 <span class="arithmatex">\(\mathbb{R}\)</span></p>
+<blockquote>
+<p><strong>关于 <span class="arithmatex">\(a\)</span> 的符号说明：</strong> 以下讨论的“递增/递减”、“凹向上/向下”以及极限行为，假设 <span class="arithmatex">\(a &gt; 0\)</span>，这是 AP 建模中最常见的情形。若 <span class="arithmatex">\(a &lt; 0\)</span>，图像关于 <span class="arithmatex">\(x\)</span> 轴反射，则：
+- 原来递增变为递减，递减变为递增
+- 凹向上变为凹向下，凹向下变为凹向上
+- 极限的符号也会反转（<span class="arithmatex">\(\infty\)</span> 变 <span class="arithmatex">\(-\infty\)</span>，反之亦然）</p>
+</blockquote>
+<hr />
+<h3 id="232-vs-a-0">2.3.2 指数增长 vs 指数衰减（<span class="arithmatex">\(a &gt; 0\)</span> 时）<a class="headerlink" href="#232-vs-a-0" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">条件</th>
+<th style="text-align: center;">类型</th>
+<th style="text-align: center;">图像特征</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(a &gt; 0\)</span>, <span class="arithmatex">\(b &gt; 1\)</span></td>
+<td style="text-align: center;"><strong>指数增长</strong></td>
+<td style="text-align: center;">递增、凹向上</td>
+</tr>
+<tr>
+<td style="text-align: center;"><span class="arithmatex">\(a &gt; 0\)</span>, <span class="arithmatex">\(0 &lt; b &lt; 1\)</span></td>
+<td style="text-align: center;"><strong>指数衰减</strong></td>
+<td style="text-align: center;">递减、凹向上</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="233">2.3.3 关键特征<a class="headerlink" href="#233" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>等比例性质：</strong> 在等长输入区间上，输出值成比例变化</li>
+<li><strong>单调性：</strong> 指数函数要么始终递增，要么始终递减（当 <span class="arithmatex">\(a&gt;0\)</span> 时）</li>
+<li><strong>凹凸性：</strong> 始终凹向上（当 <span class="arithmatex">\(a&gt;0\)</span> 时），无反弯点</li>
+<li>在全实数域内没有极值。限域后须检查所包含的端点。</li>
+<li><strong>端行为（<span class="arithmatex">\(a &gt; 0\)</span> 时）：</strong></li>
+</ol>
+<div class="arithmatex">\[
+\lim_{x \to \infty} a b^x = \begin{cases} \infty &amp; (b &gt; 1) \\ 0 &amp; (0 &lt; b &lt; 1) \end{cases}
+\]</div>
+<div class="arithmatex">\[
+\lim_{x \to -\infty} a b^x = \begin{cases} 0 &amp; (b &gt; 1) \\ \infty &amp; (0 &lt; b &lt; 1) \end{cases}
+\]</div>
+<p><strong>示例：</strong> <span class="arithmatex">\(f(x) = 5 \cdot 2^x\)</span></p>
+<ul>
+<li>初值 <span class="arithmatex">\(a = 5\)</span>，底数 <span class="arithmatex">\(b = 2\)</span>（<span class="arithmatex">\(&gt; 1\)</span>，增长）</li>
+<li><span class="arithmatex">\(f(0) = 5\)</span>，<span class="arithmatex">\(f(1) = 10\)</span>，<span class="arithmatex">\(f(2) = 20\)</span>，<span class="arithmatex">\(f(3) = 40\)</span></li>
+<li>每增加 <span class="arithmatex">\(1\)</span> 单位 <span class="arithmatex">\(x\)</span>，输出翻倍</li>
+<li><span class="arithmatex">\(\lim_{x \to -\infty} f(x) = 0\)</span>（水平渐近线 <span class="arithmatex">\(y = 0\)</span>）</li>
+</ul>
+<p><a id="fix-2-04"></a></p>
+<h3 id="234">2.3.4 怎样识别竖直平移后的指数模型<a class="headerlink" href="#234" title="Permanent link">&para;</a></h3>
+<p>等距输入 <span class="arithmatex">\(x=0,1,2,3\)</span> 对应输出 <span class="arithmatex">\(4,5,7,11\)</span>。输出本身的比值不同，先看相邻差 <span class="arithmatex">\(1,2,4\)</span>，发现每次乘 2。若 <span class="arithmatex">\(y=a\,2^x+k\)</span>，相邻差中的 <span class="arithmatex">\(k\)</span> 会抵消。由 <span class="arithmatex">\(a+k=4\)</span> 与 <span class="arithmatex">\(2a+k=5\)</span> 得 <span class="arithmatex">\(a=1,k=3\)</span>。</p>
+<p>再检查 <span class="arithmatex">\(y-3\)</span> 的四个值是 <span class="arithmatex">\(1,2,4,8\)</span>，公比确为 2。因此 <span class="arithmatex">\(y=2^x+3\)</span> 符合全部数据，水平渐近线为 <span class="arithmatex">\(y=3\)</span>。</p>
+<hr />
+<h2 id="topic-24-exponential-function-manipulation">TOPIC 2.4 — Exponential Function Manipulation<a class="headerlink" href="#topic-24-exponential-function-manipulation" title="Permanent link">&para;</a></h2>
+<h3 id="241">2.4.1 指数运算性质<a class="headerlink" href="#241" title="Permanent link">&para;</a></h3>
+<h4 id="1-product-property">1. 乘法性质（Product Property）<a class="headerlink" href="#1-product-property" title="Permanent link">&para;</a></h4>
+<div class="arithmatex">\[
+b^m \cdot b^n = b^{m+n}
+\]</div>
+<p><strong>图形意义：</strong> 指数函数的<strong>水平平移</strong>等价于<strong>垂直伸缩</strong>：</p>
+<div class="arithmatex">\[
+b^{x+k} = b^k \cdot b^x = a \cdot b^x \quad \text{其中 } a = b^k
+\]</div>
+<p>即 <span class="arithmatex">\(f(x) = b^{x+k}\)</span> 与 <span class="arithmatex">\(f(x) = (b^k) \cdot b^x\)</span> 是同一函数。</p>
+<h4 id="2-power-property">2. 幂性质（Power Property）<a class="headerlink" href="#2-power-property" title="Permanent link">&para;</a></h4>
+<div class="arithmatex">\[
+(b^m)^n = b^{mn}
+\]</div>
+<p><strong>图形意义：</strong> 指数函数的<strong>水平伸缩</strong>等价于<strong>底数的改变</strong>：</p>
+<div class="arithmatex">\[
+b^{cx} = (b^c)^x
+\]</div>
+<p>即 <span class="arithmatex">\(f(x) = b^{cx}\)</span> 等价于以 <span class="arithmatex">\(b^c\)</span> 为底的新指数函数。</p>
+<h4 id="3">3. 负指数性质<a class="headerlink" href="#3" title="Permanent link">&para;</a></h4>
+<div class="arithmatex">\[
+b^{-n} = \frac{1}{b^n}
+\]</div>
+<h4 id="4">4. 分数指数性质<a class="headerlink" href="#4" title="Permanent link">&para;</a></h4>
+<div class="arithmatex">\[
+b^{1/k} = \sqrt[k]{b}
+\]</div>
+<hr />
+<p><strong>示例：</strong> 将 <span class="arithmatex">\(f(x) = 2^{x+3}\)</span> 改写为 <span class="arithmatex">\(f(x) = a \cdot 2^x\)</span> 的形式。</p>
+<div class="arithmatex">\[
+2^{x+3} = 2^3 \cdot 2^x = 8 \cdot 2^x
+\]</div>
+<p>所以 <span class="arithmatex">\(a = 8\)</span>，即水平左移 <span class="arithmatex">\(3\)</span> 个单位等价于垂直拉伸 <span class="arithmatex">\(8\)</span> 倍。</p>
+<p><strong>示例：</strong> 将 <span class="arithmatex">\(f(x) = 3^{2x}\)</span> 改写为 <span class="arithmatex">\(f(x) = (b)^x\)</span> 的形式。</p>
+<div class="arithmatex">\[
+3^{2x} = (3^2)^x = 9^x
+\]</div>
+<p>所以 <span class="arithmatex">\(b = 9\)</span>。</p>
+<hr />
+<h2 id="topic-25-exponential-function-context-and-data-modeling">TOPIC 2.5 — Exponential Function Context and Data Modeling<a class="headerlink" href="#topic-25-exponential-function-context-and-data-modeling" title="Permanent link">&para;</a></h2>
+<h3 id="251">2.5.1 建模要点<a class="headerlink" href="#251" title="Permanent link">&para;</a></h3>
+<p><strong>指数函数的适用场景：</strong> 当某现象在等长时间间隔内按<strong>恒定比例</strong>变化时。</p>
+<div class="arithmatex">\[
+f(x) = a \cdot b^x
+\]</div>
+<hr />
+<h3 id="252">2.5.2 构建指数模型的方法<a class="headerlink" href="#252" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>从比例和初值构建：</strong> 已知初值 <span class="arithmatex">\(a\)</span> 和增长因子 <span class="arithmatex">\(b\)</span></li>
+<li><strong>从两个点构建：</strong> 解方程组</li>
+<li><strong>用回归拟合：</strong> 用计算器做指数回归</li>
+<li><strong>通过变换构建：</strong> 对基本指数函数 <span class="arithmatex">\(f(x) = a \cdot b^x\)</span> 施加变换</li>
+</ol>
+<p><a id="fix-2-05"></a></p>
+<h3 id="253">2.5.3 两次观测如何确定模型<a class="headerlink" href="#253" title="Permanent link">&para;</a></h3>
+<p>用 <a href="https://apcentral.collegeboard.org/media/pdf/ap26-frq-precalculus.pdf">2026 FRQ 2</a> 的数据练习。设 <span class="arithmatex">\(V(t)=ab^t\)</span>，<span class="arithmatex">\(t\)</span> 以年计，车价以千美元计。第 1 年和第 6 年的观测值分别为 27.2、14.8。</p>
+<ol>
+<li><strong>先列两式</strong>　<span class="arithmatex">\(ab=27.2,\quad ab^6=14.8\)</span>。第 1 年的价格不等于初始价格 <span class="arithmatex">\(a\)</span>。</li>
+<li><strong>相除消元</strong>　<span class="arithmatex">\(b^5=14.8/27.2\)</span>，故 <span class="arithmatex">\(b=(14.8/27.2)^{1/5}\approx0.885\)</span>。用未舍入的 <span class="arithmatex">\(b\)</span> 回代得 <span class="arithmatex">\(a=27.2/b\approx30.721\)</span>。</li>
+<li><strong>解释平均率</strong>　<span class="arithmatex">\((14.8-27.2)/(6-1)=-2.48\)</span>，这五年车价平均每年下降 2.48 千美元。由割线估计第 3 年的价格为 <span class="arithmatex">\(27.2-2.48(3-1)=22.24\)</span> 千美元。模型上凹，故割线在区间内部高估车价。</li>
+<li><strong>限制模型</strong>　若车价降到 2 千美元即捐出，令 <span class="arithmatex">\(ab^t=2\)</span>，得 <span class="arithmatex">\(t=1+\ln(2/27.2)/\ln b\approx22.444\)</span>。此后车辆已捐出，原模型不再适用。</li>
+</ol>
+<hr />
+<h3 id="254-e">2.5.4 自然底数 <span class="arithmatex">\(e\)</span><a class="headerlink" href="#254-e" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+e \approx 2.71828\ldots
+\]</div>
+<p>自然底数 <span class="arithmatex">\(e\)</span> 是微积分中极为重要的常数，常用于建模连续增长/衰减：</p>
+<div class="arithmatex">\[
+f(x) = a \cdot e^{kx}
+\]</div>
+<p>对正初值，连续增长率 <span class="arithmatex">\(k&gt;0\)</span> 表示增长，<span class="arithmatex">\(k&lt;0\)</span> 表示衰减。每单位的乘数为 <span class="arithmatex">\(e^k\)</span>。</p>
+<hr />
+<h3 id="255">2.5.5 百分变化与增长因子<a class="headerlink" href="#255" title="Permanent link">&para;</a></h3>
+<p>对于 <span class="arithmatex">\(f(x) = a \cdot b^x\)</span>，底数 <span class="arithmatex">\(b\)</span> 可理解为<strong>增长因子</strong>：</p>
+<div class="arithmatex">\[
+b = 1 + r
+\]</div>
+<p><a id="fix-2-06"></a></p>
+<p>对正初值，<span class="arithmatex">\(r\)</span> 是每单位输入的相对变化率，用小数表示，且必须有 <span class="arithmatex">\(1+r&gt;0\)</span>。</p>
+<ul>
+<li><span class="arithmatex">\(r&gt;0\)</span> 时增长，<span class="arithmatex">\(-1&lt;r&lt;0\)</span> 时衰减。</li>
+<li><span class="arithmatex">\(r=0\)</span> 时保持不变。<span class="arithmatex">\(r=-1\)</span> 会使底数为 0，不能用通常的实指数模型。</li>
+</ul>
+<p><strong>示例：</strong> 某人口每年增长 <span class="arithmatex">\(5\%\)</span>，则 <span class="arithmatex">\(r = 0.05\)</span>，<span class="arithmatex">\(b = 1.05\)</span>，模型为 <span class="arithmatex">\(P(t) = P_0 \cdot (1.05)^t\)</span>。<br />
+若每年衰减 <span class="arithmatex">\(5\%\)</span>，则 <span class="arithmatex">\(r = -0.05\)</span>，<span class="arithmatex">\(b = 0.95\)</span>，模型为 <span class="arithmatex">\(P(t) = P_0 \cdot (0.95)^t\)</span>。</p>
+<hr />
+<h3 id="256">2.5.6 等价形式的实际意义<a class="headerlink" href="#256" title="Permanent link">&para;</a></h3>
+<p>如果 <span class="arithmatex">\(d\)</span> 表示天数，<span class="arithmatex">\(f(d) = 2^d\)</span> 表示<strong>每天翻倍</strong>，但等价形式：</p>
+<div class="arithmatex">\[
+f(d) = (2^7)^{d/7} = 128^{d/7}
+\]</div>
+<p>表示<strong>每周变为 <span class="arithmatex">\(128\)</span> 倍</strong>。</p>
+<hr />
+<h2 id="topic-26-competing-function-model-validation">TOPIC 2.6 — Competing Function Model Validation<a class="headerlink" href="#topic-26-competing-function-model-validation" title="Permanent link">&para;</a></h2>
+<h3 id="261">2.6.1 模型比较与验证<a class="headerlink" href="#261" title="Permanent link">&para;</a></h3>
+<p>先在同一组数据上拟合候选模型，再比较残差图与实际含义。</p>
+<p><strong>选择模型的依据：</strong>
+- 上下文线索
+- 残差分析（residual plot）</p>
+<hr />
+<h3 id="262">2.6.2 残差分析<a class="headerlink" href="#262" title="Permanent link">&para;</a></h3>
+<p><a id="fix-2-08"></a></p>
+<p>残差 <span class="arithmatex">\(e=y-\hat y\)</span>，即实测值减预测值。横轴取输入，纵轴取残差，画出 <span class="arithmatex">\(e=0\)</span> 作为参照。正残差表示低估，负残差表示高估，<span class="arithmatex">\(\lvert e\rvert\)</span> 表示误差大小。</p>
+<p>例如实际售出 12 件，预测 15 件，残差为 <span class="arithmatex">\(-3\)</span>，即高估了 3 件。易腐商品要考虑积压损失，缺货代价高的商品则更要避免低估。残差围绕 0 随机分散支持模型，若出现弧线或趋势，应重新选模。</p>
+<hr />
+<h3 id="263">2.6.3 关键判断<a class="headerlink" href="#263" title="Permanent link">&para;</a></h3>
+<ul>
+<li>线性：输出值在等长输入区间上变化率恒定  </li>
+<li>指数：输出值在等长输入区间上比例恒定  </li>
+<li>二次：变化率本身呈线性变化</li>
+</ul>
+<p><a id="fix-2-07"></a></p>
+<h3 id="264">2.6.4 用同一组数据比较回归结果<a class="headerlink" href="#264" title="Permanent link">&para;</a></h3>
+<p>录入下表的 <span class="arithmatex">\(x,y\)</span> 两列，分别做线性回归和二次回归。用原始 <span class="arithmatex">\(y\)</span> 减去各模型的预测值。</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;"><span class="arithmatex">\(x\)</span></th>
+<th style="text-align: right;"><span class="arithmatex">\(y\)</span></th>
+<th style="text-align: right;">线性预测 <span class="arithmatex">\(3x\)</span></th>
+<th style="text-align: right;">线性残差</th>
+<th style="text-align: right;">二次预测 <span class="arithmatex">\(x^2+1\)</span></th>
+<th style="text-align: right;">二次残差</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">−1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">−1</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="线性残差呈弧形，二次残差均为零" src="../figures/residuals.svg" /></p>
+<p>线性残差两端为正、中间为负，提示模型漏掉了弯曲趋势。二次模型恰好通过这四点。数据也没有固定输出比，故普通指数式无法精确穿过全部四点。样本较少，外推还需更多数据。</p>
+<hr />
+<h2 id="topic-27-composition-of-functions">TOPIC 2.7 — Composition of Functions<a class="headerlink" href="#topic-27-composition-of-functions" title="Permanent link">&para;</a></h2>
+<h3 id="271">2.7.1 复合函数定义<a class="headerlink" href="#271" title="Permanent link">&para;</a></h3>
+<p>若 <span class="arithmatex">\(f\)</span> 和 <span class="arithmatex">\(g\)</span> 是函数，则复合函数 <span class="arithmatex">\(f \circ g\)</span> 定义为：</p>
+<div class="arithmatex">\[
+(f \circ g)(x) = f(g(x))
+\]</div>
+<p>即先对 <span class="arithmatex">\(x\)</span> 应用 <span class="arithmatex">\(g\)</span>，再将结果作为 <span class="arithmatex">\(f\)</span> 的输入。</p>
+<p><strong>复合函数的定义域</strong>　先要求 <span class="arithmatex">\(x\)</span> 在 <span class="arithmatex">\(g\)</span> 的定义域内，再要求 <span class="arithmatex">\(g(x)\)</span> 在 <span class="arithmatex">\(f\)</span> 的定义域内。</p>
+<hr />
+<h3 id="272">2.7.2 重要性质<a class="headerlink" href="#272" title="Permanent link">&para;</a></h3>
+<p><strong>复合不满足交换律：</strong></p>
+<div class="arithmatex">\[
+f(g(x)) \neq g(f(x)) \quad \text{（通常情况）}
+\]</div>
+<p><strong>恒等函数：</strong> <span class="arithmatex">\(f(x) = x\)</span> 与任何函数 <span class="arithmatex">\(g\)</span> 复合：</p>
+<div class="arithmatex">\[
+g(f(x)) = f(g(x)) = g(x)
+\]</div>
+<hr />
+<h3 id="273">2.7.3 复合的代数表示<a class="headerlink" href="#273" title="Permanent link">&para;</a></h3>
+<p>若 <span class="arithmatex">\(f\)</span> 和 <span class="arithmatex">\(g\)</span> 有解析式，则将 <span class="arithmatex">\(g(x)\)</span> 代入 <span class="arithmatex">\(f\)</span> 中的每个 <span class="arithmatex">\(x\)</span>：</p>
+<p><strong>示例：</strong> <span class="arithmatex">\(f(x) = x^2 + 1\)</span>, <span class="arithmatex">\(g(x) = 3x\)</span></p>
+<div class="arithmatex">\[
+f(g(x)) = f(3x) = (3x)^2 + 1 = 9x^2 + 1
+\]</div>
+<div class="arithmatex">\[
+g(f(x)) = g(x^2 + 1) = 3(x^2 + 1) = 3x^2 + 3
+\]</div>
+<p>可见 <span class="arithmatex">\(f(g(x)) \neq g(f(x))\)</span>。</p>
+<p><a id="fix-2-09"></a></p>
+<h3 id="274">2.7.4 先查表，再验证外层的定义域<a class="headerlink" href="#274" title="Permanent link">&para;</a></h3>
+<p>另取 <span class="arithmatex">\(g(u)=\ln u\)</span>。要算 <span class="arithmatex">\((g\circ f)(x)\)</span>，读出中间值后再看它能否作为对数的真数。</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;"><span class="arithmatex">\(x\)</span></th>
+<th style="text-align: right;">表中读出的 <span class="arithmatex">\(f(x)\)</span></th>
+<th><span class="arithmatex">\(g(f(x))\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;"><span class="arithmatex">\(-2\)</span></td>
+<td style="text-align: right;"><span class="arithmatex">\(0\)</span></td>
+<td>未定义，真数须为正</td>
+</tr>
+<tr>
+<td style="text-align: right;"><span class="arithmatex">\(0\)</span></td>
+<td style="text-align: right;"><span class="arithmatex">\(2\)</span></td>
+<td><span class="arithmatex">\(\ln 2\)</span></td>
+</tr>
+<tr>
+<td style="text-align: right;"><span class="arithmatex">\(2\)</span></td>
+<td style="text-align: right;"><span class="arithmatex">\(5\)</span></td>
+<td><span class="arithmatex">\(\ln 5\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>图像题也可照此操作。先在横轴找到输入，读出纵坐标，再把这个数送入外层函数。</p>
+<hr />
+<h3 id="275">2.7.5 函数的分解<a class="headerlink" href="#275" title="Permanent link">&para;</a></h3>
+<p>一个复杂函数可分解为简单函数的复合：</p>
+<p><strong>示例：</strong> <span class="arithmatex">\(h(x) = \sqrt{2^x + 1}\)</span></p>
+<p>令 <span class="arithmatex">\(f(x) = \sqrt{x}\)</span>，<span class="arithmatex">\(g(x) = x + 1\)</span>，<span class="arithmatex">\(k(x) = 2^x\)</span></p>
+<p>则 <span class="arithmatex">\(h(x) = f(g(k(x)))\)</span></p>
+<hr />
+<h3 id="276">2.7.6 变换与复合<a class="headerlink" href="#276" title="Permanent link">&para;</a></h3>
+<p><strong>水平/垂直平移</strong>可理解为与 <span class="arithmatex">\(g(x) = x + k\)</span> 复合<br />
+<strong>水平/垂直伸缩</strong>可理解为与 <span class="arithmatex">\(g(x) = kx\)</span> 复合</p>
+<hr />
+<h2 id="topic-28-inverse-functions">TOPIC 2.8 — Inverse Functions<a class="headerlink" href="#topic-28-inverse-functions" title="Permanent link">&para;</a></h2>
+<h3 id="281">2.8.1 反函数定义<a class="headerlink" href="#281" title="Permanent link">&para;</a></h3>
+<p>函数 <span class="arithmatex">\(f\)</span> 在指定定义域上<strong>可逆</strong>（invertible）的条件是：每个输出值对应唯一的输入值（即<strong>一一对应</strong>，满足水平线测试）。</p>
+<p><a id="fix-2-10"></a></p>
+<p><strong>图像论证示范</strong></p>
+<ul>
+<li><a href="https://apcentral.collegeboard.org/media/pdf/ap24-frq-precalculus.pdf">2024 Q1</a> 中，<span class="arithmatex">\((-3,1)\)</span> 与 <span class="arithmatex">\((0,1)\)</span> 在同一图上。交换坐标后，输入 1 同时对应 <span class="arithmatex">\(-3\)</span> 和 0，故原函数在给定域上不可逆。</li>
+<li><a href="https://apcentral.collegeboard.org/media/pdf/ap26-frq-precalculus.pdf">2026 Q1</a> 的图像从 <span class="arithmatex">\((-3,-2)\)</span> 到 <span class="arithmatex">\((3,9)\)</span> 在全域严格递增，所以任意两点都不会有相同的纵坐标，故可逆。关键证据是全程严格递增。</li>
+</ul>
+<div class="arithmatex">\[
+f^{-1}(b) = a \quad \text{当且仅当} \quad f(a) = b
+\]</div>
+<p>即反函数 <span class="arithmatex">\(f^{-1}\)</span> 将 <span class="arithmatex">\(f\)</span> 的输出映射回输入。如果 <span class="arithmatex">\(f\)</span> 包含有序对 <span class="arithmatex">\((a, b)\)</span>，则 <span class="arithmatex">\(f^{-1}\)</span> 包含 <span class="arithmatex">\((b, a)\)</span>。</p>
+<hr />
+<h3 id="282">2.8.2 核心性质<a class="headerlink" href="#282" title="Permanent link">&para;</a></h3>
+<p><strong>复合性质：</strong> 函数与其反函数复合得到恒等函数：</p>
+<p><a id="fix-2-11"></a></p>
+<ul>
+<li><span class="arithmatex">\(f^{-1}(f(x))=x\)</span>，其中 <span class="arithmatex">\(x\)</span> 属于 <span class="arithmatex">\(f\)</span> 的定义域。</li>
+<li><span class="arithmatex">\(f(f^{-1}(y))=y\)</span>，其中 <span class="arithmatex">\(y\)</span> 属于 <span class="arithmatex">\(f\)</span> 的值域。</li>
+</ul>
+<p>例如 <span class="arithmatex">\(f(x)=2^x\)</span> 允许 <span class="arithmatex">\(x=-1\)</span>，而 <span class="arithmatex">\(f^{-1}(y)=\log_2y\)</span> 不允许 <span class="arithmatex">\(y=-1\)</span>。</p>
+<p><strong>定义域与值域互换：</strong>
+- <span class="arithmatex">\(f\)</span> 的定义域 <span class="arithmatex">\(=\)</span> <span class="arithmatex">\(f^{-1}\)</span> 的值域
+- <span class="arithmatex">\(f\)</span> 的值域 <span class="arithmatex">\(=\)</span> <span class="arithmatex">\(f^{-1}\)</span> 的定义域</p>
+<hr />
+<h3 id="283">2.8.3 三种求反函数的方法<a class="headerlink" href="#283" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">方法</th>
+<th style="text-align: center;">操作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>数值法</strong></td>
+<td style="text-align: center;">反转输入输出对：<span class="arithmatex">\((a, b) \to (b, a)\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>图像法</strong></td>
+<td style="text-align: center;">关于 <span class="arithmatex">\(y = x\)</span> 反射（即恒等函数 <span class="arithmatex">\(h(x) = x\)</span>）</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>解析法</strong></td>
+<td style="text-align: center;">交换 <span class="arithmatex">\(x\)</span> 和 <span class="arithmatex">\(y\)</span>，再解出 <span class="arithmatex">\(y\)</span></td>
+</tr>
+</tbody>
+</table>
+<p><strong>示例（解析法）：</strong> 求 <span class="arithmatex">\(f(x) = 2x + 3\)</span> 的反函数。</p>
+<ol>
+<li>令 <span class="arithmatex">\(y = 2x + 3\)</span></li>
+<li>交换 <span class="arithmatex">\(x\)</span> 和 <span class="arithmatex">\(y\)</span>：<span class="arithmatex">\(x = 2y + 3\)</span></li>
+<li>解出 <span class="arithmatex">\(y\)</span>：<span class="arithmatex">\(x - 3 = 2y \implies y = \frac{x - 3}{2}\)</span></li>
+<li>所以 <span class="arithmatex">\(f^{-1}(x) = \frac{x - 3}{2}\)</span></li>
+</ol>
+<p>验证：<span class="arithmatex">\(f(f^{-1}(x)) = 2\left(\frac{x-3}{2}\right) + 3 = x - 3 + 3 = x\)</span> ✓</p>
+<hr />
+<h3 id="284">2.8.4 注意事项<a class="headerlink" href="#284" title="Permanent link">&para;</a></h3>
+<p><a id="fix-2-12"></a></p>
+<ul>
+<li>将 <span class="arithmatex">\(f(x)=x^2\)</span> 限于 <span class="arithmatex">\(x\ge0\)</span> 时，反函数为 <span class="arithmatex">\(\sqrt{x}\)</span>。限于 <span class="arithmatex">\(x\le0\)</span> 时，反函数为 <span class="arithmatex">\(-\sqrt{x}\)</span>。两个反函数的定义域都是 <span class="arithmatex">\([0,\infty)\)</span>。例如输入 9 时，两支分别还原 3 和 <span class="arithmatex">\(-3\)</span>。</li>
+<li>情境限制也可能影响反函数的适用性</li>
+</ul>
+<hr />
+<h2 id="topic-29-logarithmic-expressions">TOPIC 2.9 — Logarithmic Expressions<a class="headerlink" href="#topic-29-logarithmic-expressions" title="Permanent link">&para;</a></h2>
+<h3 id="291">2.9.1 对数定义<a class="headerlink" href="#291" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\log_b c = a \quad \iff \quad b^a = c
+\]</div>
+<p><a id="fix-2-13"></a></p>
+<p><span class="arithmatex">\(\log_b c\)</span> 回答「把底数 <span class="arithmatex">\(b\)</span> 提到几次幂才能得到 <span class="arithmatex">\(c\)</span>？」例如 <span class="arithmatex">\(4^{1/2}=2\)</span>，所以 <span class="arithmatex">\(\log_4 2=1/2\)</span>。指数可以是分数。</p>
+<p>其中：
+- <span class="arithmatex">\(b\)</span> = 底数（<span class="arithmatex">\(b &gt; 0\)</span>, <span class="arithmatex">\(b \neq 1\)</span>）
+- <span class="arithmatex">\(c\)</span> = 真数（<strong>必须满足 <span class="arithmatex">\(c &gt; 0\)</span></strong>，否则对数无定义）
+- <span class="arithmatex">\(a\)</span> = 对数值</p>
+<hr />
+<h3 id="292">2.9.2 常用对数<a class="headerlink" href="#292" title="Permanent link">&para;</a></h3>
+<ul>
+<li>常用对数 <span class="arithmatex">\(\log x=\log_{10}x\)</span>，底数为 10。</li>
+<li>自然对数 <span class="arithmatex">\(\ln x=\log_e x\)</span>，底数为 <span class="arithmatex">\(e\)</span>。</li>
+</ul>
+<hr />
+<h3 id="293">2.9.3 对数标尺<a class="headerlink" href="#293" title="Permanent link">&para;</a></h3>
+<p>在对数标尺上，每单位代表底数的<strong>乘法变化</strong>。</p>
+<p>例如，以 <span class="arithmatex">\(10\)</span> 为底的对数标尺：</p>
+<div class="arithmatex">\[
+\ldots, 0, 1, 2, 3, \ldots \quad \text{对应} \quad 10^0, 10^1, 10^2, 10^3, \ldots
+\]</div>
+<p>即 <span class="arithmatex">\(1, 10, 100, 1000, \ldots\)</span></p>
+<p><strong>示例：</strong> <span class="arithmatex">\(\log_{10} 1000 = 3\)</span>，因为 <span class="arithmatex">\(10^3 = 1000\)</span></p>
+<p><strong>示例：</strong> <span class="arithmatex">\(\log_2 32 = 5\)</span>，因为 <span class="arithmatex">\(2^5 = 32\)</span></p>
+<p><strong>示例：</strong> <span class="arithmatex">\(\log_3 \frac{1}{9} = -2\)</span>，因为 <span class="arithmatex">\(3^{-2} = \frac{1}{9}\)</span></p>
+<hr />
+<h2 id="topic-210-inverses-of-exponential-functions">TOPIC 2.10 — Inverses of Exponential Functions<a class="headerlink" href="#topic-210-inverses-of-exponential-functions" title="Permanent link">&para;</a></h2>
+<h3 id="2101">2.10.1 对数函数 = 指数函数的反函数<a class="headerlink" href="#2101" title="Permanent link">&para;</a></h3>
+<p>指数函数 <span class="arithmatex">\(f(x) = b^x\)</span> 与对数函数 <span class="arithmatex">\(g(x) = \log_b x\)</span> 互为反函数：</p>
+<div class="arithmatex">\[
+f(g(x))=b^{\log_b x}=x,\qquad x&gt;0
+\]</div>
+<div class="arithmatex">\[
+g(f(x))=\log_b(b^x)=x,\qquad x\in\mathbb R
+\]</div>
+<hr />
+<h3 id="2102">2.10.2 对数函数的一般形式<a class="headerlink" href="#2102" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+f(x) = a \cdot \log_b x
+\]</div>
+<p>其中 <span class="arithmatex">\(b &gt; 0\)</span>, <span class="arithmatex">\(b \neq 1\)</span>, <span class="arithmatex">\(a \neq 0\)</span>。</p>
+<hr />
+<h3 id="2103">2.10.3 变化关系的逆反性<a class="headerlink" href="#2103" title="Permanent link">&para;</a></h3>
+<p><a id="fix-2-14"></a></p>
+<table>
+<thead>
+<tr>
+<th>指数函数 <span class="arithmatex">\(y=b^x\)</span></th>
+<th>对数函数 <span class="arithmatex">\(y=\log_b x\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>输入增加 <span class="arithmatex">\(h\)</span>，输出乘 <span class="arithmatex">\(b^h\)</span></td>
+<td>正输入乘 <span class="arithmatex">\(b^h\)</span>，输出增加 <span class="arithmatex">\(h\)</span></td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(2^x\)</span> 的输入增加 3，输出乘 8</td>
+<td><span class="arithmatex">\(\log_2 x\)</span> 的输入乘 8，输出增加 3</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="2104">2.10.4 图像关系<a class="headerlink" href="#2104" title="Permanent link">&para;</a></h3>
+<p>指数函数 <span class="arithmatex">\(g(x) = b^x\)</span> 与对数函数 <span class="arithmatex">\(f(x) = \log_b x\)</span> 的图像关于直线 <span class="arithmatex">\(y = x\)</span> 对称：</p>
+<ul>
+<li>若 <span class="arithmatex">\((s, t)\)</span> 在指数函数上，则 <span class="arithmatex">\((t, s)\)</span> 在对数函数上</li>
+</ul>
+<hr />
+<h2 id="topic-211-logarithmic-functions">TOPIC 2.11 — Logarithmic Functions<a class="headerlink" href="#topic-211-logarithmic-functions" title="Permanent link">&para;</a></h2>
+<h3 id="2111">2.11.1 关键特征<a class="headerlink" href="#2111" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+f(x) = a \cdot \log_b x
+\]</div>
+<blockquote>
+<p><strong>关于 <span class="arithmatex">\(a\)</span> 的符号说明：</strong> 以下讨论假设 <span class="arithmatex">\(a &gt; 0\)</span>（常见建模情形）。若 <span class="arithmatex">\(a &lt; 0\)</span>，图像关于 <span class="arithmatex">\(x\)</span> 轴反射，单调性和凹凸性会反转（递增变递减，凹向反转）。</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">特征</th>
+<th style="text-align: center;"><span class="arithmatex">\(a&gt;0\)</span>，<span class="arithmatex">\(b&gt;0\)</span> 且 <span class="arithmatex">\(b\ne1\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>定义域</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(x &gt; 0\)</span>（正实数）</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>值域</strong></td>
+<td style="text-align: center;">全体实数 <span class="arithmatex">\(\mathbb{R}\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>单调性</strong></td>
+<td style="text-align: center;">始终递增（<span class="arithmatex">\(b &gt; 1\)</span>）或始终递减（<span class="arithmatex">\(0 &lt; b &lt; 1\)</span>）</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>凹凸性</strong></td>
+<td style="text-align: center;">始终凹向下（<span class="arithmatex">\(b &gt; 1\)</span>）或凹向上（<span class="arithmatex">\(0 &lt; b &lt; 1\)</span>）</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>极值</strong></td>
+<td style="text-align: center;">自然定义域上无极值，限域后检查所含端点</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>反弯点</strong></td>
+<td style="text-align: center;">无</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="2112-a-0">2.11.2 端行为与渐近线（<span class="arithmatex">\(a &gt; 0\)</span> 时）<a class="headerlink" href="#2112-a-0" title="Permanent link">&para;</a></h3>
+<p>对数函数有<strong>垂直渐近线</strong> <span class="arithmatex">\(x = 0\)</span>：</p>
+<div class="arithmatex">\[
+\lim_{x \to 0^+} \log_b x = \begin{cases} -\infty &amp; (b &gt; 1) \\ \infty &amp; (0 &lt; b &lt; 1) \end{cases}
+\]</div>
+<div class="arithmatex">\[
+\lim_{x \to \infty} \log_b x = \begin{cases} \infty &amp; (b &gt; 1) \\ -\infty &amp; (0 &lt; b &lt; 1) \end{cases}
+\]</div>
+<hr />
+<h3 id="2113">2.11.3 对数函数的判定<a class="headerlink" href="#2113" title="Permanent link">&para;</a></h3>
+<p>若函数 <span class="arithmatex">\(f\)</span> 的加法变换 <span class="arithmatex">\(g(x) = f(x + k)\)</span> 在等长输出区间上输入值呈比例变化，则 <span class="arithmatex">\(f\)</span> 是对数函数。</p>
+<hr />
+<h2 id="topic-212-logarithmic-function-manipulation">TOPIC 2.12 — Logarithmic Function Manipulation<a class="headerlink" href="#topic-212-logarithmic-function-manipulation" title="Permanent link">&para;</a></h2>
+<p><a id="fix-2-15"></a></p>
+<h3 id="2121">2.12.1 对数运算法则（三大核心性质）<a class="headerlink" href="#2121" title="Permanent link">&para;</a></h3>
+<p>以下法则均取 <span class="arithmatex">\(b&gt;0,b\ne1\)</span>。拆乘积时须有 <span class="arithmatex">\(x&gt;0,y&gt;0\)</span>，拆商也一样。将幂的指数移到对数前时，先检查底下的变量是否为正。</p>
+<p><strong>容易丢解的例子</strong>　若 <span class="arithmatex">\(x\ne0\)</span>，则 <span class="arithmatex">\(\log_b(x^2)=2\log_b\lvert x\rvert\)</span>。例如 <span class="arithmatex">\(\log_2(x^2)=4\)</span> 给出 <span class="arithmatex">\(x^2=16\)</span>，故 <span class="arithmatex">\(x=\pm4\)</span>。误写成 <span class="arithmatex">\(2\log_2 x\)</span> 会漏掉负根。</p>
+<h4 id="1">1. 乘法性质（积变和）<a class="headerlink" href="#1" title="Permanent link">&para;</a></h4>
+<div class="arithmatex">\[
+\log_b(xy) = \log_b x + \log_b y
+\]</div>
+<p><strong>图形意义：</strong> 对数函数的<strong>水平伸缩</strong>等价于<strong>垂直平移</strong>：</p>
+<div class="arithmatex">\[
+\log_b(kx) = \log_b k + \log_b x = a + \log_b x \quad \text{其中 } a = \log_b k
+\]</div>
+<h4 id="2">2. 幂性质（指数提前）<a class="headerlink" href="#2" title="Permanent link">&para;</a></h4>
+<div class="arithmatex">\[
+\log_b(x^n) = n \cdot \log_b x
+\]</div>
+<p><strong>图形意义：</strong> 将对数函数的输入取幂，等价于<strong>垂直伸缩</strong>：</p>
+<div class="arithmatex">\[
+\log_b(x^k) = k \cdot \log_b x
+\]</div>
+<h4 id="3_1">3. 换底公式<a class="headerlink" href="#3_1" title="Permanent link">&para;</a></h4>
+<div class="arithmatex">\[
+\log_b x = \frac{\log_a x}{\log_a b}
+\]</div>
+<p>其中 <span class="arithmatex">\(a &gt; 0\)</span>, <span class="arithmatex">\(a \neq 1\)</span>。</p>
+<p><strong>意义：</strong> 所有对数函数都是彼此的<strong>垂直伸缩</strong>。</p>
+<hr />
+<h3 id="2122">2.12.2 自然对数<a class="headerlink" href="#2122" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\ln x = \log_e x
+\]</div>
+<p>自然对数 <span class="arithmatex">\(\ln x\)</span> 是底数为 <span class="arithmatex">\(e\)</span> 的对数函数。</p>
+<hr />
+<p><strong>示例（乘法性质）：</strong> <span class="arithmatex">\(\log_2(8 \cdot 4) = \log_2 8 + \log_2 4 = 3 + 2 = 5\)</span></p>
+<p>验证：<span class="arithmatex">\(8 \cdot 4 = 32\)</span>，<span class="arithmatex">\(\log_2 32 = 5\)</span> ✓</p>
+<p><strong>示例（幂性质）：</strong> <span class="arithmatex">\(\log_3(9^4) = 4 \cdot \log_3 9 = 4 \cdot 2 = 8\)</span></p>
+<p>验证：<span class="arithmatex">\(9^4 = 6561\)</span>，<span class="arithmatex">\(\log_3 6561 = 8\)</span>（因为 <span class="arithmatex">\(3^8 = 6561\)</span>）✓</p>
+<p><strong>示例（换底公式）：</strong> <span class="arithmatex">\(\log_2 5 = \frac{\log_{10} 5}{\log_{10} 2} \approx \frac{0.6990}{0.3010} \approx 2.322\)</span></p>
+<hr />
+<h2 id="topic-213-exponential-and-logarithmic-equations-and-inequalities">TOPIC 2.13 — Exponential and Logarithmic Equations and Inequalities<a class="headerlink" href="#topic-213-exponential-and-logarithmic-equations-and-inequalities" title="Permanent link">&para;</a></h2>
+<h3 id="2131">2.13.1 解方程策略<a class="headerlink" href="#2131" title="Permanent link">&para;</a></h3>
+<p>利用指数性质、对数性质和<strong>指数-对数逆关系</strong>来解方程：</p>
+<div class="arithmatex">\[
+b^{\log_b x} = x \quad \text{和} \quad \log_b(b^x) = x
+\]</div>
+<hr />
+<h3 id="2132">2.13.2 常见方法<a class="headerlink" href="#2132" title="Permanent link">&para;</a></h3>
+<p><strong>方法 1：取对数法</strong> — 解指数方程</p>
+<div class="arithmatex">\[
+a^x = b \implies \ln(a^x) = \ln b \implies x \ln a = \ln b \implies x = \frac{\ln b}{\ln a}
+\]</div>
+<p><strong>方法 2：指数化法</strong> — 解对数方程</p>
+<div class="arithmatex">\[
+\log_b x = c \implies x = b^c
+\]</div>
+<hr />
+<h3 id="2133">2.13.3 增根检查<a class="headerlink" href="#2133" title="Permanent link">&para;</a></h3>
+<p>解完方程后，必须检查结果是否满足原方程的定义域限制（真数 <span class="arithmatex">\(&gt; 0\)</span>，底数 <span class="arithmatex">\(&gt; 0\)</span>, <span class="arithmatex">\(\neq 1\)</span>）。</p>
+<hr />
+<p><strong>示例 1（指数方程）：</strong> 解 <span class="arithmatex">\(3^{x+1} = 27\)</span></p>
+<div class="arithmatex">\[
+3^{x+1} = 27 = 3^3 \implies x + 1 = 3 \implies x = 2
+\]</div>
+<p><strong>示例 2（取对数法）：</strong> 解 <span class="arithmatex">\(2^x = 10\)</span></p>
+<div class="arithmatex">\[
+2^x = 10 \implies \ln(2^x) = \ln 10 \implies x \ln 2 = \ln 10 \implies x = \frac{\ln 10}{\ln 2} \approx 3.322
+\]</div>
+<p><strong>示例 3（对数方程）：</strong> 解 <span class="arithmatex">\(\log_2(x + 1) = 3\)</span></p>
+<div class="arithmatex">\[
+\log_2(x + 1) = 3 \implies x + 1 = 2^3 = 8 \implies x = 7
+\]</div>
+<p>验证：<span class="arithmatex">\(\log_2(7 + 1) = \log_2 8 = 3\)</span> ✓</p>
+<p><strong>示例 4（换元法，需舍根）：</strong> 解 <span class="arithmatex">\(e^{2x} - e^x - 12 = 0\)</span></p>
+<p>令 <span class="arithmatex">\(u = e^x &gt; 0\)</span>，原方程化为</p>
+<div class="arithmatex">\[
+u^2 - u - 12 = (u-4)(u+3) = 0 \implies u = 4 \quad \text{或} \quad u = -3
+\]</div>
+<p>由于 <span class="arithmatex">\(u = e^x &gt; 0\)</span>，舍去 <span class="arithmatex">\(u = -3\)</span>；于是 <span class="arithmatex">\(e^x = 4\)</span>，唯一实解为 <span class="arithmatex">\(x = \ln 4\)</span>。验根：<span class="arithmatex">\(e^{2\ln 4} - e^{\ln 4} - 12 = 16 - 4 - 12 = 0\)</span> ✓。换元后必须检查所得根是否满足新变量的取值范围，不能直接把两个根都代回。</p>
+<hr />
+<h3 id="2134">2.13.4 解不等式的方法<a class="headerlink" href="#2134" title="Permanent link">&para;</a></h3>
+<p>解指数/对数不等式时，关键是利用函数的<strong>单调性</strong>，并注意定义域限制。</p>
+<h4 id="_1">指数不等式<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h4>
+<p><strong>步骤：</strong>
+1. 化为同底或取对数
+2. 根据底数 <span class="arithmatex">\(b\)</span> 的大小决定不等号方向
+   - 若 <span class="arithmatex">\(b &gt; 1\)</span>，函数递增，不等号方向不变
+   - 若 <span class="arithmatex">\(0 &lt; b &lt; 1\)</span>，函数递减，不等号方向反转</p>
+<p><strong>示例 4（指数不等式）：</strong> 解 <span class="arithmatex">\(2^x &gt; 5\)</span></p>
+<p>因为 <span class="arithmatex">\(2 &gt; 1\)</span>，函数递增，两边取以 <span class="arithmatex">\(2\)</span> 为底的对数（或取 <span class="arithmatex">\(\ln\)</span>）：</p>
+<div class="arithmatex">\[
+2^x &gt; 5 \implies \log_2(2^x) &gt; \log_2 5 \implies x &gt; \log_2 5
+\]</div>
+<p>或 <span class="arithmatex">\(x &gt; \frac{\ln 5}{\ln 2} \approx 2.322\)</span>。</p>
+<p><strong>示例 5（指数不等式，底数小于 1）：</strong> 解 <span class="arithmatex">\(\left(\frac{1}{2}\right)^x \geq 8\)</span></p>
+<p>底数 <span class="arithmatex">\(b = 0.5 &lt; 1\)</span>，函数递减，取对数时不等号反转：</p>
+<div class="arithmatex">\[
+\left(\frac{1}{2}\right)^x \geq 8 \implies \log_{0.5}\left(\left(\frac{1}{2}\right)^x\right) \leq \log_{0.5} 8 \implies x \leq \log_{0.5} 8
+\]</div>
+<p>计算 <span class="arithmatex">\(\log_{0.5} 8 = \frac{\ln 8}{\ln 0.5} = \frac{\ln 8}{-\ln 2} = -3\)</span>，所以 <span class="arithmatex">\(x \leq -3\)</span>。</p>
+<h4 id="_2">对数不等式<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h4>
+<p><a id="fix-2-16"></a></p>
+<p><strong>步骤：</strong>
+1. 确定定义域（真数 <span class="arithmatex">\(&gt; 0\)</span>）
+2. 化为同底，根据底数判断单调性
+3. 对同底对数，<span class="arithmatex">\(b&gt;1\)</span> 时保持不等号方向，<span class="arithmatex">\(0&lt;b&lt;1\)</span> 时反转方向，因为后者严格递减。
+4. 将解集与原定义域取交集。可用下面的例 7 检验反向和端点。</p>
+<p><strong>示例 6（对数不等式）：</strong> 解 <span class="arithmatex">\(\log_2(x - 1) &lt; 3\)</span></p>
+<p>定义域：<span class="arithmatex">\(x - 1 &gt; 0 \implies x &gt; 1\)</span>。<br />
+底数 <span class="arithmatex">\(2 &gt; 1\)</span>，函数递增，去掉对数时不等号不变：</p>
+<div class="arithmatex">\[
+\log_2(x - 1) &lt; 3 \implies x - 1 &lt; 2^3 = 8 \implies x &lt; 9
+\]</div>
+<p>结合定义域：<span class="arithmatex">\(1 &lt; x &lt; 9\)</span>。</p>
+<p><strong>示例 7（对数不等式，底数小于 1）：</strong> 解 <span class="arithmatex">\(\log_{0.5}(x + 2) \geq -1\)</span></p>
+<p>定义域：<span class="arithmatex">\(x + 2 &gt; 0 \implies x &gt; -2\)</span>。<br />
+底数 <span class="arithmatex">\(0.5 &lt; 1\)</span>，函数递减，去掉对数时不等号反转：</p>
+<div class="arithmatex">\[
+\log_{0.5}(x + 2) \geq -1 \implies x + 2 \leq (0.5)^{-1} = 2 \implies x \leq 0
+\]</div>
+<p>结合定义域：<span class="arithmatex">\(-2 &lt; x \leq 0\)</span>。</p>
+<hr />
+<h3 id="2135">2.13.5 综合变换形式<a class="headerlink" href="#2135" title="Permanent link">&para;</a></h3>
+<p>指数函数变换形式的反函数：</p>
+<p><a id="fix-2-17"></a></p>
+<p>设 <span class="arithmatex">\(a\ne0,\ b&gt;0,\ b\ne1\)</span>。由 <span class="arithmatex">\(y=ab^{x-h}+k\)</span>，先减 <span class="arithmatex">\(k\)</span>、除以 <span class="arithmatex">\(a\)</span>，再取对数并加回 <span class="arithmatex">\(h\)</span>。交换输入输出后得到</p>
+<div class="arithmatex">\[
+f^{-1}(x)=h+\log_b\left(\frac{x-k}{a}\right),\qquad \frac{x-k}{a}&gt;0.
+\]</div>
+<p>若 <span class="arithmatex">\(a&gt;0\)</span>，逆函数输入须满足 <span class="arithmatex">\(x&gt;k\)</span>。若 <span class="arithmatex">\(a&lt;0\)</span>，须满足 <span class="arithmatex">\(x&lt;k\)</span>。例如 <span class="arithmatex">\(f(x)=3-2\cdot5^x\)</span> 的逆函数是 <span class="arithmatex">\(\log_5((3-x)/2)\)</span>，定义域为 <span class="arithmatex">\(x&lt;3\)</span>。</p>
+<p>对于 <span class="arithmatex">\(g(x)=a\log_b(x-h)+k\)</span>，原域为 <span class="arithmatex">\(x&gt;h\)</span>，反函数 <span class="arithmatex">\(g^{-1}(x)=h+b^{(x-k)/a}\)</span> 的定义域为全体实数。</p>
+<hr />
+<h2 id="topic-214-logarithmic-function-context-and-data-modeling">TOPIC 2.14 — Logarithmic Function Context and Data Modeling<a class="headerlink" href="#topic-214-logarithmic-function-context-and-data-modeling" title="Permanent link">&para;</a></h2>
+<h3 id="2141">2.14.1 对数模型的应用<a class="headerlink" href="#2141" title="Permanent link">&para;</a></h3>
+<p>对数函数作为指数函数的反函数，适用于建模<strong>输入值按比例变化、输出值等长变化</strong>的情境。</p>
+<p><strong>实际应用：</strong>
+- 声音强度（分贝）
+- 地震震级（里氏震级）
+- pH 值（酸碱度）
+- 人类工作记忆</p>
+<hr />
+<h3 id="2142">2.14.2 构建对数模型的方法<a class="headerlink" href="#2142" title="Permanent link">&para;</a></h3>
+<ol>
+<li><strong>从比例和零点构建</strong></li>
+<li><strong>从两个点构建：</strong> 解方程组</li>
+<li><strong>通过变换构建：</strong> 对 <span class="arithmatex">\(f(x) = a \cdot \log_b x\)</span> 施加变换</li>
+<li><strong>回归拟合：</strong> 用计算器做对数回归</li>
+</ol>
+<hr />
+<h3 id="2143">2.14.3 自然对数在建模中的重要性<a class="headerlink" href="#2143" title="Permanent link">&para;</a></h3>
+<div class="arithmatex">\[
+\ln x = \log_e x
+\]</div>
+<p>自然对数广泛应用于自然科学建模，往往能简化计算。</p>
+<p><a id="fix-2-18"></a></p>
+<h3 id="2144">2.14.4 从两点建模并反求输入<a class="headerlink" href="#2144" title="Permanent link">&para;</a></h3>
+<p>已知 <span class="arithmatex">\((1,3),(4,7)\)</span>，取 <span class="arithmatex">\(y=a+b\log_2x\)</span>，<span class="arithmatex">\(x&gt;0\)</span>。代入得 <span class="arithmatex">\(3=a+b\log_21\)</span> 和 <span class="arithmatex">\(7=a+b\log_24\)</span>，即 <span class="arithmatex">\(a=3,\ b=2\)</span>。</p>
+<ul>
+<li>预测输出。<span class="arithmatex">\(x=8\)</span> 时 <span class="arithmatex">\(y=3+2\cdot3=9\)</span>。</li>
+<li>反求输入。令 <span class="arithmatex">\(y=11\)</span>，得 <span class="arithmatex">\(\log_2x=4\)</span>，故 <span class="arithmatex">\(x=16\)</span>，满足正真数条件。</li>
+<li>自检。输入从 8 翻倍至 16，输出恰好增加 2。</li>
+</ul>
+<hr />
+<h2 id="topic-215-semi-log-plots">TOPIC 2.15 — Semi-log Plots<a class="headerlink" href="#topic-215-semi-log-plots" title="Permanent link">&para;</a></h2>
+<h3 id="2151">2.15.1 半对数图的概念<a class="headerlink" href="#2151" title="Permanent link">&para;</a></h3>
+<p><a id="fix-2-19"></a></p>
+<p>本课的半对数图保留线性的横轴，对<strong>纵轴</strong>采用底数 <span class="arithmatex">\(n&gt;1\)</span> 的对数刻度，只能直接绘制 <span class="arithmatex">\(y&gt;0\)</span> 的数据。纵向等距代表原始输出按相同倍数变化。</p>
+<p><strong>核心思想：</strong> 如果数据呈指数关系，则在半对数图上呈<strong>线性</strong>。</p>
+<hr />
+<h3 id="2152">2.15.2 判断指数模型的依据<a class="headerlink" href="#2152" title="Permanent link">&para;</a></h3>
+<p><a id="fix-2-20"></a></p>
+<p>若 <span class="arithmatex">\((x,\log_n y)\)</span> 整体接近一条斜率非零的直线，支持 <span class="arithmatex">\(y=ab^x\)</span> 模型。若只在 <span class="arithmatex">\(x\)</span> 很大时趋直，可考虑带竖直平移的指数式。</p>
+<p>例如 <span class="arithmatex">\(y=2^x+3\)</span> 满足 <span class="arithmatex">\(\log_n y=x\log_n2+\log_n(1+3/2^x)\)</span>。尾项随 <span class="arithmatex">\(x\)</span> 增大而趋近 0，所以后段才渐近直线。若已知平移量为 3，画 <span class="arithmatex">\(\log_n(y-3)\)</span> 对 <span class="arithmatex">\(x\)</span> 的图才会严格成直线。</p>
+<hr />
+<h3 id="2153">2.15.3 线性化处理<a class="headerlink" href="#2153" title="Permanent link">&para;</a></h3>
+<p>对 <span class="arithmatex">\(y=ab^x\)</span>，取 <span class="arithmatex">\(a&gt;0,b&gt;0,b\ne1\)</span>，按标尺底数 <span class="arithmatex">\(n&gt;1\)</span> 取对数。</p>
+<div class="arithmatex">\[
+\log_n y = \log_n(a \cdot b^x) = \log_n a + x \cdot \log_n b
+\]</div>
+<p>令 <span class="arithmatex">\(Y = \log_n y\)</span>，则：</p>
+<div class="arithmatex">\[
+Y = (\log_n b) \cdot x + \log_n a
+\]</div>
+<p>这是关于 <span class="arithmatex">\(x\)</span> 的<strong>线性函数</strong>：
+- 斜率 <span class="arithmatex">\(m = \log_n b\)</span>
+- 截距 <span class="arithmatex">\(b_{\text{lin}} = \log_n a\)</span></p>
+<blockquote>
+<p>若直线为 <span class="arithmatex">\(Y=mx+c\)</span>，则 <span class="arithmatex">\(a=n^c,\ b=n^m\)</span>。代数换底允许 <span class="arithmatex">\(0&lt;n&lt;1\)</span>，本课作图约定使用 <span class="arithmatex">\(n&gt;1\)</span>。</p>
+<p><strong>注：</strong> 底数 <span class="arithmatex">\(n\)</span> 可任意选择（只要 <span class="arithmatex">\(n&gt;0,n\ne1\)</span>），常用 <span class="arithmatex">\(n=10\)</span> 或 <span class="arithmatex">\(n=e\)</span>。不同的 <span class="arithmatex">\(n\)</span> 只改变斜率和截距的具体数值，不影响线性关系的判断。</p>
+</blockquote>
+<hr />
+<p><strong>示例：</strong> 数据点 <span class="arithmatex">\((1, 5)\)</span>, <span class="arithmatex">\((2, 10)\)</span>, <span class="arithmatex">\((3, 20)\)</span>, <span class="arithmatex">\((4, 40)\)</span></p>
+<p>取 <span class="arithmatex">\(\log_{10}\)</span>：
+| <span class="arithmatex">\(x\)</span> | <span class="arithmatex">\(y\)</span> | <span class="arithmatex">\(\log_{10} y\)</span> |
+|:---:|:---:|:-------------:|
+| <span class="arithmatex">\(1\)</span> | <span class="arithmatex">\(5\)</span> | <span class="arithmatex">\(0.6990\)</span> |
+| <span class="arithmatex">\(2\)</span> | <span class="arithmatex">\(10\)</span> | <span class="arithmatex">\(1.0000\)</span> |
+| <span class="arithmatex">\(3\)</span> | <span class="arithmatex">\(20\)</span> | <span class="arithmatex">\(1.3010\)</span> |
+| <span class="arithmatex">\(4\)</span> | <span class="arithmatex">\(40\)</span> | <span class="arithmatex">\(1.6021\)</span> |</p>
+<p><a id="fix-2-21"></a></p>
+<p>原始数据每步翻倍，<span class="arithmatex">\(x=1\)</span> 时 <span class="arithmatex">\(y=5\)</span>，故精确模型为 <span class="arithmatex">\(y=2.5\cdot2^x\)</span>。其线性化表达式为</p>
+<div class="arithmatex">\[
+\log_{10}y=(\log_{10}2)x+\log_{10}2.5\approx0.3010x+0.3979.
+\]</div>
+<p>最后两个系数已经舍入。还原模型或继续计算时应使用精确式。</p>
+<hr />
+<h2 id="unit-2">Unit 2 核心公式速览<a class="headerlink" href="#unit-2" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">类别</th>
+<th style="text-align: center;">公式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>等差数列</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(a_n = a_0 + d \cdot n\)</span>（以第 <span class="arithmatex">\(0\)</span> 项起）</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>等比数列</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(g_n = g_0 \cdot r^n\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>线性函数</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(f(x) = mx + b\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>指数函数</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(f(x) = a \cdot b^x\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>对数定义</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(\log_b c = a \iff b^a = c\)</span>（真数 <span class="arithmatex">\(c&gt;0\)</span>）</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>对数函数</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(f(x) = a \cdot \log_b x\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>指数乘法性质</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(b^m \cdot b^n = b^{m+n}\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>指数幂性质</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\((b^m)^n = b^{mn}\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>对数乘法性质</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(\log_b(xy)=\log_bx+\log_by\)</span>，<span class="arithmatex">\(x,y&gt;0\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>对数幂性质</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(\log_b(x^n)=n\log_b x\)</span>，<span class="arithmatex">\(x&gt;0\)</span>。若 <span class="arithmatex">\(x\ne0\)</span>，<span class="arithmatex">\(\log_b(x^2)=2\log_b\lvert x\rvert\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>换底公式</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(\log_b x=\dfrac{\log_a x}{\log_a b}\)</span>（<span class="arithmatex">\(a,b&gt;0\)</span>，<span class="arithmatex">\(a\ne1\)</span>，<span class="arithmatex">\(b\ne1\)</span>，<span class="arithmatex">\(x&gt;0\)</span>）；常用 <span class="arithmatex">\(\ln x/\ln b\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>指数与对数互逆</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(b^{\log_b x}=x\)</span> 要求 <span class="arithmatex">\(x&gt;0\)</span>，<span class="arithmatex">\(\log_b(b^x)=x\)</span> 允许实数 <span class="arithmatex">\(x\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>半对数线性化</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(\log_n y=(\log_n b)x+\log_n a\)</span>，<span class="arithmatex">\(a,b,y&gt;0,\ n&gt;1\)</span></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>自然底数</strong></td>
+<td style="text-align: center;"><span class="arithmatex">\(e \approx 2.718\)</span>，<span class="arithmatex">\(\ln x = \log_e x\)</span></td>
+</tr>
+</tbody>
+</table>
+<hr />
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="页脚" >
+        
+          
+          <a href="../unit01/" class="md-footer__link md-footer__link--prev" aria-label="上一页: 第 1 单元：多项式与有理函数">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                上一页
+              </span>
+              <div class="md-ellipsis">
+                第 1 单元：多项式与有理函数
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../unit03/" class="md-footer__link md-footer__link--next" aria-label="下一页: 第 3 单元：三角函数与极坐标">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                下一页
+              </span>
+              <div class="md-ellipsis">
+                第 3 单元：三角函数与极坐标
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      © 2026 Leo Yang · Licensed under CC BY-NC-SA 4.0
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.footer", "navigation.indexes", "search.suggest", "search.highlight", "content.code.copy", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/config.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
